@@ -116,6 +116,12 @@ class ProtoxAdapter(Adapter):
         elif sim and float(sim.group(1)) < 50:
             rel = "LOW_low_similarity"
 
+        # C62：低可信判定此前只写进 note 文本，domain_flag 一律 predicted，
+        # 于是 5000 mg/kg / class 5 这个"没有近邻时的默认值"会被下游
+        # benchmark/background/ablation 当成有效预测参与统计。文本警告
+        # 人看得见、机器看不见。改为结构化：LOW_* 一律 out_of_domain。
+        dom1 = "out_of_domain" if rel.startswith("LOW") else "predicted"
+
         rows = []
         if ld50:
             rows.append(
@@ -126,7 +132,7 @@ class ProtoxAdapter(Adapter):
                     "mg/kg",
                     self.name,
                     self.version,
-                    "predicted",
+                    dom1,
                     "",
                     BASE + "/index.php",
                     "tox_class=%s; 近邻相似度=%s%%; 近邻最低类别=%s; 可信度=%s"

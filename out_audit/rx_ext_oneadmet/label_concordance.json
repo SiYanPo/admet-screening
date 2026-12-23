@@ -1,0 +1,8 @@
+{
+ "n_overlap": 1711,
+ "pearson_r": 0.9972,
+ "spearman_r": 0.995,
+ "binary_agreement_at_pIC50_5": 0.4974,
+ "kcn2_median": 4.357,
+ "hamster_median": 5.367
+}

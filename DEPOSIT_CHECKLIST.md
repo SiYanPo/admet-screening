@@ -123,10 +123,10 @@ Zenodo mints the DOI at that moment and shows it on the record page, of the form
 
 | Where | Current text | Replace with |
 |---|---|---|
-| `README.md` (line ~221) | `Zenodo DOI `10.5281/zenodo.XXXXXXX`` | the minted DOI |
+| `README.md` | `Archived release: Zenodo DOI 10.5281/zenodo.24550754` | **done** (line 244) |
 | `CITATION.cff` | *(no `doi:` field yet)* | add `doi: 10.5281/zenodo.NNNNNNN` |
 | Manuscript, Declarations item 1 | `[https://github.com/ORG/admet-screening]` | the real URL |
-| Manuscript, Declarations item 3 | `[10.5281/zenodo.xxxxxxx]` | the minted DOI |
+| Manuscript, Declarations item 3 | `[10.5281/zenodo.24550754]` | the minted DOI |
 
 In the manuscript, also change the wording at those two items from *"This cell
 is a placeholder pending deposit"* / *"reserved at submission"* to the live

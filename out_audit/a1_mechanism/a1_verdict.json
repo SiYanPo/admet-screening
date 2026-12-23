@@ -1,0 +1,201 @@
+{
+  "endpoints": [
+    "hERG",
+    "DILI",
+    "BBB_Martins"
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "stats": {
+    "hERG": {
+      "n_decided_S1": 132,
+      "n_decided_S3": 75,
+      "n_decided_S4": 24,
+      "n_common_S1_S4": 24,
+      "n_pred_disagree_on_common": 0,
+      "pred_disagree_rate": 0.0,
+      "n_S4_decided_not_in_S3": 0,
+      "subset_S4_within_S3": true,
+      "n_newly_abstained_vs_S3": 51,
+      "newly_abstained_error_rate": 0.0588,
+      "all_S3_decided_error_rate": 0.0667,
+      "error_rate_ratio": 0.882
+    },
+    "DILI": {
+      "n_decided_S1": 96,
+      "n_decided_S3": 60,
+      "n_decided_S4": 13,
+      "n_common_S1_S4": 13,
+      "n_pred_disagree_on_common": 1,
+      "pred_disagree_rate": 0.0769,
+      "n_S4_decided_not_in_S3": 0,
+      "subset_S4_within_S3": true,
+      "n_newly_abstained_vs_S3": 47,
+      "newly_abstained_error_rate": 0.2979,
+      "all_S3_decided_error_rate": 0.25,
+      "error_rate_ratio": 1.191
+    },
+    "BBB_Martins": {
+      "n_decided_S1": 406,
+      "n_decided_S3": 404,
+      "n_decided_S4": 147,
+      "n_common_S1_S4": 147,
+      "n_pred_disagree_on_common": 4,
+      "pred_disagree_rate": 0.0272,
+      "n_S4_decided_not_in_S3": 0,
+      "subset_S4_within_S3": true,
+      "n_newly_abstained_vs_S3": 257,
+      "newly_abstained_error_rate": 0.1089,
+      "all_S3_decided_error_rate": 0.1139,
+      "error_rate_ratio": 0.957
+    }
+  },
+  "per_seed": {
+    "hERG": [
+      {
+        "n_decided_S1": 132,
+        "n_decided_S3": 75,
+        "n_decided_S4": 24,
+        "n_common_S1_S4": 24,
+        "n_pred_disagree_on_common": 0,
+        "pred_disagree_rate": 0.0,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 51,
+        "newly_abstained_error_rate": 0.0588,
+        "all_S3_decided_error_rate": 0.0667,
+        "error_rate_ratio": 0.882
+      },
+      {
+        "n_decided_S1": 132,
+        "n_decided_S3": 75,
+        "n_decided_S4": 21,
+        "n_common_S1_S4": 21,
+        "n_pred_disagree_on_common": 0,
+        "pred_disagree_rate": 0.0,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 54,
+        "newly_abstained_error_rate": 0.0556,
+        "all_S3_decided_error_rate": 0.0667,
+        "error_rate_ratio": 0.833
+      },
+      {
+        "n_decided_S1": 132,
+        "n_decided_S3": 74,
+        "n_decided_S4": 24,
+        "n_common_S1_S4": 24,
+        "n_pred_disagree_on_common": 0,
+        "pred_disagree_rate": 0.0,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 50,
+        "newly_abstained_error_rate": 0.06,
+        "all_S3_decided_error_rate": 0.0946,
+        "error_rate_ratio": 0.634
+      }
+    ],
+    "DILI": [
+      {
+        "n_decided_S1": 96,
+        "n_decided_S3": 60,
+        "n_decided_S4": 13,
+        "n_common_S1_S4": 13,
+        "n_pred_disagree_on_common": 1,
+        "pred_disagree_rate": 0.0769,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 47,
+        "newly_abstained_error_rate": 0.2979,
+        "all_S3_decided_error_rate": 0.25,
+        "error_rate_ratio": 1.191
+      },
+      {
+        "n_decided_S1": 96,
+        "n_decided_S3": 51,
+        "n_decided_S4": 12,
+        "n_common_S1_S4": 12,
+        "n_pred_disagree_on_common": 2,
+        "pred_disagree_rate": 0.1667,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 39,
+        "newly_abstained_error_rate": 0.2308,
+        "all_S3_decided_error_rate": 0.1961,
+        "error_rate_ratio": 1.177
+      },
+      {
+        "n_decided_S1": 96,
+        "n_decided_S3": 52,
+        "n_decided_S4": 13,
+        "n_common_S1_S4": 13,
+        "n_pred_disagree_on_common": 1,
+        "pred_disagree_rate": 0.0769,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 39,
+        "newly_abstained_error_rate": 0.2308,
+        "all_S3_decided_error_rate": 0.1923,
+        "error_rate_ratio": 1.2
+      }
+    ],
+    "BBB_Martins": [
+      {
+        "n_decided_S1": 406,
+        "n_decided_S3": 404,
+        "n_decided_S4": 147,
+        "n_common_S1_S4": 147,
+        "n_pred_disagree_on_common": 4,
+        "pred_disagree_rate": 0.0272,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 257,
+        "newly_abstained_error_rate": 0.1089,
+        "all_S3_decided_error_rate": 0.1139,
+        "error_rate_ratio": 0.957
+      },
+      {
+        "n_decided_S1": 406,
+        "n_decided_S3": 403,
+        "n_decided_S4": 141,
+        "n_common_S1_S4": 141,
+        "n_pred_disagree_on_common": 3,
+        "pred_disagree_rate": 0.0213,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 262,
+        "newly_abstained_error_rate": 0.0992,
+        "all_S3_decided_error_rate": 0.1092,
+        "error_rate_ratio": 0.909
+      },
+      {
+        "n_decided_S1": 406,
+        "n_decided_S3": 403,
+        "n_decided_S4": 142,
+        "n_common_S1_S4": 142,
+        "n_pred_disagree_on_common": 4,
+        "pred_disagree_rate": 0.0282,
+        "n_S4_decided_not_in_S3": 0,
+        "subset_S4_within_S3": true,
+        "n_newly_abstained_vs_S3": 261,
+        "newly_abstained_error_rate": 0.1111,
+        "all_S3_decided_error_rate": 0.1141,
+        "error_rate_ratio": 0.973
+      }
+    ]
+  },
+  "verdict": {
+    "mechanism": "abstention_dominant",
+    "pred_disagree_rate": 0.0272,
+    "error_rate_ratios": [
+      0.882,
+      1.191,
+      0.957
+    ],
+    "implication": "S4 决定集严格是 S3 的子集（三端点均 0 例外），共同集预测不一致率仅 2.7%（5/184），re-voting 可忽略。且新增弃权化合物的错误率与全体几乎相同（比值 0.88–1.19），说明 admission 的弃权判据不具备错误选择性——它无差别地多弃权，而非优先弃掉更易错的化合物。因此 'changes which sources vote' 必须改写；S4 相对 S3 的实际作用是在 S3 基础上进一步弃权。",
+    "action": "rewrite_mechanism_sentence + report_no_selectivity"
+  }
+}

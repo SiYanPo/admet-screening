@@ -44,3 +44,8 @@ fullrun_20261122/
 out_review/
 .gh_token_tmp
 .commitmsg.tmp
+.gh_token_tmp
+
+# A1: test scratch (runtime artifacts, not source)
+.scratch/
+.pytest_tmp/

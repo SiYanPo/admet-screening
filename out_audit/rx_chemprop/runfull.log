@@ -1,0 +1,27 @@
+hERG                             seed0 auc=0.770 acc=0.735 c*(S4-CP)=-0.09374999999999999
+hERG                             seed1 auc=0.783 acc=0.735 c*(S4-CP)=-0.09374999999999999
+DILI                             seed0 auc=0.879 acc=0.792 c*(S4-CP)=-0.14864864864864857
+DILI                             seed1 auc=0.830 acc=0.729 c*(S4-CP)=-0.14864864864864857
+BBB_Martins                      seed0 auc=0.256 acc=0.808 c*(S4-CP)=-0.13983050847457618
+BBB_Martins                      seed1 auc=0.253 acc=0.808 c*(S4-CP)=-0.13983050847457618
+Ames                             seed0 auc=0.656 acc=0.601 c*(S4-CP)=-0.07958801498127342
+Ames                             seed1 auc=0.649 acc=0.598 c*(S4-CP)=-0.07958801498127342
+CYP3A4_Veith                     seed0 auc=0.696 acc=0.603 c*(S4-CP)=-0.048659384309831175
+CYP3A4_Veith                     seed1 auc=0.657 acc=0.610 c*(S4-CP)=-0.048659384309831175
+CYP2D6_Veith                     seed0 auc=0.575 acc=0.831 c*(S4-CP)=-0.614685844057532
+CYP2D6_Veith                     seed1 auc=0.561 acc=0.831 c*(S4-CP)=-0.614685844057532
+CYP2C9_Veith                     seed0 auc=0.689 acc=0.682 c*(S4-CP)=-0.07378335949764518
+CYP2C9_Veith                     seed1 auc=0.705 acc=0.711 c*(S4-CP)=-0.07378335949764518
+PGP_Broccatelli                  seed0 auc=0.800 acc=0.506 c*(S4-CP)=-0.34351145038167924
+PGP_Broccatelli                  seed1 auc=0.817 acc=0.506 c*(S4-CP)=-0.34351145038167924
+Bioavailability_MA               seed0 auc=0.336 acc=0.758 c*(S4-CP)=-0.12987012987012972
+Bioavailability_MA               seed1 auc=0.353 acc=0.758 c*(S4-CP)=-0.12987012987012972
+HIA_Hou                          seed0 auc=0.457 acc=0.769 c*(S4-CP)=-0.012500000000000011
+HIA_Hou                          seed1 auc=0.455 acc=0.769 c*(S4-CP)=-0.012500000000000011
+CYP3A4_Substrate_CarbonMangels   seed0 auc=0.564 acc=0.585 c*(S4-CP)=-0.09615384615384608
+CYP3A4_Substrate_CarbonMangels   seed1 auc=0.566 acc=0.585 c*(S4-CP)=-0.09615384615384608
+CYP2D6_Substrate_CarbonMangels   seed0 auc=0.537 acc=0.681 c*(S4-CP)=-0.33636363636363636
+CYP2D6_Substrate_CarbonMangels   seed1 auc=0.541 acc=0.681 c*(S4-CP)=-0.33636363636363636
+CYP2C9_Substrate_CarbonMangels   seed0 auc=0.536 acc=0.719 c*(S4-CP)=-3.248753612332959e-17
+CYP2C9_Substrate_CarbonMangels   seed1 auc=0.526 acc=0.719 c*(S4-CP)=-3.248753612332959e-17
+wrote D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12/03_补充材料/SupplementaryTableS46_chemprop_baseline.csv rows 13

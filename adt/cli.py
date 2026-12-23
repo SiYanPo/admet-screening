@@ -67,16 +67,43 @@ def load_compounds_csv(path, fmt="auto"):
         first = fh.readline()
         fh.seek(0)
         if fmt == "csv" or (fmt == "auto" and "," in first):
-            rows = list(csv.DictReader(fh))
+            # C62：手写 CSV 的列名五花八门（smiles / SMILES / canonical_smiles /
+            # name / id），此前只有 normalize 产出的 compounds.csv 能直接喂回去。
+            # 别名在此统一，调用方不必各自防御。
+            alias = {
+                "smiles": "input_smiles",
+                "SMILES": "input_smiles",
+                "canonical_smiles": "input_smiles",
+                "canonical_SMILES": "input_smiles",
+                "smile": "input_smiles",
+                "id": "compound_id",
+                "ID": "compound_id",
+                "name": "compound_id",
+                "molecule": "compound_id",
+            }
+            rows = []
+            for raw in csv.DictReader(fh):
+                g = {alias.get(k, k): v for k, v in raw.items() if k}
+                if not (g.get("input_smiles") or "").strip():
+                    continue
+                g.setdefault("compound_id", "mol_%03d" % (len(rows) + 1))
+                g.setdefault("calc_smiles", g["input_smiles"])
+                g.setdefault("hard_gate_problems", "")
+                rows.append(g)
         else:
             # TSV 视为已标准化输入：calc_smiles = input_smiles（无硬门信息，
             # 走 normalize 才有完整门控）
+            # A1（2026-12-07）：此前 TSV 分支只取 p[0]/p[1]，第三列 stereo
+            # （racemic / defined / undefined）被静默丢弃，导致 normalize
+            # --strict-input 对已声明消旋体的 warfarin 仍拦截。
+            # C62 修 CSV 列别名时漏了这条链。
             rows = [
                 dict(
                     compound_id=p[0].strip(),
                     input_smiles=p[1].strip(),
                     calc_smiles=p[1].strip(),
                     hard_gate_problems="",
+                    stereo=(p[2].strip() if len(p) >= 3 else ""),
                 )
                 for p in (ln.rstrip("\n").split("\t") for ln in fh)
                 if len(p) >= 2 and p[0].strip()
@@ -159,7 +186,18 @@ def cmd_cstar(a):
 
 
 def cmd_normalize(a):
-    comps = read_compounds(a.input)
+    # C62：此前走 read_compounds（只认 TSV），CSV 输入被整行当成一个字段丢弃，
+    # 输出 "0 个分子" 且退出码 0——用户以为成功。C50 修过同类缺陷但只修了
+    # bt/chembl 那条链，normalize 漏了。现统一走 load_compounds_csv。
+    comps = load_compounds_csv(a.input, fmt=getattr(a, "format", "auto"))
+    if not comps:
+        sys.exit(
+            "[normalize] 输入解析出 0 个分子，已中止（不写空产物）。\n"
+            "  检查：① 分隔符是逗号还是制表符（可用 --format csv|tsv 强制）；\n"
+            "        ② 是否有 SMILES 列（smiles / SMILES / input_smiles 均可）；\n"
+            "        ③ 文件是否为空或只剩表头。\n"
+            "  输入：%s" % a.input
+        )
     from . import pubchem as PB  # R26：输入层硬化（InChIKey 锚定 + 立体声明）
 
     rows, gate = [], []
@@ -5355,6 +5393,263 @@ def cmd_interference(a):
 
 
 # ---- 2026-11-11：数据源健康探针（可复跑，不自动改写注册表）----
+def cmd_import_external(a):
+    """把 SwissADME / pkCSM 的人工导出 CSV 接进长表契约。
+
+    C62：source_health 把 pkcsm/swissadme 当作源池成员探测，adapters/ 下却没有
+    采集实现——用户跑完网页只能手工拼长表。本命令补上这条入口。
+
+    不做网页爬取：两者都没有公开 API，且条款只允许导出。把"导出文件"作为契约
+    边界，每次进入长表的数值都能指回一个用户可复查的 CSV。
+    """
+    from .adapters import swissadme_import as IMP
+
+    try:
+        rows, unmapped, dropped = IMP.import_any(
+            a.tool, a.input, source_version=a.source_version
+        )
+    except (ValueError, OSError) as exc:
+        sys.exit("[import-external] %s" % exc)
+
+    if not rows:
+        sys.exit(
+            "[import-external] 未解析出任何 measurement，已中止。\n"
+            "  可能原因：文件不是该工具导出的 CSV、SMILES 列缺失、或全部数值为空。\n"
+            "  输入：%s" % a.input
+        )
+
+    os.makedirs(a.outdir, exist_ok=True)
+    lp = os.path.join(a.outdir, "measurements_%s.csv" % a.tool)
+    n = IMP.write_long_table(lp, rows)
+    eps = sorted({r["endpoint"] for r in rows})
+    print("[import-external] %d 条 measurement / %d 个端点 -> %s"
+          % (n, len(eps), lp))
+    print("[import-external] 端点：%s" % ", ".join(eps[:14]))
+
+    if unmapped:
+        up = os.path.join(a.outdir, "unmapped_columns.csv")
+        with io.open(up, "w", encoding="utf-8-sig", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["column_or_property", "reason"])
+            for c in unmapped:
+                w.writerow([c, "未登记到本框架端点体系（无单位或无对应 endpoint）"])
+        print("[import-external] ⚠ %d 列/属性未映射，已列出而未丢弃 -> %s"
+              % (len(unmapped), up))
+
+    if dropped:
+        dp = os.path.join(a.outdir, "dropped_values.csv")
+        with io.open(dp, "w", encoding="utf-8-sig", newline="") as fh:
+            w = csv.writer(fh)
+            w.writerow(["compound_id", "reason"])
+            for cid, why in dropped:
+                w.writerow([cid, why])
+        print("[import-external] ⚠ %d 个值被丢弃（非数值/缺 SMILES）-> %s"
+              % (len(dropped), dp))
+
+    print("[import-external] 下一步：与其它源一起走 merge，再交 reliab/ledger 审计")
+    return 0
+
+
+def cmd_met_risk(a):
+    """母体-代谢物联合评估：把 bt / gut-micro 的产物接回 ADMET 链路。
+
+    C63：产物表里早就有 metabolite_smiles 与 metabolite_inchikey，但没有任何命令
+    把它们送进 ADMET——"母体的那个代谢物毒性如何"始终悬空。本命令补这一环。
+
+    刻意不在命令内调外部源：源有速率限制与可达性依赖，拆开后每一步能单独重跑，
+    代谢分析不会被源失败拖垮。
+    """
+    from . import met_risk as MR
+
+    try:
+        met_rows, problems = MR.load_metabolites(a.metabolites)
+    except (ValueError, OSError) as exc:
+        sys.exit("[met-risk] %s" % exc)
+
+    if not met_rows:
+        sys.exit(
+            "[met-risk] 产物表解析出 0 条可用代谢物，已中止。\n"
+            "  检查：① 是否为 bt / gut-micro 产出的 metabolites_*.csv；\n"
+            "        ② metabolite_smiles 列是否为空；③ 产物是否全部不可解析。"
+        )
+
+    compounds, mapping, summary, dropped = MR.build(
+        met_rows, max_per_parent=a.max_per_parent
+    )
+    # 引擎身份从产物表首行读取（source / source_version / biosystem），
+    # 一并进参数哈希，避免"同引擎不同系统"被当成同一批次。
+    eng = engine_version = ""
+    systems = set()
+    if met_rows:
+        eng = (met_rows[0].get("source") or "").strip()
+        engine_version = (met_rows[0].get("source_version") or "").strip()
+        systems = {r.get("biosystem", "") for r in met_rows if r.get("biosystem")}
+    cp, mp, sp = MR.write_all(
+        a.outdir, compounds, mapping, summary, dropped, a.metabolites,
+        max_per_parent=a.max_per_parent, engine=eng,
+        engine_version=engine_version, options=sorted(systems),
+    )
+
+    print("[met-risk] 代谢物化合物 %d 个 -> %s" % (len(compounds), cp))
+    print("[met-risk] 母体-产物对照 %d 条 / %d 个母体 -> %s"
+          % (len(mapping), len(summary), mp))
+    print("[met-risk] 汇总 -> %s" % sp)
+
+    flagged = [m for m in mapping if m["needs_review"] == "Y"]
+    if flagged:
+        kinds = sorted({m["reactive_flags"] for m in flagged})
+        print("[met-risk] ⚠ %d 条产物命中反应性关键词（%s），标为需复核——"
+              "这是候选，不是已证实的毒性" % (len(flagged), ", ".join(kinds)))
+    if dropped:
+        print("[met-risk] ⚠ 按 --max-per-parent 配额跳过 %d 条产物" % dropped)
+    if problems:
+        print("[met-risk] ⚠ %d 条产物无法使用（空 SMILES / 不可解析）" % len(problems))
+        for pid, why in problems[:5]:
+            print("    %s: %s" % (pid, why))
+
+    print("[met-risk] 下一步：把 %s 与母体 compounds.csv 并列送入 ADMET 链路，"
+          "再按 parent_metabolite_map.csv 汇总" % os.path.basename(cp))
+    return 0
+
+
+def cmd_joint_action(a):
+    """联合风险 action：把丰度未知、域外、引擎覆盖缺口显式化并阻断判定。
+
+    不合成综合风险分。任一关键证据缺失，action 只能是 UNDETERMINED / not_assessable。
+    """
+    import csv as _csv
+    from . import joint_action as JA
+
+    rows = []
+    with io.open(a.map, encoding="utf-8-sig", newline="") as fh:
+        rows = list(_csv.DictReader(fh))
+    if not rows:
+        sys.exit("[joint-action] 母体-产物对照表为空: %s" % a.map)
+
+    abundance = {}
+    if a.abundance:
+        with io.open(a.abundance, encoding="utf-8-sig", newline="") as fh:
+            for r in _csv.DictReader(fh):
+                abundance[r.get("metabolite_id", "")] = r.get(
+                    "abundance_threshold_flag", "unknown"
+                )
+
+    parents = {}
+    if a.parents:
+        with io.open(a.parents, encoding="utf-8-sig", newline="") as fh:
+            for r in _csv.DictReader(fh):
+                parents[r.get("compound_id", "")] = r.get("smiles", "")
+
+    pflags = {}
+    if a.parent_flags:
+        with io.open(a.parent_flags, encoding="utf-8-sig", newline="") as fh:
+            for r in _csv.DictReader(fh):
+                pflags[r.get("parent_id", "")] = r.get("parent_flag", "UNKNOWN")
+
+    acts = JA.joint_action(
+        rows, parent_flags=pflags, abundance_map=abundance,
+        engine=a.engine, options=a.option or None,
+        ood_ratio_limit=a.ood_limit, parent_smiles_map=parents,
+    )
+
+    # B3：三列冲突检测（默认开启）。当前无冲突数据上恒为 no_conflict，
+    # 一旦出现 parent=PASS 但 metabolite=FAIL 等冲突即升级为 UNDETERMINED。
+    acts = JA.detect_three_column_conflict(acts)
+
+    # B1：可选双信号分级。输入 abstention_decouple 的产物
+    # （compound_id, novelty, local_variance）。
+    dual_meta = None
+    if a.dual_signals:
+        dual = list(_csv.DictReader(io.open(a.dual_signals, encoding="utf-8-sig")))
+        # actions 原地修改；返回的是校准元数据（分位数与实际 tier 分布）
+        dual_meta = JA.apply_dual_signals(
+            acts, dual, threshold=a.dual_threshold, quantile=a.dual_quantile
+        )
+
+    n = JA.write_actions(os.path.join(a.outdir, "joint_actions.csv"), acts)
+
+    # B6-续：每次运行落 audit_footprint.json，作为下一次的对照基线
+    fp = JA.build_audit_footprint(acts, dual_meta=dual_meta)
+    JA.write_audit_footprint(os.path.join(a.outdir, "audit_footprint.json"), fp)
+    und = sum(1 for x in acts if x["joint_action"].startswith("UNDETERMINED")
+              or x["joint_action"].startswith("not_assessable"))
+    print("[joint-action] %d 个母体 -> joint_actions.csv" % n)
+    print("[joint-action] %d/%d 判定被阻断（未知/域外/覆盖缺口）" % (und, n))
+    for x in acts:
+        print("  %-12s %s" % (x["parent_id"], x["joint_action"][:105]))
+    return 0
+
+
+def cmd_input_reliability(a):
+    """输入可靠性审计：产物置信度分层 + 预声明反证测试 + 许可约束。"""
+    import csv as _csv
+    from collections import Counter
+    from . import input_reliability as IR
+
+    rows = list(_csv.DictReader(io.open(a.products, encoding="utf-8-sig")))
+    if not rows:
+        sys.exit("[input-reliability] 产物表为空: %s" % a.products)
+
+    tagged, admitted, held = IR.tier_products(rows)
+    fals, summary = IR.run_falsification()
+    paths = IR.write_outputs(a.outdir, tagged, admitted, held, fals, summary, a.products)
+
+    dist = Counter(r["prediction_tier"] for r in tagged)
+    print("[input-reliability] 产物 %d 条: high=%d medium=%d low=%d"
+          % (len(tagged), dist.get("high", 0), dist.get("medium", 0), dist.get("low", 0)))
+    print("[input-reliability] 默认送 ADMET: %d 条（high+medium）；low %d 条单列"
+          % (len(admitted), len(held)))
+    print("[input-reliability] 反证测试 %d 例：应拦 %d/%d 成功，不应拦 %d/%d 未误拦"
+          % (summary["n_cases"], summary["blocked_ok"], summary["n_should_block"],
+             summary["no_false_block"], summary["n_should_not"]))
+    for r in fals:
+        if r["observed"] != "PASS":
+            print("  ⚠ %s (%s) 未通过：%s" % (r["case"], r["expected"], r["detail"][:90]))
+    print("[input-reliability] 产物: %s" % ", ".join(os.path.basename(p) for p in paths))
+    return 0
+
+
+def cmd_md_axes(a):
+    """MD 指标 → desirability 轴，交给已有 Pareto 框架（不合成综合分）。"""
+    import csv as _csv
+    from . import md_axes as MDX
+
+    md_rows = list(_csv.DictReader(io.open(a.md, encoding="utf-8-sig")))
+    if not md_rows:
+        sys.exit("[md-axes] MD 结果表为空: %s" % a.md)
+
+    domain = {}
+    if a.domain:
+        for r in _csv.DictReader(io.open(a.domain, encoding="utf-8-sig")):
+            domain[r.get("compound_id", "")] = r.get("domain_flag", "unknown")
+
+    thr = {}
+    for kv in (a.threshold or []):
+        if "=" in kv:
+            k, v = kv.split("=", 1)
+            thr[k.strip()] = v.strip()
+
+    axes, blocked, meta = MDX.build(
+        md_rows, domain_rows=domain,
+        include_docking=a.include_docking, thresholds=thr
+    )
+    if not axes:
+        sys.exit(
+            "[md-axes] 没有识别出任何 MD 指标轴。\n"
+            "  支持的列：ligand_rmsd_mean / contact_persistence / binding_dg / "
+            "hbond_occupancy / protein_rmsd_mean（--include-docking 另加 docking_score）"
+        )
+    ap, bp = MDX.write_outputs(a.outdir, axes, blocked, meta)
+    print("[md-axes] %d 轴 / %d 分子 -> %s" % (meta["n_axes"], meta["n_compounds"], ap))
+    if blocked:
+        print("[md-axes] ⚠ %d 个分子因适用域未验证被排除出排名 -> %s" % (len(blocked), bp))
+        for b in blocked[:5]:
+            print("    %s (%s)" % (b["compound_id"], b["domain_flag"]))
+    print("[md-axes] 下一步：把 md_axis_scores.csv 与 ADMET 轴合并后交 desire/rank；"
+          "不合成综合分。")
+    return 0
+
+
 def cmd_source_health(a):
     """GET 探测 + 时间戳报告；首页 200 不等于预测后端可用。"""
     from . import source_health as SH
@@ -5724,6 +6019,12 @@ def main(argv=None):
     p = sub.add_parser("normalize")
     p.add_argument("--in", dest="input", required=True)
     p.add_argument("--outdir", required=True)
+    p.add_argument(
+        "--format",
+        choices=["auto", "csv", "tsv"],
+        default="auto",
+        help="输入分隔符。auto 按首行是否含逗号判定；含逗号的 TSV 需显式 --format tsv",
+    )
     p.add_argument(
         "--strict-input",
         action="store_true",
@@ -6886,6 +7187,25 @@ def main(argv=None):
     p.set_defaults(func=cmd_pbpk_qualify)
 
     # v4.18：外部 PK/PD 工具互操作
+    p = sub.add_parser("input-reliability")
+    p.add_argument("--products", required=True,
+                   help="met-risk 产物表（parent_metabolite_map.csv 或 metabolites_*.csv）")
+    p.add_argument("--outdir", required=True)
+    p.set_defaults(func=cmd_input_reliability)
+
+    p = sub.add_parser("md-axes")
+    p.add_argument("--md", required=True,
+                   help="MD 结果 CSV：compound_id + ligand_rmsd_mean/contact_persistence/"
+                        "binding_dg/hbond_occupancy/protein_rmsd_mean")
+    p.add_argument("--domain", default="",
+                   help="可选：compound_id,domain_flag；域外/unknown 不进 Pareto")
+    p.add_argument("--include-docking", action="store_true", dest="include_docking",
+                   help="把 docking_score 单独作为一轴（不与 MD 轴合并）")
+    p.add_argument("--threshold", nargs="*", default=[],
+                   help="轴阈值覆盖，如 md_ligand_rmsd_low=0.2 md_ligand_rmsd_high=0.6")
+    p.add_argument("--outdir", required=True)
+    p.set_defaults(func=cmd_md_axes)
+
     p = sub.add_parser("interop")
     p.add_argument("--what", choices=["pk-sim", "nonmem", "all"], default="all")
     p.add_argument("--compounds", default="")
@@ -7014,6 +7334,47 @@ def main(argv=None):
     p.set_defaults(func=cmd_interference)
 
     # 2026-11-11：数据源健康探针
+    p = sub.add_parser("joint-action")
+    p.add_argument("--map", required=True, help="met-risk 产出的 parent_metabolite_map.csv")
+    p.add_argument("--outdir", required=True)
+    p.add_argument("--engine", default="biotransformer")
+    p.add_argument("--option", nargs="*", default=None,
+                   help="该引擎启用的代谢系统；用于覆盖指纹判定")
+    p.add_argument("--abundance", default="",
+                   help="可选：metabolite_id,abundance_threshold_flag 三值表")
+    p.add_argument("--parents", default="", help="可选：compound_id,smiles 母体结构表")
+    p.add_argument("--parent-flags", default="", dest="parent_flags",
+                   help="可选：parent_id,parent_flag（母体单独 ADMET 判定）")
+    p.add_argument("--ood-limit", type=float, default=0.30, dest="ood_limit",
+                   help="域外近似比例超过该值即阻断判定（默认 0.30）")
+    p.add_argument("--dual-signals", default="", dest="dual_signals",
+                   help="可选：abstention_decouple 产物（compound_id,novelty,local_variance）；"
+                        "启用后输出四层级 dual_signal_tier")
+    p.add_argument("--dual-threshold", type=float, default=0.5, dest="dual_threshold",
+                   help="双信号固定阈值（默认 0.5）；--dual-quantile 优先")
+    p.add_argument("--dual-quantile", type=float, default=None, dest="dual_quantile",
+                   help="启用批次分位数校准（如 0.75=top25%% 为 high）；"
+                        "退化信号（全同值）自动标记不可用于分层")
+    p.set_defaults(func=cmd_joint_action)
+
+    p = sub.add_parser("met-risk")
+    p.add_argument("--metabolites", required=True,
+                   help="bt / gut-micro 产出的 metabolites_*.csv")
+    p.add_argument("--outdir", required=True)
+    p.add_argument("--max-per-parent", type=int, default=0, dest="max_per_parent",
+                   help="每个母体最多保留多少条产物（0=不限）；多羟基糖苷建议设上限")
+    p.set_defaults(func=cmd_met_risk)
+
+    p = sub.add_parser("import-external")
+    p.add_argument("--tool", required=True, choices=["swissadme", "pkcsm"],
+                   help="导出文件来自哪个工具")
+    p.add_argument("--in", dest="input", required=True,
+                   help="该工具网页导出的 CSV（SwissADME 的 CSV 图标 / pkCSM 的 Download）")
+    p.add_argument("--outdir", required=True)
+    p.add_argument("--source-version", default="not_disclosed",
+                   help="该次导出对应的模型版本；不填则记 not_disclosed（不编造）")
+    p.set_defaults(func=cmd_import_external)
+
     p = sub.add_parser("source-health")
     p.add_argument(
         "--sources",

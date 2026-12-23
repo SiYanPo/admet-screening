@@ -31,7 +31,7 @@ __version__ = "0.9.0"
 CAPABILITY_LEVEL = "4.0-dev"
 
 # ---- 材料修订：本次 = D1–D9 工程修复 + doctor/summary/decision-record/translate ----
-DOC_REVISION = "4.37 (2026-11-25)"
+DOC_REVISION = "4.46 (2026-12-07)"
 
 RELEASE_CHANNEL = "pre-1.0 (external users: pin exact version)"
 

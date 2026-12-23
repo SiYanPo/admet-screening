@@ -1,0 +1,9 @@
+hERG                             seed0 auc=0.768 acc=0.803 c*(S4-CP)=-0.0185185185185185 epoch=27
+hERG                             seed1 auc=0.768 acc=0.803 c*(S4-CP)=-0.0185185185185185 epoch=25
+hERG                             seed2 auc=0.769 acc=0.803 c*(S4-CP)=-0.0185185185185185 epoch=19
+DILI 0 attempt 0 early epoch 1 - retry
+DILI 0 attempt 1 early epoch 1 - retry
+DILI 0 attempt 2 early epoch 1 - retry
+DILI 0 FAILED after 3 attempts
+DILI 1 attempt 0 early epoch 1 - retry
+DILI 1 attempt 1 early epoch 1 - retry

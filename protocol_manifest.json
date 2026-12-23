@@ -1,0 +1,11 @@
+{
+  "protocol": "LEAKAGE_SPLIT_AUDIT_PROTOCOL.md",
+  "created_at": "2026-12-05T08:45:00+08:00",
+  "steps": [
+    {"id": "S1", "description": "Tanimoto 分布 (Morgan r3/2048)", "expected": "median/max/near-count"},
+    {"id": "S2", "description": "random vs similarity-cluster 切分对照", "expected": "AUROC/AUPRC delta"},
+    {"id": "S3", "description": "预冻结阈值与判定", "expected": "not_significant if delta<0.05"},
+    {"id": "S4", "description": "干净容器执行", "expected": "no host mount"},
+    {"id": "S5", "description": "停止条件在看结果前声明", "expected": "pre-registered"}
+  ]
+}

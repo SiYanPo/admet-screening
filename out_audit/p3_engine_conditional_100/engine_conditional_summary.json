@@ -1,0 +1,21 @@
+{
+  "n_mothers": 100,
+  "config_A": {
+    "cycles": 1,
+    "top": 10,
+    "min_score": 0.05
+  },
+  "config_B": {
+    "cycles": 1,
+    "top": 25,
+    "min_score": 0.01
+  },
+  "n_disagree": 62,
+  "disagree_rate": 0.62,
+  "wilson_95ci": [
+    0.5221,
+    0.709
+  ],
+  "note": "同一本地引擎 SyGMa 双参数配置；BioTransformer REST API 403 不可达。分歧只能来自产物筛选参数（top/min_score），排除引擎实现差异混淆；cycles 固定为 1 以保证 30 母体可在合理时间内完成。",
+  "quantitative_estimate_qualified": "n=100, Wilson CI [0.522,0.709], lower bound >0.50 → 定量估计达标，不再是仅方向性发现"
+}

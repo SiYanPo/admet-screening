@@ -1,6 +1,6 @@
 {
   "method": "rdkit-filtercatalog-local",
-  "source_version": "rdkit 2026.09.1",
+  "source_version": "rdkit 2026.09.2",
   "catalog_sizes": {
     "PAINS_A": 16,
     "PAINS_B": 55,
@@ -99,7 +99,7 @@
         ]
       },
       "method": "rdkit-filtercatalog-local",
-      "source_version": "rdkit 2026.09.1",
+      "source_version": "rdkit 2026.09.2",
       "catalog_sizes": {
         "PAINS_A": 16,
         "PAINS_B": 55,
@@ -195,7 +195,7 @@
         ]
       },
       "method": "rdkit-filtercatalog-local",
-      "source_version": "rdkit 2026.09.1",
+      "source_version": "rdkit 2026.09.2",
       "catalog_sizes": {
         "PAINS_A": 16,
         "PAINS_B": 55,

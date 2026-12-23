@@ -1,0 +1,158 @@
+[
+ {
+  "column": "Set",
+  "n": 738161
+ },
+ {
+  "column": "PUBLIC___LogS_DMSO_Public.csv",
+  "n": 38494
+ },
+ {
+  "column": "PUBLIC___LogPow_Public.csv",
+  "n": 8520
+ },
+ {
+  "column": "pLD50-po-Rat-pmg%kg_Public.csv",
+  "n": 6590
+ },
+ {
+  "column": "PUBLIC___LogS_Water_Public.csv",
+  "n": 6148
+ },
+ {
+  "column": "pLD50_Unknown_Public.csv",
+  "n": 5789
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP3A4_HUMAN_Biochemical_Public.csv",
+  "n": 5528
+ },
+ {
+  "column": "PUBLIC___LogD74_Public.csv",
+  "n": 5108
+ },
+ {
+  "column": "PUBLIC___LogS_Apparent_Public.csv",
+  "n": 4849
+ },
+ {
+  "column": "Stability-Microsomal_Mouse_Public.csv",
+  "n": 3797
+ },
+ {
+  "column": "Clearance-Microsomal_Mouse-pmL%min%kg_Public.csv",
+  "n": 3797
+ },
+ {
+  "column": "Half-Life_Human-Plasma-pHours_Public.csv",
+  "n": 3630
+ },
+ {
+  "column": "PPB_Human_Public.csv",
+  "n": 3201
+ },
+ {
+  "column": "PUBLIC___LogER_MCDK-MDR1_Public.csv",
+  "n": 3182
+ },
+ {
+  "column": "Half-Life_Human-Microsome-pHours_Public.csv",
+  "n": 2798
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2D6_HUMAN_Biochemical_Public.csv",
+  "n": 2700
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2C9_HUMAN_Biochemical_Public.csv",
+  "n": 2652
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP1A2_HUMAN_Biochemical_Public.csv",
+  "n": 2560
+ },
+ {
+  "column": "PUBLIC___LogER_Caco2_Public.csv",
+  "n": 2471
+ },
+ {
+  "column": "PUBLIC___LogPapp_PAMPA_Public.csv",
+  "n": 2277
+ },
+ {
+  "column": "Stability-Microsomal_Rat_Public.csv",
+  "n": 2149
+ },
+ {
+  "column": "Clearance-Microsomal_Rat-pmL%min%kg_Public.csv",
+  "n": 2149
+ },
+ {
+  "column": "pGI50_Growth-Tumor_Public.csv",
+  "n": 1902
+ },
+ {
+  "column": "PUBLIC___pIC50_hERG_HAMSTER_Cell_Public.csv",
+  "n": 1824
+ },
+ {
+  "column": "pVDss_Dog-pL%kg_Public.csv",
+  "n": 1343
+ },
+ {
+  "column": "Half-Life_Rat-Microsome-pHours_Public.csv",
+  "n": 1201
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2C19_HUMAN_Biochemical_Public.csv",
+  "n": 1187
+ },
+ {
+  "column": "PUBLIC___pKi_hERG_HAMSTER_Cell_Public.csv",
+  "n": 1175
+ },
+ {
+  "column": "PUBLIC___LogPapp_Caco_Public.csv",
+  "n": 1164
+ },
+ {
+  "column": "PUBLIC___LogMRTD_mol%kg_Public.csv",
+  "n": 1097
+ },
+ {
+  "column": "Half-Life_Rat-Plasma-pHours_Public.csv",
+  "n": 1076
+ },
+ {
+  "column": "PUBLIC___LogPapp_MDCK-LE_Public.csv",
+  "n": 721
+ },
+ {
+  "column": "Clearance-Total_iv-Rat-pmL%min%kg_Public.csv",
+  "n": 592
+ },
+ {
+  "column": "PUBLIC___LogBB_Public.csv",
+  "n": 540
+ },
+ {
+  "column": "Clearance-Renal_pmL%min%kg_Public.csv",
+  "n": 529
+ },
+ {
+  "column": "PUBLIC___LogPapp_MDCK-MDR1_Public.csv",
+  "n": 415
+ },
+ {
+  "column": "pTD50_Rat_Public.csv",
+  "n": 400
+ },
+ {
+  "column": "pIC50_Cell-Prolif_Public.csv",
+  "n": 243
+ },
+ {
+  "column": "PUBLIC___LogHydrationFreeEnergy_Public.csv",
+  "n": 172
+ }
+]

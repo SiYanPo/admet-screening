@@ -1,0 +1,1 @@
+{"endpoint": "CYP2C9_Substrate_CarbonMangels", "seed": 2, "epoch": 1, "n_test": 135, "auc": 0.5613, "acc": 0.7185, "c_star_S4_vs_CP": -0.0076, "c_star_S4_vs_S1": 1.3561}

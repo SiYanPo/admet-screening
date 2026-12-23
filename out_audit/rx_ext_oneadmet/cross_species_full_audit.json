@@ -1,0 +1,368 @@
+[
+ {
+  "gene": "SCNAA",
+  "type": "pIC50",
+  "n": 275,
+  "equal_share_full": 0.8436
+ },
+ {
+  "gene": "SGMR2",
+  "type": "pKi",
+  "n": 131,
+  "equal_share_full": 0.8397
+ },
+ {
+  "gene": "OX2R",
+  "type": "pKi",
+  "n": 41,
+  "equal_share_full": 0.8049
+ },
+ {
+  "gene": "GRM1",
+  "type": "pIC50",
+  "n": 72,
+  "equal_share_full": 0.6111
+ },
+ {
+  "gene": "ACES",
+  "type": "pIC50",
+  "n": 197,
+  "equal_share_full": 0.5482
+ },
+ {
+  "gene": "EDNRA",
+  "type": "pIC50",
+  "n": 66,
+  "equal_share_full": 0.4091
+ },
+ {
+  "gene": "5HT1A",
+  "type": "pIC50",
+  "n": 32,
+  "equal_share_full": 0.3438
+ },
+ {
+  "gene": "HMDH",
+  "type": "pIC50",
+  "n": 71,
+  "equal_share_full": 0.2958
+ },
+ {
+  "gene": "ACHA7",
+  "type": "pKi",
+  "n": 64,
+  "equal_share_full": 0.2656
+ },
+ {
+  "gene": "5HT1A",
+  "type": "pKi",
+  "n": 219,
+  "equal_share_full": 0.2648
+ },
+ {
+  "gene": "SOAT1",
+  "type": "pIC50",
+  "n": 45,
+  "equal_share_full": 0.2222
+ },
+ {
+  "gene": "GRM5",
+  "type": "pKi",
+  "n": 38,
+  "equal_share_full": 0.2105
+ },
+ {
+  "gene": "OPRD",
+  "type": "pKi",
+  "n": 104,
+  "equal_share_full": 0.2019
+ },
+ {
+  "gene": "NOS1",
+  "type": "pKi",
+  "n": 144,
+  "equal_share_full": 0.2014
+ },
+ {
+  "gene": "ADA2A",
+  "type": "pKi",
+  "n": 70,
+  "equal_share_full": 0.1857
+ },
+ {
+  "gene": "OPRM",
+  "type": "pKi",
+  "n": 108,
+  "equal_share_full": 0.1852
+ },
+ {
+  "gene": "DRD3",
+  "type": "pKi",
+  "n": 141,
+  "equal_share_full": 0.1773
+ },
+ {
+  "gene": "P2RX7",
+  "type": "pKi",
+  "n": 105,
+  "equal_share_full": 0.1714
+ },
+ {
+  "gene": "5HT2A",
+  "type": "pKi",
+  "n": 154,
+  "equal_share_full": 0.1688
+ },
+ {
+  "gene": "GRM5",
+  "type": "pIC50",
+  "n": 98,
+  "equal_share_full": 0.1531
+ },
+ {
+  "gene": "CNR1",
+  "type": "pKi",
+  "n": 177,
+  "equal_share_full": 0.1525
+ },
+ {
+  "gene": "DRD2",
+  "type": "pKi",
+  "n": 190,
+  "equal_share_full": 0.1421
+ },
+ {
+  "gene": "SC6A4",
+  "type": "pIC50",
+  "n": 55,
+  "equal_share_full": 0.1273
+ },
+ {
+  "gene": "V2R",
+  "type": "pIC50",
+  "n": 33,
+  "equal_share_full": 0.1212
+ },
+ {
+  "gene": "ACM2",
+  "type": "pKi",
+  "n": 35,
+  "equal_share_full": 0.1143
+ },
+ {
+  "gene": "ACM3",
+  "type": "pKi",
+  "n": 36,
+  "equal_share_full": 0.1111
+ },
+ {
+  "gene": "SC6A4",
+  "type": "pKi",
+  "n": 315,
+  "equal_share_full": 0.1048
+ },
+ {
+  "gene": "PDE10",
+  "type": "pIC50",
+  "n": 353,
+  "equal_share_full": 0.0992
+ },
+ {
+  "gene": "SC6A3",
+  "type": "pIC50",
+  "n": 71,
+  "equal_share_full": 0.0986
+ },
+ {
+  "gene": "SC6A3",
+  "type": "pKi",
+  "n": 101,
+  "equal_share_full": 0.0792
+ },
+ {
+  "gene": "MGLL",
+  "type": "pIC50",
+  "n": 41,
+  "equal_share_full": 0.0732
+ },
+ {
+  "gene": "AOFA",
+  "type": "pIC50",
+  "n": 59,
+  "equal_share_full": 0.0678
+ },
+ {
+  "gene": "OX1R",
+  "type": "pKi",
+  "n": 641,
+  "equal_share_full": 0.0671
+ },
+ {
+  "gene": "ACHA4",
+  "type": "pKi",
+  "n": 108,
+  "equal_share_full": 0.0648
+ },
+ {
+  "gene": "AGTR2",
+  "type": "pIC50",
+  "n": 83,
+  "equal_share_full": 0.0602
+ },
+ {
+  "gene": "ADA1A",
+  "type": "pKi",
+  "n": 67,
+  "equal_share_full": 0.0597
+ },
+ {
+  "gene": "GNRHR",
+  "type": "pKi",
+  "n": 74,
+  "equal_share_full": 0.0541
+ },
+ {
+  "gene": "AOFB",
+  "type": "pIC50",
+  "n": 180,
+  "equal_share_full": 0.05
+ },
+ {
+  "gene": "LOX5",
+  "type": "pIC50",
+  "n": 232,
+  "equal_share_full": 0.0388
+ },
+ {
+  "gene": "AA2AR",
+  "type": "pKi",
+  "n": 332,
+  "equal_share_full": 0.0361
+ },
+ {
+  "gene": "FAAH1",
+  "type": "pIC50",
+  "n": 434,
+  "equal_share_full": 0.0346
+ },
+ {
+  "gene": "TRPA1",
+  "type": "pIC50",
+  "n": 90,
+  "equal_share_full": 0.0333
+ },
+ {
+  "gene": "ALDR",
+  "type": "pIC50",
+  "n": 33,
+  "equal_share_full": 0.0303
+ },
+ {
+  "gene": "DPP4",
+  "type": "pIC50",
+  "n": 132,
+  "equal_share_full": 0.0303
+ },
+ {
+  "gene": "GASR",
+  "type": "pIC50",
+  "n": 33,
+  "equal_share_full": 0.0303
+ },
+ {
+  "gene": "CNR2",
+  "type": "pKi",
+  "n": 294,
+  "equal_share_full": 0.0272
+ },
+ {
+  "gene": "HRH1",
+  "type": "pKi",
+  "n": 38,
+  "equal_share_full": 0.0263
+ },
+ {
+  "gene": "AA1R",
+  "type": "pKi",
+  "n": 229,
+  "equal_share_full": 0.0262
+ },
+ {
+  "gene": "MCHR1",
+  "type": "pIC50",
+  "n": 115,
+  "equal_share_full": 0.0261
+ },
+ {
+  "gene": "TRPV1",
+  "type": "pIC50",
+  "n": 471,
+  "equal_share_full": 0.0255
+ },
+ {
+  "gene": "AOC3",
+  "type": "pIC50",
+  "n": 120,
+  "equal_share_full": 0.025
+ },
+ {
+  "gene": "SC6A9",
+  "type": "pIC50",
+  "n": 40,
+  "equal_share_full": 0.025
+ },
+ {
+  "gene": "CCKAR",
+  "type": "pIC50",
+  "n": 76,
+  "equal_share_full": 0.0132
+ },
+ {
+  "gene": "P2RX7",
+  "type": "pIC50",
+  "n": 610,
+  "equal_share_full": 0.0098
+ },
+ {
+  "gene": "LCAP",
+  "type": "pIC50",
+  "n": 218,
+  "equal_share_full": 0.0092
+ },
+ {
+  "gene": "HRH3",
+  "type": "pKi",
+  "n": 801,
+  "equal_share_full": 0.0075
+ },
+ {
+  "gene": "5NTD",
+  "type": "pIC50",
+  "n": 36,
+  "equal_share_full": 0.0
+ },
+ {
+  "gene": "ACHA3",
+  "type": "pIC50",
+  "n": 46,
+  "equal_share_full": 0.0
+ },
+ {
+  "gene": "CNR1",
+  "type": "pIC50",
+  "n": 31,
+  "equal_share_full": 0.0
+ },
+ {
+  "gene": "DHI1",
+  "type": "pIC50",
+  "n": 51,
+  "equal_share_full": 0.0
+ },
+ {
+  "gene": "AA3R",
+  "type": "pKi",
+  "n": 104,
+  "equal_share_full": 0.0
+ }
+]

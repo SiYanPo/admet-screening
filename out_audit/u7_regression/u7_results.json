@@ -1,0 +1,173 @@
+{
+  "n_test": 1996,
+  "coverage_targets": [
+    0.5,
+    0.6,
+    0.7
+  ],
+  "cost_grid": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.35,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "curves": {
+    "cov0.5": [
+      {
+        "c": 0.02,
+        "du": 0.57505,
+        "cov": 0.488
+      },
+      {
+        "c": 0.05,
+        "du": 0.55969,
+        "cov": 0.488
+      },
+      {
+        "c": 0.1,
+        "du": 0.53409,
+        "cov": 0.488
+      },
+      {
+        "c": 0.2,
+        "du": 0.48288,
+        "cov": 0.488
+      },
+      {
+        "c": 0.35,
+        "du": 0.40608,
+        "cov": 0.488
+      },
+      {
+        "c": 0.5,
+        "du": 0.32928,
+        "cov": 0.488
+      },
+      {
+        "c": 0.75,
+        "du": 0.20127,
+        "cov": 0.488
+      },
+      {
+        "c": 1.0,
+        "du": 0.07326,
+        "cov": 0.488
+      }
+    ],
+    "cov0.6": [
+      {
+        "c": 0.02,
+        "du": 0.51479,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.05,
+        "du": 0.50217,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.1,
+        "du": 0.48112,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.2,
+        "du": 0.43904,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.35,
+        "du": 0.37591,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.5,
+        "du": 0.31279,
+        "cov": 0.5792
+      },
+      {
+        "c": 0.75,
+        "du": 0.20758,
+        "cov": 0.5792
+      },
+      {
+        "c": 1.0,
+        "du": 0.10237,
+        "cov": 0.5792
+      }
+    ],
+    "cov0.7": [
+      {
+        "c": 0.02,
+        "du": 0.42896,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.05,
+        "du": 0.41976,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.1,
+        "du": 0.40443,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.2,
+        "du": 0.37377,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.35,
+        "du": 0.32778,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.5,
+        "du": 0.28179,
+        "cov": 0.6934
+      },
+      {
+        "c": 0.75,
+        "du": 0.20513,
+        "cov": 0.6934
+      },
+      {
+        "c": 1.0,
+        "du": 0.12848,
+        "cov": 0.6934
+      }
+    ]
+  },
+  "critical_points": {
+    "cov0.5": {
+      "tau_round6": 0.5823,
+      "realised_coverage": 0.488,
+      "c_star_round6": 1.1430810673229015,
+      "c_star_round4": 1.1431,
+      "baseline_risk": 0.8522,
+      "decided_risk": 0.2669
+    },
+    "cov0.6": {
+      "tau_round6": 0.7494,
+      "realised_coverage": 0.5792,
+      "c_star_round6": 1.2432531135353544,
+      "c_star_round4": 1.2433,
+      "baseline_risk": 0.8522,
+      "decided_risk": 0.329
+    },
+    "cov0.7": {
+      "tau_round6": 0.9938,
+      "realised_coverage": 0.6934,
+      "c_star_round6": 1.4190312925594868,
+      "c_star_round4": 1.419,
+      "baseline_risk": 0.8522,
+      "decided_risk": 0.4171
+    }
+  },
+  "caveat": "Regression endpoints have no false-PASS counterpart, so c_false_PASS is undefined and these c* values are in error units. They must not be plotted on the same axis as the classification c* values. This analysis demonstrates framework portability only and carries no inferential claim."
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "assay": "NR-AR",
+  "n": 7258,
+  "pos_rate": 0.042,
+  "n_test": 1452,
+  "auc": 0.7647
+ },
+ {
+  "assay": "NR-AR-LBD",
+  "n": 6751,
+  "pos_rate": 0.035,
+  "n_test": 1351,
+  "auc": 0.8491
+ },
+ {
+  "assay": "NR-AhR",
+  "n": 6542,
+  "pos_rate": 0.117,
+  "n_test": 1309,
+  "auc": 0.8454
+ },
+ {
+  "assay": "NR-Aromatase",
+  "n": 5815,
+  "pos_rate": 0.052,
+  "n_test": 1163,
+  "auc": 0.8425
+ },
+ {
+  "assay": "NR-ER",
+  "n": 6186,
+  "pos_rate": 0.128,
+  "n_test": 1238,
+  "auc": 0.7089
+ },
+ {
+  "assay": "NR-ER-LBD",
+  "n": 6948,
+  "pos_rate": 0.05,
+  "n_test": 1390,
+  "auc": 0.8193
+ },
+ {
+  "assay": "NR-PPAR-gamma",
+  "n": 6443,
+  "pos_rate": 0.029,
+  "n_test": 1289,
+  "auc": 0.8068
+ },
+ {
+  "assay": "SR-ARE",
+  "n": 5825,
+  "pos_rate": 0.162,
+  "n_test": 1165,
+  "auc": 0.8073
+ },
+ {
+  "assay": "SR-ATAD5",
+  "n": 7065,
+  "pos_rate": 0.037,
+  "n_test": 1413,
+  "auc": 0.8434
+ },
+ {
+  "assay": "SR-HSE",
+  "n": 6460,
+  "pos_rate": 0.058,
+  "n_test": 1292,
+  "auc": 0.7211
+ },
+ {
+  "assay": "SR-MMP",
+  "n": 5804,
+  "pos_rate": 0.158,
+  "n_test": 1161,
+  "auc": 0.8935
+ },
+ {
+  "assay": "SR-p53",
+  "n": 6767,
+  "pos_rate": 0.063,
+  "n_test": 1354,
+  "auc": 0.8001
+ }
+]

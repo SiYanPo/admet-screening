@@ -1,0 +1,1 @@
+{"endpoint": "DILI", "seed": 2, "epoch": 1, "n_test": 96, "auc": 0.7839, "acc": 0.6458, "c_star_S4_vs_CP": -0.012, "c_star_S4_vs_S1": 0.494}

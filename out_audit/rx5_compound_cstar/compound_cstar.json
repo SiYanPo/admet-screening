@@ -1,0 +1,119 @@
+[
+ {
+  "endpoint": "Ames",
+  "n": 1457,
+  "c_star_compound": 0.774,
+  "ci_lo": 0.6728,
+  "ci_hi": 0.8699,
+  "width": 0.1972,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "n": 406,
+  "c_star_compound": 0.1544,
+  "ci_lo": 0.0896,
+  "ci_hi": 0.2257,
+  "width": 0.1361,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "Bioavailability_MA",
+  "n": 128,
+  "c_star_compound": -0.1129,
+  "ci_lo": -0.4615,
+  "ci_hi": 0.1471,
+  "width": 0.6087,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP2C9_Substrate_CarbonMangels",
+  "n": 135,
+  "c_star_compound": 1.3561,
+  "ci_lo": 0.9771,
+  "ci_hi": 1.7218,
+  "width": 0.7447,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP2C9_Veith",
+  "n": 2419,
+  "c_star_compound": 0.9564,
+  "ci_lo": 0.8755,
+  "ci_hi": 1.0405,
+  "width": 0.165,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP2D6_Substrate_CarbonMangels",
+  "n": 135,
+  "c_star_compound": 1.184,
+  "ci_lo": 0.8159,
+  "ci_hi": 1.568,
+  "width": 0.7521,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP2D6_Veith",
+  "n": 2626,
+  "c_star_compound": 0.6465,
+  "ci_lo": 0.5812,
+  "ci_hi": 0.7168,
+  "width": 0.1356,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP3A4_Substrate_CarbonMangels",
+  "n": 135,
+  "c_star_compound": 1.1771,
+  "ci_lo": 0.8022,
+  "ci_hi": 1.5667,
+  "width": 0.7645,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "CYP3A4_Veith",
+  "n": 2467,
+  "c_star_compound": 0.8928,
+  "ci_lo": 0.8147,
+  "ci_hi": 0.973,
+  "width": 0.1583,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "DILI",
+  "n": 96,
+  "c_star_compound": 0.494,
+  "ci_lo": 0.2099,
+  "ci_hi": 0.8242,
+  "width": 0.6143,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "HIA_Hou",
+  "n": 117,
+  "c_star_compound": 0.2208,
+  "ci_lo": 0.125,
+  "ci_hi": 0.3291,
+  "width": 0.2041,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "PGP_Broccatelli",
+  "n": 245,
+  "c_star_compound": 0.7054,
+  "ci_lo": 0.3951,
+  "ci_hi": 1.0234,
+  "width": 0.6283,
+  "n_boot": 2000
+ },
+ {
+  "endpoint": "hERG",
+  "n": 132,
+  "c_star_compound": 0.2778,
+  "ci_lo": 0.1532,
+  "ci_hi": 0.4327,
+  "width": 0.2795,
+  "n_boot": 2000
+ }
+]

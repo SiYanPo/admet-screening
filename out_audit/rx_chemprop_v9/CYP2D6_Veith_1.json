@@ -1,0 +1,1 @@
+{"endpoint": "CYP2D6_Veith", "seed": 1, "epoch": 2, "n_test": 2626, "auc": 0.7744, "acc": 0.8458, "c_star_S4_vs_CP": -0.0075, "c_star_S4_vs_S1": 0.6465}

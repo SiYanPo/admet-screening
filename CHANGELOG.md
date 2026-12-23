@@ -1,5 +1,36 @@
 # admet-screening skill 变更日志
 
+## v4.46 审计深化与地基修复（2026-12-07，不升能力等级）
+
+- 补登记多轮新增模块的 domain_flag 写入点、公开 API、CLI 命令角色——
+  C2/api-usage/peer-review 审计此前正确失败，被误诊为"环境耦合"
+- 测试隔离：每个子会话独立 TMPDIR / PYTEST_DEBUG_TEMPROOT / ADMET_SCRATCH_ROOT
+- 双信号 abstention、负结果默认库等能力升级见 SKILL.md v4.46 补丁块
+
+## 外部源入口 + 两个静默失败（2026-11-28，doc 4.38，不升能力等级）
+
+**背景**：有人拿通用 ADMET 描述对照本 skill，问"SwissADME/pkCSM 为什么接不进来"。
+核查后发现三件事，两件是缺陷。
+
+**新增**
+1. **`adt import-external --tool swissadme|pkcsm`**：`source_health` 的 DEFAULT_PROBE
+   里有这两个源，`adt/adapters/` 下却无采集实现——能探测、取不到数。现支持
+   两者网页导出的 CSV 直接进长表。SwissADME 登记 37 列映射（单位全显式）；
+   pkCSM 纵向/横向两种导出都认；未映射列写 `unmapped_columns.csv`；缺
+   `--source-version` 时记 `not_disclosed`（不编版本号）。
+
+**修复**
+2. **C62-a normalize 对 CSV 静默空转**：`cmd_normalize` 用的 `read_compounds`
+   只认 TSV，CSV 整行被当一个字段丢弃 → "0 个分子" + 退出码 0。C50 修过同类
+   问题但只修了 bt/chembl，normalize 漏了。现走 `load_compounds_csv` + 列名别名
+   + 空输入 fail-fast。
+3. **C62-b ProTox-3 默认值进入统计**：无近邻时 LD50 恒 5000/class 5，此前只在
+   note 文本标注，`domain_flag` 仍是 `predicted`，会污染 benchmark/background。
+   现 `LOW_*` → `out_of_domain`。
+
+**实测**：SwissADME 18 条/9 端点、pkCSM 6 条/5 端点、CSV normalize 通过且
+空输入 `rc=1` 不写产物；pkCSM 的 Unit 列若写类型词（numeric）不覆盖真单位。
+
 ## 同行评审补丁（2026-11-22，doc 4.35，不升能力等级）
 
 **触发**：外部同行评审对 94/94/367 断言证据链提出四点质疑（分割乐观偏差、

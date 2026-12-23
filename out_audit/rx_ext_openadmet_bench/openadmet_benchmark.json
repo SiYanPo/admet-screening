@@ -1,0 +1,89 @@
+{
+ "source": "Zenodo 10.5281/zenodo.21504733",
+ "license": "CC-BY-4.0",
+ "split": "official ML-ready train/test",
+ "model": "RF300 on 8 RDKit descriptors",
+ "results": [
+  {
+   "endpoint": "LogD",
+   "n_train": 5039,
+   "n_test": 2270,
+   "spearman": 0.5529,
+   "r2": 0.2844,
+   "auc_median_split": 0.7686,
+   "threshold": 2.1
+  },
+  {
+   "endpoint": "KSOL",
+   "n_train": 5128,
+   "n_test": 2170,
+   "spearman": 0.3059,
+   "r2": -0.0893,
+   "auc_median_split": 0.6705,
+   "threshold": 131.0
+  },
+  {
+   "endpoint": "HLM CLint",
+   "n_train": 3759,
+   "n_test": 782,
+   "spearman": 0.2313,
+   "r2": -0.7013,
+   "auc_median_split": 0.5865,
+   "threshold": 16.4
+  },
+  {
+   "endpoint": "MLM CLint",
+   "n_train": 4522,
+   "n_test": 1170,
+   "spearman": 0.1007,
+   "r2": -2.0344,
+   "auc_median_split": 0.5612,
+   "threshold": 219.65
+  },
+  {
+   "endpoint": "Caco-2 Permeability Papp A>B",
+   "n_train": 2157,
+   "n_test": 1616,
+   "spearman": 0.3425,
+   "r2": -0.2705,
+   "auc_median_split": 0.7277,
+   "threshold": 9.82
+  },
+  {
+   "endpoint": "Caco-2 Permeability Efflux",
+   "n_train": 2161,
+   "n_test": 1616,
+   "spearman": 0.5781,
+   "r2": 0.0582,
+   "auc_median_split": 0.7796,
+   "threshold": 1.38
+  },
+  {
+   "endpoint": "MPPB",
+   "n_train": 1302,
+   "n_test": 454,
+   "spearman": 0.375,
+   "r2": 0.0128,
+   "auc_median_split": 0.6396,
+   "threshold": 8.9
+  },
+  {
+   "endpoint": "MBPB",
+   "n_train": 975,
+   "n_test": 451,
+   "spearman": 0.5927,
+   "r2": -0.3184,
+   "auc_median_split": 0.817,
+   "threshold": 3.38
+  },
+  {
+   "endpoint": "MGMB",
+   "n_train": 222,
+   "n_test": 209,
+   "spearman": 0.5904,
+   "r2": -0.0537,
+   "auc_median_split": 0.8433,
+   "threshold": 4.425
+  }
+ ]
+}

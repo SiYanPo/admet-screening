@@ -1,0 +1,60 @@
+{
+  "tiers": [
+    {
+      "distance_bin": 1,
+      "novelty_range": [
+        0.0,
+        0.1733
+      ],
+      "n": 191,
+      "n_variance_high": 40,
+      "frac_variance_high": 0.2094
+    },
+    {
+      "distance_bin": 2,
+      "novelty_range": [
+        0.1739,
+        0.2414
+      ],
+      "n": 192,
+      "n_variance_high": 38,
+      "frac_variance_high": 0.1979
+    },
+    {
+      "distance_bin": 3,
+      "novelty_range": [
+        0.2418,
+        0.3163
+      ],
+      "n": 192,
+      "n_variance_high": 49,
+      "frac_variance_high": 0.2552
+    },
+    {
+      "distance_bin": 4,
+      "novelty_range": [
+        0.3176,
+        0.4661
+      ],
+      "n": 192,
+      "n_variance_high": 78,
+      "frac_variance_high": 0.4062
+    },
+    {
+      "distance_bin": 5,
+      "novelty_range": [
+        0.4694,
+        0.8899
+      ],
+      "n": 192,
+      "n_variance_high": 89,
+      "frac_variance_high": 0.4635
+    }
+  ],
+  "variance_threshold": 0.24,
+  "frac_spread_across_distance_bins": 0.2656,
+  "verdict": "no_common_mode",
+  "n": 959,
+  "label_positive": 602,
+  "note": "k=10 leave-one-out on hERG holdout with real y labels; replaces all-zero NPASS proxy"
+}

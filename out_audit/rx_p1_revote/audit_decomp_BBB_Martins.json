@@ -1,0 +1,33 @@
+{
+ "endpoint": "BBB_Martins",
+ "seed": 0,
+ "rows": [
+  {
+   "endpoint": "BBB_Martins",
+   "set": "S4 retained (B retained too)",
+   "n": 147,
+   "B_error_rate": 0.1224,
+   "n_B_errors": 18,
+   "S1_error_rate": 0.1224,
+   "n_S1_errors": 18
+  },
+  {
+   "endpoint": "BBB_Martins",
+   "set": "S4 abstains, B decides (trigger response)",
+   "n": 65,
+   "B_error_rate": 0.0923,
+   "n_B_errors": 6,
+   "S1_error_rate": 0.0462,
+   "n_S1_errors": 3
+  },
+  {
+   "endpoint": "BBB_Martins",
+   "set": "both abstain",
+   "n": 194,
+   "B_error_rate": 0.1289,
+   "n_B_errors": 25,
+   "S1_error_rate": 0.1186,
+   "n_S1_errors": 23
+  }
+ ]
+}

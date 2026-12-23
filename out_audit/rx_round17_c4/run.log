@@ -1,0 +1,15 @@
+hERG                 inter cov_S3=0.977 c*good=1.556 c*bad=0.000 c*S4=0.400
+hERG                 intra cov_S3=0.725 c*good=2.556 c*bad=0.000 c*S4=0.458
+DILI                 inter cov_S3=0.358 c*good=2.524 c*bad=0.000 c*S4=0.583
+DILI                 intra cov_S3=0.989 c*good=2.143 c*bad=0.000 c*S4=0.384
+BBB_Martins          inter cov_S3=0.963 c*good=1.308 c*bad=0.000 c*S4=0.185
+BBB_Martins          intra cov_S3=0.995 c*good=1.421 c*bad=0.000 c*S4=0.104
+Ames                 inter cov_S3=0.999 c*good=2.346 c*bad=0.000 c*S4=0.492
+Ames                 intra cov_S3=0.527 c*good=2.569 c*bad=0.000 c*S4=0.549
+HIA_Hou              inter cov_S3=1.000 c*good=1.000 c*bad=0.000 c*S4=0.216
+HIA_Hou              intra cov_S3=1.000 c*good=1.000 c*bad=0.000 c*S4=0.108
+PGP_Broccatelli      inter cov_S3=0.959 c*good=3.667 c*bad=0.000 c*S4=0.212
+PGP_Broccatelli      intra cov_S3=1.000 c*good=3.462 c*bad=0.000 c*S4=0.445
+Bioavailability_MA   inter cov_S3=1.000 c*good=1.158 c*bad=0.000 c*S4=0.380
+Bioavailability_MA   intra cov_S3=0.461 c*good=1.214 c*bad=0.000 c*S4=0.299
+wrote 14 rows

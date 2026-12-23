@@ -1,0 +1,30 @@
+[
+ {
+  "col_a": "PUBLIC___pIC50_CYP2C19_HUMAN_Biochemical_Public.csv",
+  "col_b": "PUBLIC___pIC50_CYP2D6_HUMAN_Biochemical_Public.csv",
+  "n": 829,
+  "equal_share": 0.871,
+  "pearson": 0.9829
+ },
+ {
+  "col_a": "PUBLIC___pIC50_CYP3A4_HUMAN_Biochemical_Public.csv",
+  "col_b": "PUBLIC___pIC50_hERG_HAMSTER_Cell_Public.csv",
+  "n": 1646,
+  "equal_share": 0.862,
+  "pearson": 0.9963
+ },
+ {
+  "col_a": "PUBLIC___LogER_Caco2_Public.csv",
+  "col_b": "PUBLIC___LogER_MCDK-MDR1_Public.csv",
+  "n": 563,
+  "equal_share": 0.833,
+  "pearson": 0.9729
+ },
+ {
+  "col_a": "PUBLIC___LogD74_Public.csv",
+  "col_b": "PUBLIC___LogPow_Public.csv",
+  "n": 287,
+  "equal_share": 0.383,
+  "pearson": 0.8522
+ }
+]

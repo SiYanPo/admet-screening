@@ -1,0 +1,1 @@
+{"endpoint": "HIA_Hou", "seed": 0, "epoch": 1, "n_test": 117, "auc": 0.4551, "acc": 0.7692, "c_star_S4_vs_CP": -0.039, "c_star_S4_vs_S1": 0.2208}

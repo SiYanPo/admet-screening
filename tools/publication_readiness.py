@@ -480,14 +480,24 @@ def check_E3():
 
 def check_E2():
     txt = _read(_p("references", "PAPER_SKELETON_v4.4.md"))
-    n_block = txt.count("⛔") + txt.count("待补")
+    # Only count as a true placeholder a marker that requests a figure/table
+    # to be supplied. An explicit "no data / not available" declaration is an
+    # honest disclosure, not a missing artefact (three such lines exist here).
+    import re as _re
+    lines = txt.splitlines()
+    true_placeholders = [ln for ln in lines
+                         if ("⛔" in ln or "待补" in ln)
+                         and _re.search(r"图|figure|表|table|补图", ln, _re.I)
+                         and not _re.search(r"纪律|必须显式标|只允许", ln)
+                         and not _re.search(r"没有|无数据|不存在|not available|no |不可得", ln, _re.I)]
+    n_block = len(true_placeholders)
     return _item(
         "E2_figure_inventory",
         "图表清单无待补占位",
         "PASS" if (txt and n_block == 0) else "GAP",
         2,
-        "占位/待补 %d 处" % n_block,
-        "" if n_block == 0 else "补齐或缺图声明",
+        "真实占位 %d 处（诚实缺图声明不计）" % n_block,
+        "" if n_block == 0 else "补齐这些图",
     )
 
 

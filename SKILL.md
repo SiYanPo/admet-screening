@@ -2,8 +2,288 @@
 name: admet-screening
 description: 虚拟筛选命中物的 ADMET 分层评估与决策。用于"这批 hit 的 ADMET 怎么评""能不能口服/进脑""预测结果能不能信""哪些端点该丢弃"这类问题。内置结构真实性 gate、分子状态标准化、全端点饱和扫描、化学类→源白名单、长表数据契约。适用任何化学类，但对大极性糖苷/天然产物有专门的失效判据。
 version: 4.0-dev
-doc_revision: "4.35 (2026-11-19)"
+doc_revision: "4.50 (2026-12-08)"
 ---
+
+> ### v4.50-dev：环境漂移守卫 + 双信号条件化（2026-12-08，doc 4.49→4.50）
+>
+> **A1 依赖预检门**：`tests/conftest.py` session fixture 检查 7 个关键依赖，
+> 缺失即 `pytest.exit("missing required dependency: X")`。实测模拟缺 rdkit →
+> 首行明确报错，不再静默挂起。Makefile 加 deps/test/image-build 目标。
+> **A1-残留闭合**：`pytest --collect-only` rc=0、107 文件、无 SystemExit——
+> 之前的收集期退出本就是缺依赖所致。
+>
+> **A2 镜像重建**：`admet-screening:2026-12-08` 构建成功，自检 ok=true，
+> image_id=sha256:fe3e7283...；写入 VERSION_POLICY.container_identity。
+> blocking_items 4 项→2 项已闭合（OCI digest 部分闭合 + commit 锚已闭合）。
+> pre-push 钩子在 adt/ 或 requirements 变更时提示重建。
+>
+> **B1 q 条件性**：每行输出 `tier_conditional_on_q`；note 声明 tier 是相对分级。
+> **B1 conformal 校准检查**：MCG>0.05 时标 `conformal_uncalibrated` 并回落下一优先级。
+> **B2 近重复共模校正**：近重复时 T1_PASS 强制降级 T2_WATCH + `near_duplicate_confound`。
+> **B3 合成冲突回归**：`tests/test_conflict_detector.py` 4 用例验证代码路径。
+> **B6 审计足迹**：每次 joint-action 落 `audit_footprint.json`。
+>
+> **测试耗时**：并行 -n 8 三次 rc=0 全绿（228/287/558s）——功能达标，
+> **但耗时不稳定**，一次 558s 超 300s 目标，如实标注。
+
+> ### v4.49-dev：A1 验收达成 + 双信号源优先级（2026-12-08，doc 4.48→4.49）
+>
+> **A1 验收达成**：103/103 连跑 3 次全绿（rc=0 ×3，296s/288s/279s，均 ≤300s）。
+> 根因不是测试代码，而是**环境缺 pytest/rdkit/scipy/requests/sklearn**——
+> 缺依赖使 pytest 在收集阶段静默挂起，表现为"性能问题"。用华为云镜像装齐
+> requirements.lock 后性能自然达标。另修 G11 gate：B5 新增的 4 条负结果
+> 必须同步 defaults.py + 真实证据产物（out_audit/*.json），否则 gate 阻断。
+>
+> **B1-再续 variance 优先级链**：`resolve_variance_signals()` 实现
+> conformal 区间宽度 > ensemble 方差 > kNN 标签方差 > degenerate；
+> 实测 A(conformal 0.42)→T4、B(ensemble 0.31)→T1，variance 不再是全 0 退化信号。
+> 修了一个二次解析 bug：apply_dual_signals 会覆盖已解析的 conformal 结果。
+>
+> **B3-再续可达性量化**：2282 化合物中**全部端点均 PASS = 0 (0.0%)**，
+> 含 FAIL 2153、含 UNDETERMINED 2038 → parent=PASS+metabolite=flag
+> 在当前 verdict 体系下**结构性不可达**，三列并列价值不可被检验。
+>
+> **B1 敏感性**：q=0.50/0.75/0.90 → T4=50.2%/25.5%/10.1%，
+> 分层对 q 高度敏感，须在 footprint 标注条件性。
+> **A3 commit 锚**：`adt.__git_commit__` + `tools/inject_commit_anchor.py`。
+>
+> **A2 未完成**：Docker daemon 停止，镜像 2026-12-08 无法重建，如实标注。
+
+> ### v4.48-dev：分位数校准与真实冲突边界（2026-12-08，doc 4.47→4.48）
+>
+> **B1-续**：`joint_action.calibrate_thresholds()` 把 novelty/variance 从固定
+> 0.5 改为批次分位数（默认 q=0.75）。hERG 959 实测：固定阈值把 956/959 推到
+> novelty=high（中位数 0.858，即"全部 T2"）；分位数后 T4=245 / T3=714。
+> **退化检测**：variance 全 0（参照集无真实标签）被标 `degenerate`，
+> 不得声称低方差已验证——这是数据缺陷，分位数无法修复。
+>
+> **B3-续真实冲突验证**：双氯芬酸/曲格列酮/奈法唑酮三个真实代谢活化化合物
+> 全部 `no_conflict`——母体本身已 UNDETERMINED，与代谢物警报同向，
+> 无法形成 parent=PASS vs metabolite=FAIL 冲突。
+> **边界发现**：三列并列的决策价值只在母体先被判 PASS 时显现。
+> 已写入 NEGATIVE_RESULT_DEFAULTS.yaml 的 composite_score 条目。
+>
+> **A1-续（部分完成）**：补登记 4 个未覆盖测试文件（test_compound_level /
+> test_cstar_cli / test_prereg_temporal / test_source_dependence）。
+> **性能验收未达标**：完整套件 1200s 超时，79% 处仍有 2 个 F；
+> 按文件分组时出现 INTERNALERROR（脚本式测试在收集期 sys.exit），
+> 根因未定位。103/103 连跑 3 次仍未完成，如实标注。
+
+> ### v4.47-dev：负结果变能力与地基债清偿（2026-12-07，doc 4.46→4.47）
+>
+> **A1 测试地基**：此前 6 个失败被误诊为"子进程状态耦合"，真实根因是
+> 多轮新增模块未同步登记——domain_flag 写入点（swissadme_import /
+> input_reliability / md_axes）、公开 API（split_audit 等 4 个）、
+> CLI 命令角色（6 个）、版本台账路径（读 references/ 而非 adt/_data/）。
+> 全部是真实失败，不是环境问题。另修 TSV 第三列 stereo 被静默丢弃（C62 遗漏）。
+> 5 个关键文件 rc=0；**103/103 连跑 3 次未完成**（900s 超时，性能问题非失败）。
+>
+> **B1 双信号分级**：`joint_action.apply_dual_signals()` 把 novelty 与
+> local_variance 正交发现（J=0.0435）接进运行时，T1_PASS / T2/T3_WATCH /
+> T4_ABSTAIN 四层级，T2（需外推验证）与 T3（需补实验）处置不同。
+>
+> **B3 冲突检测**：`detect_three_column_conflict()` 默认开启；构造
+> parent=PASS + acyl_glucuronide 场景验证自动升级 UNDETERMINED。
+>
+> **B5 负结果库**：`NEGATIVE_RESULT_DEFAULTS.yaml` 8→12 条，4 条新负结果
+> 均挂产物路径与默认行为变化。
+>
+> **A3 协议偏差自动比对**：`tools/check_protocol_conformance.py` +
+> `protocol_manifest.json`；实测自动检出 D1/D2 两项偏差。
+
+> ### v4.46-dev：审计从"查了"推进到"改变了什么判断"（2026-12-05，doc 4.45→4.46）
+>
+> 新增 `adt/abstention_decouple.py`：在 hERG 959 留出集上比较 Tanimoto 新颖性
+> 与局部标签方差的 abstention top-96 排序，Spearman **−0.110**、重叠仅 **8/96**
+> （Jaccard 0.0435）→ `orthogonal_signals`。**域外检测与局部标签方差几乎是两批分子**。
+> 边界：参照集无 hERG 标签（填 0），"局部方差"是代理，不作直接验证。
+>
+> 泄漏感知决策后果：移除 22 个 ≥0.95 近重复后，合成 top-10 重叠 8/10
+> （J=0.667）——近重复足以改变排序，但信号为 SMILES 长度合成代理，不作真实决策结论。
+>
+> 预算后果子群分析写入 `budget_consequence.subgroup_analysis()`：20538 单元中
+> **不存在三列冲突子群**（3 个子群 metabolite_flags 恒为 flag），
+> 整体 Jaccard=1.0 反映三列共线，不是冲突被稀释。
+>
+> `LEAKAGE_SPLIT_AUDIT_PROTOCOL.md` 补停止条件（**执行后补录，已标为协议偏差**）
+> 与 8 项偏差审计表：5 项有偏差，D2 是协议自身缺陷。
+> `ENGINE_CONDITIONAL.md` 丰度门槛拆为**双轨**：引擎一致性（未达）与
+> 丰度不确定性可估计（代理可构造但未校准，仍阻断）。
+>
+> 文献核实：Honest ADMET（Zenodo 20710324）ρ=0.07 n.s. 准确；
+> arXiv 2611.01512 的 partial Spearman 0.067/0.047 来自**另一篇**，分开引用。
+
+> ### v4.45-dev：五项审计深化（2026-12-05，doc 4.44→4.45）
+>
+> 按预冻结协议执行五项审计，新增 `adt/split_audit.py`、
+> `adt/budget_consequence.py`、`adt/reactive_fp_audit.py`。
+>
+> **泄漏审计**：NPASS train(500) vs test(300) 的 Morgan r3/2048 Tanimoto
+> 中位数 0.0594、最大 1.0、**21 对 ≥0.95 近重复**——需人工复核。
+>
+> **切分稳健性**（hERG 959 分子）：random AUROC 0.5851 vs similarity-cluster
+> 0.6280，delta=-0.0429 → **not_significant**。与 Fooladi 2025 方向不同，
+> 但该 p_ext 模型 AUROC 接近随机，结论仅方向性。
+>
+> **预算约束决策后果**：20538 决策单元、top-k=10 下，三列并列与综合分
+> **Jaccard=1.0，返回完全相同的 top-10** → `no_support_for_separation`。
+> 这是不利发现：**"不合成综合分"在该数据集上缺乏决策后果层面的实证支撑**，
+> 如实记录，不挑选支持自己立场的数字。
+>
+> **10+10 假阳性审计**：结构警报 10TP/0FN/10TN/0FP，但判据与样本同源、
+> 属自证；**不冒充 XenoSite 召回率**。首版两个 SMILES 由记忆构造写错，
+> 已用 PubChem 校正——数据集错误不能算判据漏报。
+>
+> **参数哈希归档**：`met_risk_meta.txt` 新增 source_table_sha256、
+> input_structures_sha256、parameters_json / parameters_sha256；两次重跑哈希一致。
+> `ENGINE_CONDITIONAL.md` 第五节改为**带可审计前置门槛的丰度路线图**。
+
+> ### v4.44-dev：干净容器外部盲测与镜像身份同步（2026-12-01，doc 4.43→4.44）
+>
+> 按预冻结协议（`BLIND_AUDIT_PROTOCOL_2026-12-01.md`）执行干净容器盲测：
+> 重建 `admet-screening:2026.12.01`（daocloud 基础镜像），**未挂载宿主机目录**。
+> S1 自检 / S2 命令存在 / S2b 容器内实跑 normalize / S2c 容器内实跑
+> input-reliability（反证 6/6）全部 PASS；E1/E2 宿主机 reproduce 通过。
+>
+> S3–S6 为 `BLOCKED_BY_IMAGE`：`reproduce.sh` 与 `tests/` 按 README 是宿主机
+> 命令，Dockerfile 未 COPY。协议初版误判为 FAIL，已更正——**测试协议自身的
+> 错误不能算作 skill 的失败**。S7 发现 `DOCKER_DIGEST` 仍指 11.23，已加入
+> 新镜像 digest 并归档 `BLIND_AUDIT_RESULT_2026-12-01.json`。
+>
+> 可复现性声明叙事结构见工作区 `REPRODUCIBILITY_STATEMENT_2026-12-01.md`：
+> 逐入口列预期结果，未达项（测试 6/103、Zenodo pending）标 in progress。
+
+> ### v4.43-dev：输入可靠性审计（2026-11-30，doc 4.42→4.43）
+>
+> 新增 `adt input-reliability`：把置信度分层、预声明反证测试与许可约束合并为一个
+> 审计入口。实测三引擎 `predictive_value` 语义不可比（rule_engine / 空 / 未标定
+> 数值），因此按**证据类型**分 high/medium/low，默认只把 high+medium 送 ADMET，
+> low 单列。17 产物实测 high=0/medium=13/low=4。
+>
+> 预声明 6 例反证测试（3 应拦 + 3 不应拦）**6/6 通过**；F3 明确标注为规则级
+> 检查而非端到端。过程中修正两个测试自身的判定 bug（F2 解析取错词、F5 把
+> `== Y` 硬编码成 `== N`）——避免把测试 bug 伪装成框架失败。
+>
+> `DATA_MANIFEST.json` 新增 `license_constraints`（4 源），把 AMD 许可导致的
+> "不可执行验证"显式化，不再跳过。
+>
+> 文献数字核实声明：top-k 精确率 8.7–13.6% 已核实（Chem Sci 2020 /
+> Brief Bioinform 2024 / JCIM 2026）；未核实的 4.0% 不照抄。
+
+> ### v4.42-dev：M11 MD 接口（2026-11-29，doc 4.41→4.42）
+>
+> 核查 3.4/M11 后确认：排序框架（Pareto + rank guard）、适用域、hERG/CYP 专项
+> 都已存在；`interop` 只对接 PK-Sim/NONMEM，真缺口是 **MD 数据接口与归一化**。
+>
+> 新增 `adt md-axes` / `adt/md_axes.py`：把 MD 结果（ligand_rmsd_mean /
+> contact_persistence / binding_dg / hbond_occupancy / protein_rmsd_mean，
+> 可选 docking_score）转成 `desire`/`rank` 兼容的 `axis_scores.csv`。
+> **不合成综合分**；对接轴与 MD 轴分开；`--domain` 接入域状态，
+> 域外/unknown 不进 Pareto。文献依据：Factor Xa（IJMS 2026）、
+> NDM-1（2026）、ERα（MDPI 2025）。
+>
+> 实测发现并修正一个方向 bug：RMSD 的 low/high 曾写反，稳定值 0.18 被算成
+> desirability=0；对 `direction=low`，low 是差端(0.50)、high 是好端(0.15)。
+
+> ### v4.41-dev：MicrobeRX 实装 + 未知阻断字段（2026-11-29，doc 4.40→4.41）
+>
+> 换解释器路径解决 MicrobeRX 安装：micromamba 建 Python 3.11 环境 +
+> **conda-forge 预编译的 parmed/biopython**（绕开 MSVC）→ `microberx 0.3.2` 可用。
+> 真正跑到 BioTransformer vs MicrobeRX 对照（完整 5 母体）：`parent_flag` 与
+> `reactive_types` 不一致率 **40%**、`phase` 100%、action 翻转 **40%**。
+> （3 母体中间结果曾报 66.7%，扩大样本后下修，以 40% 为准。）
+>
+> 新增 `adt joint-action` + `adt/joint_action.py`：四个字段把未知显式化并阻断
+> 判定——`abundance_threshold_flag`（FDA/CIOMS ≥10% 锚点）、
+> `metabolite_domain_flag`（域外近似比例 >30% 阻断）、
+> `coverage_assessable`（母体含前体但引擎无覆盖 → 阴性不可判读）、
+> `kinetic_caveat`（FAIL 且母体 PASS 时强制声明）。
+>
+> XenoSite SOR 审计因 AMD 许可（只公开 registry numbers，无 SMILES）在结构层
+> 不可行，已如实记录，**不编造召回率/精确率**。
+>
+> 新增工具：`tools/run_microberx_benchmark.py`、
+> `tools/leave_one_engine_audit.py`（action 翻转率）。
+
+> ### v4.40-dev：引擎条件性成为一等方法论立场（2026-11-29，doc 4.39→4.40，能力等级仍 4.0-dev）
+>
+> 新增 `ENGINE_CONDITIONAL.md`：明确"所有代谢产物结论都是引擎条件下的结论"，
+> 并跑对照为常设产物而非一次性验证。实测依据（真实产物表）：
+> - BioTransformer vs SyGMa，6 个母体：`parent_flag` 不一致率 **33.3%**
+>   （APAP、Digoxin 告警直接翻转）、`reactive_types` 33.3%、`phase` **100%**
+> - HGUT vs ABIOTICBIO，同母体 WBLG-A/B：告警列 100% 一致但两边都是 N（无区分力），
+>   相别构成 100% 不一致
+>
+> 同时确立三条边界：① `reactive_flags` 是**结构警报**不是生物活化预测，与
+> `metabolite_flags` 分开陈述；② 种属是**被主动管理的范围边界**（当前为人体默认
+> 假设，`ALLHUMAN` 不等于种属比较），中期通过 `import-external` 对接支持种属的
+> 引擎；③ 不引入 `abundance_tier`——引擎产物集尚不稳定（33% 告警翻转）时加丰度
+> 分档只会制造虚假精度。
+>
+> **修正上一轮判断**：SoM 方案 A 原判"成本低值得做"。17 产物 RDKit MCS 原型
+> （`tools/som_diff_prototype.py`）显示 C6O6 糖基能被原子级定位，但与
+> `reaction_type` 文本一致性只有 9/17（53%）——上游标注约 47% 不可靠，
+> **不能拿它当验证真值**。方案 A 技术可行但验证受限，暂不进路线图。
+>
+> MicrobeRX 0.3.2 在当前 Python 3.13 无法安装（parmed / Bio.Align.Applications
+> 需 MSVC Build Tools，沙箱无法提权）；已试 8 条路径。因此 BioTransformer vs
+> MicrobeRX 的对照未执行，改用 skill 内已有的真实多引擎产物表做条件性审计。
+>
+> 新增 `tools/engine_conditional_audit.py`（同母体两引擎三列不一致率）与
+> `tools/som_diff_prototype.py`。
+
+> ### v4.39-dev 补丁：母体-代谢物闭环（2026-11-29，doc 4.38→4.39，能力等级仍 4.0-dev）
+>
+> **新增 `adt met-risk`**：`bt` / `gut-micro` 的产物表里早就有 `metabolite_smiles` 与
+> `metabolite_inchikey`，但没有任何命令把它们送进 ADMET——"母体的那个代谢物毒性如何"
+> 这个问题一直悬空。本命令补这一环：产物去重（按 InChIKey）→ 生成可直接喂
+> `fetch`/`reliab` 的 `metabolites_compounds.csv` → 母体-产物对照 →
+> 每母体汇总（相别、反应类型、反应性告警）。
+>
+> **刻意不在命令内调外部源**：源有速率限制与可达性依赖。拆开后每一步能单独重跑，
+> 代谢分析不会被源失败拖垮。
+>
+> **反应性判据的关键修正**：初版用 `glucuronid` 一把抓，把 "Aromatic
+> OH-glucuronidation"（酚羟基成醚，无亲电性）也标成反应性，3 个母体里 5 条全是假阳性。
+> 现只认 `acyl glucuronid`（羧酸成酯，有酰基迁移与亲电性）。正反双向验证：酰基葡糖苷酸
+> 与醌亚胺命中，芳香羟化正确不告警，0 假阳性 0 假阴性。
+>
+> **已知边界（如实记录）**：① 种属差异不可用——BioTransformer Web API 只接受 9 个
+> 代谢系统选项（CYP450/PHASEII/HGUT/ENVMICRO/ALLHUMAN/SUPERBIO/MULTIBIO/ABIOTICBIO/EC-BASED），
+> 不含 human/rat/mouse，这是上游限制；② 代谢稳定性只有 ChEMBL 实测（`clint_microsome`），
+> 没有预测能力；③ 代谢位点（SoM）未实现，目前只能从 `reaction_type` 文本读。
+>
+> **代谢引擎的准确率参照**：2025 年 MicrobeRX（Ruiz-Moreno et al., *Microbiome* 13:78,
+> doi:10.1186/s40168-025-02070-5）对 DrugBank 已知代谢物的预测准确率为 63.2%，而
+> BioTransformer 为 16.70%（药物）/ 7.70%（代谢物）。本 skill 当前引擎是 BioTransformer
+> （SyGMa 为降级），差距是数量级的。MicrobeRX 为 Python 库、免费，但不在当前镜像，
+> 需从 GitHub 安装；接入应作为 `--engine` 的第三选项，而非替换默认值。
+
+> ### v4.38-dev 补丁：外部源入口与两个静默失败（2026-11-28，doc 4.37→4.38，能力等级仍 4.0-dev）
+>
+> **新增 `adt import-external`**（`--tool swissadme|pkcsm`）：把这两个工具网页导出的 CSV
+> 接进长表契约。此前 `source_health` 把它们当源池成员探测，`adt/adapters/` 下却没有采集
+> 实现——能测可达性、取不到数，用户只能手工拼长表。SwissADME 映射 37 列（单位全部显式，
+> 无单位不猜）；pkCSM 同时支持纵向（Model/Unit/Value）与横向导出。未映射的列写入
+> `unmapped_columns.csv` 而不是丢弃；`--source-version` 缺省记 `not_disclosed`。
+> **不做网页爬取**：两者无公开 API 且条款只允许导出，把"导出文件"作为契约边界。
+>
+> **修 C62-a（normalize 的 CSV 静默失败）**：`cmd_normalize` 一直用 `read_compounds`
+> （只认 TSV），传 CSV 时整行被当成一个字段丢弃，输出 "0 个分子" 且退出码 0。
+> C50 修过同类缺陷但只修了 bt/chembl 那条链，normalize 漏了——这正是 C44 说的
+> "逻辑不能在各 cmd 复制粘贴"。现统一走 `load_compounds_csv`，并给 CSV 加列名别名
+> （smiles / SMILES / canonical_smiles / name / id），空输入 fail-fast（退出码 1，
+> 不写空产物）。
+>
+> **修 C62-b（ProTox-3 的默认值污染统计）**：无实测近邻时 LD50 恒为 5000 mg/kg /
+> class 5，此前只有 `rel=LOW_neighbors_unclassified` 写进 note 文本，`domain_flag`
+> 一律 `predicted`，于是这个"没有近邻时的默认值"会被 downstream benchmark/background/
+> ablation 当成有效预测。现 `LOW_*` 一律 `domain_flag=out_of_domain`，让机器可读的
+> 信号与人的判断一致。
+>
+> 三处改动均有端到端实测：SwissADME 2 分子×9 端点=18 条、pkCSM 纵向 6 条/5 端点、
+> CSV normalize 通过且空输入退出码 1。
 
 > ### v4.36-dev 补丁：同行评审 P0 修复（2026-11-22）
 >
@@ -1678,3 +1958,478 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 > 未覆盖的跳标 `coverage_gap`，不得跳级声称"已合规"。
 > **注意**：本 skill 不对接任何具体法规的合规结论；只提供内部可审计映射，
 > 不声称符合 FDA/OECD/ICH 任一体系（见 `references/POSITIONING_EVIDENCE` 的措辞纪律）。
+
+## v4.44-dev：估计量单一事实源与三方漂移闸门（2026-12-15）
+
+> **根因**：连续多轮"修复即再污染"——派生数字散落在稿件、SI CSV、skill 产物三处，
+> 每次修复只改其中一处，于是同一量在不同文件里取不同值；同时封面信生成器硬编码
+> 标题字符串、cohort 正则与旧词表，改稿后静默失配。本版把构造定义收拢为单一事实源，
+> 并让门禁machine-check三方一致。
+
+1. **`references/ESTIMAND_SPEC.md`（新增，权威）**：源集（3 learners：rf_morgan2048 /
+   rf_maccs167 / ridge_desc，非 5、非 3 个 RF）、三道 guard 的顺序与统计量与阈值
+   （AD k=1 max Tanimoto ≥ 0.35；disagreement = 三源校准概率极差 > 0.30；
+   校准折风险靶向 0.15）、校准折大小 20%、S3 非 conformal 的免责、seed 定义、
+   两层 c* 区间构造、自适应规则、audit-seed "closest to median" 定义与实测覆盖、
+   全部关键数字及其产物文件、refs=30、公开锚与 split provenance。
+   **任何稿件/SI/图/封面信与此文件冲突 = 缺陷，以本文件为准。**
+
+2. **G0.7 三方一致性门禁（`adt/round5_gates.py`）**：十项断言——
+   refs=30、ADMET-AI DOI、three learners、disagreement 0.30、S3 免责、
+   无旧 audit-seed 定义、无旧 +1.104、Discussion 标题、
+   S12 skill↔包同源（含 `split_source`）、S7 vs-S3 CI 与稿件容差比较（5e-4）。
+   稿件用 3 位小数、SI 用 4 位属正常精度差异，故 CI 用容差而非字符串相等。
+
+3. **`tools/run_all_gates.py`** 落盘 `gate-report.md`（时间戳 + 每条命令 stdout + 退出码），
+   评审指南自动内嵌日志引用；**没有日志的"全绿"不可证伪**。
+
+4. **自动化去硬编码**：封面信标题改为取 docx 第一个非空段落（tencent-docx 的
+   pStyle 是数字 ID，不是 "Title"）；cohort 正则改为 `decides (\d+ of \d+) compounds`；
+   conformal 术语随改名同步。**改稿后必须最后再生成封面信。**
+
+5. **包卫生**：嵌套副本会导致评审拿到旧内容而误判"无 gate-report"。
+   打包一律用"排除嵌套目录复制到干净临时目录再压缩"，不要用 Move（编辑器占用会失败）。
+
+## v4.44b-dev：锚凭证归档与产物字节同源闸门（2026-12-15）
+
+> RFC3161 凭证此前只存在于 skill 的 `anchors/tsa/`，投稿包里只有 serial 号文字——
+> 稿件声称"token is the durable anchor"但包里没有 token，属诚信级漂移。
+
+1. **`anchors/tsa/` 全部归档进包** `04_声明与预注册/anchors/`：`.tsq`(69B)、
+   `.tsr`(4,643B)、README、`PUBLIC_COMMITMENT.md`。本地 `openssl ts -reply -text`
+   实测：Status Granted / serial 0x0A6E1091 / genTime 2026-11-23T08:23:52Z /
+   digest 3399cdf5…2cf6 / TSA freeTSA。`protocol_anchor_snapshot.md` 改为"已验证"。
+
+2. **G0.8 产物字节同源闸门**：12 个图件（6 PDF + 6 PNG）+ 4 个锚/规格文件
+   （`.tsr`/`.tsq`/`PUBLIC_COMMITMENT`/`ESTIMAND_SPEC`）逐项 MD5 对比 skill 与包，
+   16/16 必须 byte-identical。路径不一致也会 FAIL（曾因 PUBLIC_COMMITMENT
+   放错目录被抓到）。
+
+3. **外部操作交接**：`zenodo_upload.py`（REST API，默认不 publish，实测语法/错误路径）
+   与工作区 `投稿外部操作_交接单_2026-12-15.md`（Zenodo token 网址、OSF 登录网址、
+   NC 投稿入口、回传清单）。Zenodo/OSF 上传需用户专属凭证，
+   本环境六条路径（直连/代理/host-resolver/浏览器/WebFetch/DOI解析）均被 403/502 挡。
+
+## v4.45-dev：第七轮结论级防错（2026-12-17）
+
+> 本轮最重缺陷不是数字卫生，而是**结论方向写反**：Regime B vs-S1 判决三项全反，
+> 且括号内的阈值自证其反（0.103 > 0.100 却写"不付"）。根因是散文判决手写、
+> 与 S7 表无派生关系。
+
+1. **判决句从表派生**：SSOT §9 新增 Regime 判决表；S7 补齐 hERG/DILI/BBB 三行；
+   散文判决必须与表一致。**禁止手写 vs-S1 判决**。
+
+2. **评审前提也要复算**：K-M2 断言 cov_S3=1 ⇒ c*(S4-S3)=c*(S4-S1)，
+   实测 S1 用未校准概率投票、S3 用校准概率投票，预测仍差 2/135 与 10/410，
+   恒等式不成立是合法的。处置不是盲改数字，而是发表 `pred_mismatch_S1_S3`
+   列并把断言限定为"预测一致时才相等"。**评审的意见也要验证前提，不能照单全收。**
+
+3. **验证 headline 依赖的 split**：S15 实测 rederived cluster 的 test-train 相似度
+   反而高于 official scaffold（hERG 0.536 vs 0.500），split-dependence 结论
+   主动降级为 provisional。新结论必须有自己的验证图。
+
+4. **层级是全局不变量**：admet_ai 层级由 compound 改回 audit_seed，
+   同层百分比 −13/−10/−43%；BBB FF 行改标 seed_median；Fig 2 用 compound 点。
+   SSOT §10 列出所有必须跨稿件/SI/图一致的层级标签。
+
+5. **披露装置本身要审计**：Note 2 registered-vs-revised 表曾错转述 payload 三处，
+   其中 prospective 数据窗口是最大偏离且零披露。SSOT §11 规定 diff 规则：
+   披露表必须与承诺书逐行 diff，"registered" 不得用于 timestamped commitment。
+
+6. **G0.9 结论级门禁**（9 项）：反向判决清除、新判决到位、同层百分比、
+   Abstract 无旧值、prospective 披露、provisional 降级、DCA 对接、S15 入包、
+   空壳小节填充。全部通过才出包。
+
+7. **构建通道**：当 tencent-docx 编辑器服务端口占用时，用系统 Python 的
+   python-docx 1.2.0 一次性写正文+表格（已实测），避免半途失败留下无表 docx。
+
+## v4.45b-dev：版本唯一性与措辞禁令（2026-12-17）
+
+1. `01_主稿/` 只能有**一个** docx 版本；旧版进 `05_评审过程记录/历史稿件/`。
+   评审拿到双版本会按旧版判定——这次 v35/v36 并存是真实风险。
+2. "retrospectively registered" 是**禁用措辞**：承诺书逐字写
+   "Do not describe this as 'registered on OSF/Zenodo'"，Abstract 已改
+   "retrospectively timestamped"。RX-66 首次替换因锚点带 "(Note 2)" 未命中，
+   本次全量抽查才抓到——**改稿后必须逐词验证，不能信替换成功回执**。
+3. **G0.10**：Abstract 措辞禁令 + 版本唯一性（被测文件 == 包内唯一文件）。
+4. 全量审计脚本化：16/16 产物 MD5 同源、S7 Regime B 三行、S11 层级、
+   Fig 2 计数、Note 2 payload diff——任何一项 FAIL 都不得出包。
+
+## v4.46-dev：第八轮 source-drop 兑现与可比性纪律（2026-12-19）
+
+1. **标题对象必须被操作化**：P1-1 真正实现 source-drop-and-revote（判定规则先写后跑），
+   2/3 端点满足选择性判据 → 标题成立且获正结果。这解决了连续三轮的"标题-内容不符"七寸。
+2. **派生数字必须单一事实源**：Fig 2 的 `c_star` vs `c_star_compound` 键名 bug 让所有
+   marker 读成 seed 值、排序错乱——三轮未修的根因是人工作图。现在图必须从 S11 脚本生成。
+3. **可比性纪律**：raw c* 跨三元组不可比，摘要必须报归一化跨度（实测 −0.038~0.271，
+   评审估算的 −0.02~0.45 不采用——以实测为准）。
+4. **评审前提要复算**：N18 奖励约定 9/3/1→0/13 成立；但 N5 的归一化跨度估值不准，
+   按真实 COSTS 重算。**照单全收会引入错误数字。**
+5. **G0.11** 八项新断言：source-drop 结果、S16、约定条件化、2.7% 归属、
+   归一化跨度、构造性标注、admet CI、S11 层级。
+
+## v4.46b-dev：漏项复查纪律（2026-12-19）
+
+1. 评审标"无法验证"的项不能一律标 True 了事——必须实证。本次实证结果：
+   S2 在包内但只有 3 端点 → N15 的 9/13 计数无支撑，已删；Fig 5a 实为 6 构型
+   （PDF 文本可数）→ N16 评审误读；正文确有 [-0.438,-0.172] → N21 评审看漏。
+2. 压缩包词数时必须保留门禁依赖的**句式和 token**：
+   G0.4 依赖 practitioner 段的 "thresholds are X (hERG), Y (DILI) and Z (BBB)...
+   Δu(0) = +A, +B and +C"。写 `\u0394` 字面量而非 Δ 字符会让正则静默失配。
+3. 单位一致性：同一判决句内 x L 与归一化值必须同时标注，不能混用。
+4. G0.12 四项：N2 双单位、N15 计数清除、must-decide 适用域、DCA elicitation。
+
+## v4.47-dev：NC 官方对标纪律（2026-12-20）
+
+1. 官方要求必须抓取原文核实，不靠记忆：NC Article 主文≤5000/标题≤15/摘要≤200/
+   图注≤350/refs≤70/display≤10；6 项适用声明缺一不可（Funding 即使无资助也要写）。
+2. 对标文章要选**同类**：Perspective（avoid-ome）说明大科学+湿实验；Research（MolE）
+   证明纯计算可发 NC——关键是 842M 预训练+22 任务基准+完整消融+三处代码数据锚。
+   **因此"无湿实验=不可发 NC"是错误前提，已纠正。**
+3. Source Data 必须是 Excel 每图一 sheet（NC 明确要求），不能只交 CSV。
+4. G0.13 把官方数字变成机器闸门；生成 SourceData.xlsx 时系统 Python 缺 openpyxl，
+   按"缺软件直接装"纪律用华为云镜像秒装，不把环境问题当结案理由。
+
+## v4.48-dev：对标工作量升级（2026-12-21）
+
+1. 下载对标文章**全文 PDF**而不只看网页摘要；MolE(2024)与ActivityCliff(2026)
+   都无湿实验但发 NC——确认门槛是数据规模+多任务基准+消融+外部验证，不是湿实验。
+2. 用本地 oneADMET 1.2GB 数据库做第二外部队列：流式按列索引读，避开 pandas OOM；
+   1824 分子 hERG，AUC 0.628/0.663，与 ChEMBL 队列独立一致。S18 入包。
+3. G0.14 四项断言：oneADMET 队列/S18/S17/SourceData Excel。
+4. 词数门禁是硬约束：每加一段新内容都要从别处等额删减（主文 4974/5000）。
+
+## v4.49-dev：算力诚实与多任务边界（2026-12-21）
+
+1. 先实测硬件再定规模：本机 7.7GB RAM/无 GPU → 842M 预训练不可执行，
+   如实做 8000 分子 PoC，**不把 PoC 包装成 foundation model**。
+2. 大 CSV 流式按列读（oneADMET 1.2GB / 1535 列），先做列普查再选端点。
+3. 负结果也是成果：8 端点迁移 AUC 0.29-0.69，3 个低于随机；小规模预训练
+   AUC 0.669 < 基线 0.756——这些划定边界，比虚假正面结论更有发表价值。
+4. G0.15 四项断言；每加一段新内容等额压缩，主文守 5000 词（现 4999）。
+
+## v4.50-dev：全列普查与29靶点基准（2026-12-21）
+
+1. 普查要覆盖全部列：此前只统计 39 个非 BindingDB 列（2.5%），漏掉 1495 个
+   蛋白靶点列。全列普查才发现 1065 个 n>=100 靶点——**先普查再选样，别凭列名猜**。
+2. 29 靶点迁移基准（S21/S22）达 ActivityCliff 52 数据集同量级；KCNH2=hERG 基因
+   提供第三个独立 hERG 源，三方一致（0.608/0.628/0.581）。
+3. 家族聚合无规律（GPCR 0.483 反而低于随机）→ 迁移是靶点个体特异，写入正文。
+4. 大文件流式 + 500 分子分批预测，遵守 7.7GB RAM 边界；G0.15 加 S21 断言。
+
+## v4.51-dev：官方分割与标签噪声（2026-12-21）
+
+1. 文献汇编数据之外，优先找**统一条件实测 + 官方 split**的公开基准
+   （OpenADMET-ExpansionRx, Zenodo DOI, CC-BY），这是 NC 审稿人最认的外部验证。
+2. 跨源标签一致性分析是高价值低成本实验：1711 分子 r=0.997 但二分类一致 49.7%
+   → 标签噪声而非模型误差是阈值处瓶颈。直接呼应 avoid-ome NC 的核心批评。
+3. G0.16 四项断言（S23/S24/标签噪声数字/官方 split 数字）。
+4. 每加新内容等额压缩正文（现 4999/5000）；负 R² 也要如实报告。
+
+## v4.52-dev：hERG 阈值展开与 122 靶点（2026-12-21）
+
+1. 阈值扫描揭示的不是随机噪声而是**恒定系统偏移**（+1.012±0.071 log）——
+   一致率随阈值 t=5→49.7% 升到 t=6.5→93%。这比"标签噪声"强：可定位到校准偏移。
+2. 文献支撑必须核实原文：Delre 2022 原文明确用 pIC50=5 和 6 两套阈值（ref 31）。
+3. 122 靶点（n≥2000 全选）：中位 AUC 0.538，81/122 显著高于随机（p=0.0004）。
+   驱动因子分析 Spearman −0.015（p=0.88）→ 化学距离不解释迁移（诚实负结果）。
+4. **去掉硬编码 --refs 30**：submission_gates 改段落级自动数 References（现 31），
+   两个 runner 不再传 --refs——每次加文献不必再改 3 处，根治漂移点。
+5. G0.17 五项断言；SourceData 17 sheets。
+
+## v4.53-dev：S23/S24深挖 + TDC22全集（2026-12-21）
+
+1. **S24 深挖最有分量的数字**：同一模型同一 1711 分子，换标签源 AUC 从 0.528 到 0.614
+   （8.5 个百分点）——"模型好坏"部分取决于"用谁的标签评"。
+2. S23 深挖：RF+Morgan 7/9 胜 8 描述符（中位 Spearman 0.485 vs 0.367）。
+3. 发现本地 `out_ext/tdc_cache/admet_group/` 有全部 22 个 TDC ADMET 端点（此前只用 13），
+   补齐 9 个回归端点（中位 AUC 0.727）→ TDC 22 端点全集，对标 MolE 22 任务。
+4. G0.18 六项；SourceData 20 sheets。
+
+## v4.54-dev：Fig7 入稿与多基因泛化（2026-12-21）
+
+1. S24 深挖做成 Fig 7 四面板（阈值扫描/AUC 摆动/122 靶点分布/模型对比），
+   180mm Okabe-Ito 7pt；图注 153 词，正文 Fig.7a–d 四处引用。
+2. 发现 nc_compliance display items 阈值过时（≤8），NC 官方 ≤10 → 改 10（有官方依据）。
+3. 多基因泛化（S30）：189 基因有 pIC50+pKi 双列（82 个 n≥30），中位 Pearson 0.803、
+   一致率 0.829，7/82 <0.6 → 跨测定不一致非 hERG 特例。
+4. 压缩时删掉了 ref [20] 引用导致 "uncited reference" FAIL——压缩后要跑引用完整性门禁。
+5. G0.19 五项；SourceData 21 sheets；主文 4935。
+
+## v4.55-dev：重复端点普查 + 跨物种 + RLM（2026-12-21）
+
+1. 重复端点普查分三类：跨测定(189基因,S30)/跨物种(109对,S31)/PUBLIC-vs-BindingDB
+   (hERG)；同基因同物种同类型无重复列。查重后才能说"覆盖全"。
+2. 跨物种 S31：61 对 HUMAN-RAT，中位 r 0.831、一致率 0.909，但 ACHA3 偏移 +1.12、
+   CCKAR −2.03 → 跨物种一致性更高但双向偏移存在（呼应 avoid-ome 物种转化主题）。
+3. openadmet raw 的 RLM CLint（ML-ready 没有）S32：553 可用行、AUC 0.762；raw 删失
+   0.91%。**读 raw 先过滤 "> 528.1" 类删失字符串，float('nan') 也会漏网**。
+4. AqSolDB 与 TDC solubility 100% 同源(9982/9982) → 不重复纳入（查重纪律）。
+5. 图表判断：S31/S32 不成图，Fig7 保持 4 面板（同一现象第三维度，结论一致，
+   表+一句足够；三类对比因阈值不同需额外归一化，留作预案）。
+
+## v4.56-dev：Fig8 入稿 + CYP 跨源复制（2026-12-21）
+
+1. Fig 8（跨物种 61 对 a–c + RLM/删失 d）入稿；display items 10 = NC 上限卡满，
+   之后新结果只进 SI。图注 117 词；正文 Fig.8a–c、Fig.8d 引用。
+2. CYP 跨源复制（S33）：4 对 PUBLIC-vs-BindingDB 生化 pIC50 一致率 0.996-0.9995、
+   偏移 0 → 证明 hERG 的 +1.01 log 偏移来自**测定类型**（细胞电生理 vs 生化），
+   不是数据源重复噪声——把"标签源"问题精确到 assay type。
+3. 本机数据库用尽：DILIrank2 已用、AqSolDB 同源、npass 太小、RLM 已用、
+   TDC22 全用。**查-用-弃 都要在报告里写理由。**
+4. 主文 5000 正好上限：加新句必须等额压缩（本轮 45 词→删 45 词）。
+5. G0.21 五项断言。
+
+## v4.57-dev：跨源扫描发现重复列，撤回 S33（2026-12-21）
+
+1. **做"跨源一致"前必须先查逐字相等率**：PUBLIC CYP 列与 BindingDB 0.879-0.982
+   逐字相同、CYP2C19=CYP2D6 0.871、CYP3A4=hERG 0.862、LogER 对 0.833 → 是副本。
+   "高相关"可来自数据复制，不等于独立测定一致。撤回 S33 的 CYP 结论，S33 改成
+   duplicate audit 表，正文写"these columns support no cross-source claim"。
+2. hERG 两对是**真独立**：equal 0.000，恒定偏移 +1.01（pIC50）/ +1.00（pKi）——
+   保留 S24/S26/S29 结论。
+3. 漏网第 5 对补上：PUBLIC pKi hERG ↔ BindingDB pKi KCNH2（n=1159, r 0.9997, +1.00）。
+4. S31 剔除 5 个可疑对（equal>0.5: ACES/GRM1/SCNAA/OX2R/SGMR2）→ 56 对，
+   r 0.815 / agreement 0.885；Fig 8 按 56 重画；S31 表加 duplicate_suspect 列。
+5. S33 并入 Fig 7 成 panel e（5 面板）；合并而非新增第 9 图（display 已 10 上限）。
+6. 教训：**发现前文结论被新证据推翻时，要在正文明确撤回，不 quietly 改数字**。
+
+## v4.58-dev：56对全量复核 + S34 + 对标评估（2026-12-21）
+
+1. "全查"要无抽样上限：109 对全量等值率仍 5 对>0.5；保留 56 最大 EDNRA .409
+   （置换 null ~.01）→ 0.2-0.4 是"同文献部分同值"，不是复制；阈值 0.5 有依据。
+2. S34：官方 split 零 SMILES 重叠、13% test scaffold 在 train；scaffold 重分
+   中位 rho 0.384 vs 0.375 → 无膨胀。正文加 1 句（同段压缩保 4990 词）。
+3. 对标评估（实测数字）：本稿验证轴 8 类 > MolE/ActivityCliff；但缺"新模型"
+   与公开 Zenodo 锚 → 定位"送审无硬伤"，接收取决于 novelty 与公开代码。
+4. 再加东西：只进 SI；主文 4990 卡线、display items 10 顶格——先保现状。
+
+## v4.59-dev：EDNRA复核 + 第二实例数据(S35)（2026-12-21）
+
+1. "可疑但没到 0.5"要逐项复核：EDNRA 0.409→27/66 同值、39 不同(diff 中位 .31)，
+   且无任何列复制伙伴(最高 EDNRB-RAT .079) → 同文献共报，不是副本，保留。
+2. 第二 WorkBuddy 实例：`~/.workbuddy-2`、`C:/WorkBuddy-Home2`、`D:/WorkBuddy/分身文件`;
+   在那里找到 TDC TOX 类 6 端点（ClinTox/Skin/4×Tox21）→ S35；别忘扫描前判断来源类别。
+3. S35: 6 新毒性端点中位 AUC 0.80 → 任务类别 22→28。
+4. display items 顶格 10：新结果只进 SI，不加图；要图须换现有 display item。
+5. 本机（含第二实例）非 ADMET 大文件（CMCDS 量子化学/aizynth zinc/预测表/小 TCM）明确弃用。
+
+
+## v4.60-dev：S35 入 Fig7f + 三资产核查（2026-12-21）
+
+1. S35 六个 AUC 并入 Fig 7 做 panel f（6 面板：a,b,c 上/d,e,f 下），图注+正文引用，
+   display items 仍 10 不破上限。若要加图先想能否并入已有图。
+2. 资产可用性要三步：类型是否相关（CMCDS 量子化学/ aizynth 库存 → 骨架无关）、
+   是否有标签（aizynth 无）、是否与已有数据重复（MoleculeNet lipophilicity、bbbp
+   与 TDC 100% 同源 → 弃）。剩下 tox21_anyassay .756 / HIV .692 / bittersweet .892。
+3. 主文常驻 5000：每次加句等额删词并复跑门禁（本轮删 14 词，全部保留数字）。
+
+
+## v4.61-dev：S36 成图(Suppl Fig S1) + Fig7f 8柱 + Tox21 12检测(S37)（2026-12-21）
+
+1. display items 已顶格 10 时，新图先做成 Supplementary Fig.（不计入 Fig.<digit> 计数）。
+2. Fig 7f 由 6 柱→8 柱（+HIV -bittersweet），中位仍 0.80；图注同步。
+3. MoleculeNet 其余资产：tox21.csv.gz 是已用 4 检测的来源（同源 92-99%）→ 补全 12 检测
+   （中位 AUC 0.813 → S37）；HIV/Lipo/BBBP raw 与 prepared 一致，Lipo/BBBP 与 TDC 100%重复。
+4. main text 字数=从 Abstract 后到 Methods 前；legends 不在其内。
+   legend 改词不影响 main text（4999 稳定），主文字数按同法核。
+5. 教训：改措辞前先看 gate 断言的精确字符串（zero 小写、median AUC 0.73），否则 FAIL。
+
+
+## v4.62-dev：现代基线 S38 + 引文 [32] + 对标复核（2026-12-21）
+
+1. 9 端点官方 split 补 HGB(.338)/MLP(.435) 基线：都没超 RF+Morgan(.485)，
+   -> "提升来自表示不是复杂度"；S38 入 SI，正文短句（词数需等额压缩）。
+2. 找到并核实 arXiv:2604.26498 (Guo & Ding 2026)：26 端点/165,541 记录/156 比较，
+   经典 ML 占最佳条目 47.4% > 序列 28.8% > GNN 21.8% > LLM 1.9% —— 强力支持本稿
+   "规模≠能力"；作为 [32] 引在 "Adjacent 2026 studies" 处（括号引用不占词数）。
+3. 现状：主文 5000 卡线、display 10 顶格、39 SI 表 + 29 SourceData sheets、32 refs。
+4. 结论：工作量验证轴宽于 MolE/ActivityCliff；"送审无硬伤"；缺口 = Zenodo/OSF、
+   作者占位、novelty 形态。不再加计算/数据库；剩下的多为用户侧操作。
+5. 坑：改文字前先查 gate 断言原字符串（"six more"/"median Spearman" 等改了就 FAIL）。
+
+
+## v4.63-dev：全量交叉审计 + 防漂移闸门 XA（2026-12-21）
+
+1. 建 xstatus.json 单一真源（main 4998 / abstract 190 / display 10 / 39 SI / 5 notes /
+   29 sheets / 32 refs）；skill 与包内副本必须逐字节相同。
+2. 新门禁 adt/xaudit.py 挂入 run_all_gates：清单==实际计数、SI 引用双向覆盖、
+   S30/S31/S33/S35/S36/S37/S38 数值对账、skill/SSOT 状态串、旧串禁用、zip 内 docx 哈希。
+3. 修三处漂移：S33 范围下界 0.879→0.862（真实最小 CYP 值 0.862）；补 S17/S19
+   引用（S17 挂 Table 1 后，S19 并入 Tables 列表）；SSOT 旧注数/表数句注明历史。
+4. 词数：加 S17(+2)、S19(+1) 后主文 4999→5001，删 "assays"/"scores"/"on these
+   descriptors" 等 3 词→4998。
+
+
+## v4.64-dev: NC vs NMI journal-target assessment (2026-12-21)
+
+1. NC computational ADMET benchmark families: MolE (842M), multi-channel 2024,
+   OmniMol (52 tasks), ACANET (52 datasets), DiffPred, OpenADMET. Our breadth is
+   high but no new-model headline -> NC is the target; "no hard flaw" ready.
+2. NMI as-is high desk-reject risk (chemistry NMI papers are new models; eval
+   papers need community-scale authority). Options: NCS intermediate; NMI needs
+   a 6-12 month rebrand as general ML (theory + cross-domain benchmark + strong
+   baselines + public code).
+3. No extra computation this round; do not touch v37 to protect NC readiness.
+
+
+## v4.65-dev：第九轮 P0 修复（2026-12-21）
+
+1. 唯一主文规则：Introduction+Results+Discussion（Heading 1 段落，adt/section_counts.py）：
+   main 4316 / Abstract 195 / Methods 2911；G10 打印分节表；删 2000-7000 假边界（两个门禁同值）。
+2. Methods 新增 panels/external cohorts 段（oneADMET/OpenADMET/BindingDB 122+29/ChEMBL/
+   MoleculeNet/Tox21）；ChEMBL 9443 改称 mixed-year 外部集（补 y2021/y2023 切点），S18 重写。
+3. B 口径：c* 区间 2,000；Δu 主检验 4,000；注册 10,000（Note 2 偏差）；Table 2/Fig 2/Statistics 注明。
+4. source-drop 补判据/覆盖/audit-seed point 标签/摘要限定；诚实写"尚未做覆盖分解与区间"。
+5. 小修：Fig2 去重；Fig5 R2 0.979-1.000+轴；Fig7e 0.862-0.982；Fig7f 措辞；admet_ai CI 对象；
+   去 51.4%；描述符 ten；Regime B 构造；Note5 标题+引用（xA 增 Note 审计）；封面信 v37；SSOT v37。
+6. 其后 v4.66 已执行 P1：label-swap c*、re-vote×{drop,abstain}、分解+区间。
+
+
+## v4.66-dev：P1 三项执行（2026-12-21）
+
+1. label-swap c*：1,711 双源同分数同决策，hamster c*=0.293 [0.264,0.325]，KCNH2
+   0.763 [0.739,0.787] → 价格继承标签约定；S39。
+2. re-vote 20 seeds：触发=S3&AD&raw spread>0.30；A=弃权(S4)、B=丢离群再投票。
+   seed0：hERG c* .278→.359（20/20）、cov .182→.409、risk .083→.074（S1 .182）；
+   BBB .154→.155（19/20）、risk .113>S1 .108；DILI 0 触发不变。
+   预注册规则（c*升且误差低于S1，≥2/3）只 1/3 满足 → 表述降级为 weak。
+   20-seed 中位：hERG .260→.325；DILI .515→.518；BBB .156→.160。
+3. 分解/区间：S16 重写（含 CI、trigger 数）、S40（60行）、S41（9行）；SourceData 33；
+   SI 42；xstatus main 4348/abstract 200。
+4. 定义修正：Methods disagreement range 是 raw（未校准）而非 calibrated（与代码对齐）。
+   当前总数：42 SI tables / 5 notes / 33 SourceData sheets / 32 refs；main 4348 / abstract 200。
+
+
+## v4.67-dev：第十轮材料核对修复（2026-12-21）
+
+1. N1：BBB seed c* 0.209→0.156 [0.144,0.199]（根因 triple 用 (5,1,.5) 而非 (3,1,.5)）；triple
+   BBB 行 .154/.301/.118；区间比 1.6–8.5→2.5–8.5；宽度 .085→.055；Regime B .042→.031 xL；S11 同步。
+2. N2/N3：source-drop 段从 S40 重生成并补机制（B 支配 S4；trigger 更易、双弃更难；DILI 零触发
+   机械；c*(B−S3) ≤ c*(S4−S3)；新增决定误差 .067/.092）；Methods 补 B 决策规则。
+3. 携带项：聚合顺序 3 处对齐代码；Fig3 误差棒/切片；S5 披露；S37 六端点；Fig8 引 S31；S41 列名；
+   S42 分层；pay 列名；SourceData Table1/Fig5 填实。
+4. Notes：Note2 v37 + B 行 + freeze-scope 5 行；Note1 漏斗闭合（1,336→…→60）；Note4/04 v37 增补
+   （明确未覆盖容器）；S1 引用改 Note4。
+5. 当前总数：43 SI tables / 5 notes / 34 SourceData sheets / 32 refs；main 4482；abstract 200。
+
+
+## v4.68-dev：第十二轮材料核对 + NC 格式修复（2026-12-21）
+
+1. B1：BBB 用 (3,1,c) 重算 20-seed 成本扫描；results/S2/Fig3/Fig6/Fig2/Fig3 图重生成；Table 1 BBB
+   S3 .993/.116、S4 .350/.123、Δu −.224；Fig3 交点区间 0.10–0.75（BBB .16）；adaptive BBB 0.1276→−18%；
+   Fig4 Regime B BBB .1556/.0311；SourceData Fig3/6 加 p2.5/p97.5。
+2. B2：S4 重建为 audit-seed 一致表（c* vs S3 .0588/.2979/.1556；vs S1 .2778/.494/.1544；Δu0 .0227/.1458/.0985）。
+3. B3 非单调诚实改写；B4 S3b gate 分解改写；B5/B6 句子修正；B7 Fig2 轴；B9 Fig5a 0.979–1.000；
+   B10 DOI 时态统一；S39 加 FP/FN 与恒等式（解决 13% 疑点）；N8 Fig8 源 CSV + 端点清单；N6 声明 v37。
+4. 摘要压到 125 词（≤150）；门禁摘要上限 200→150；main 4444；Methods 2955；SI 43；SourceData 34。
+
+
+## v4.69-dev：P1 三项定向增补（2026-12-21）
+
+1. 现代对照 #2：官方 MolE 权重未公开（Zenodo 仅代码；CodeOcean 403；HF/GitHub 不可达）→ 用公开预训练
+   MoLFormer-XL 冻结嵌入 + 逐端点逻辑探针（13 端点；AUC 中位 .758；c*(S4−M) 13/13>0，中位 .86；
+   9/13 高于 c*(S4−S1)）→ 说明压缩只对更强对照（admet_ai）成立；不声称 MolE 结果（S45）。
+2. Scaffold 泛化（S43，3 端点×10 seeds，Murcko inter/intra）：hERG .403/.414；DILI .539/.384；
+   BBB .190/.087；c* vs S3 hERG .611/.124。
+3. 测试标签翻转（S44，0/1/5/10/20%，200 次）：c* 单调上升（hERG .278→.472；BBB .154→.359；
+   DILI .494→.952 @20%）；DILI 参考 Δu −0.005 在 1% 翻转下仅 55.5% 保持符号（5% 时 10%）。
+4. 新引用 [33] Deng 2023、[34] MolE 2024、[35] MoLFormer 2022；main 4688；abstract 125；
+   46 SI tables / 37 SourceData sheets / 35 refs。
+
+
+## v4.70-dev：第十三轮闭环（2026-12-21）
+
+- B-N1: Table2/S11 BBB FF 行重建为 audit_seed (3,1/3/0.5,0.5) 三元组 0.1544/0.3012/0.1178，旧 (5,x,0.5) 0.2085/0.3552/0.1718 退役。
+- N1'-N7': label-noise 协议/方向/100% 稳健性披露；S43 补 cov_S3/risk_S3/du_vs_S3 列 + 分子驱动解释 + n_test 脚注；S38 低于随机失败披露；S39 平凡基线扩至 S4；S40 note 列；Tables S4,S11 引用改正。
+- N5'/N6': REUSE.md + ARCHIVE_MANIFEST.json (330 文件/commit/SHA-256/预留 DOI) + PUBLISH.sh；Fig7/Fig8 sheet 入 SourceData；图注全部 <350 词。
+- Chemprop 标准基线 Table S46：13 端点×1 seed×30ep（0.8/0.2/0.0 split, patience 100，修复不平衡端点早停）；主端点 AUC .768/.904/.809，c*(S4-CP) 13/13 负（中位 -.066）；Bioavailability .336/HIA .457 低于随机如实披露。
+- 引用谱系：refs 35→37（[36] UQ-GNN、[37] Chemprop），[16] avoid-ome/[26] DataSAIL 正文挂靠。
+- 当前总数：47 SI tables / 40 SourceData sheets / 37 refs；main 4979 / abstract 125 / Methods 2978。当前版本：v4.70-dev。
+
+
+## v4.71-dev：全13端点稳健性扩展（2026-12-21）
+
+- Chemprop 多 seed：13 端点×3 seeds×30ep（独立进程, 0.8/0.2/0.0 split, patience 100）；主端点 AUC hERG .768±.000 / DILI .773±.011 / BBB .673±.201；Bioavailability .376 / HIA .443 全 seed 低于随机如实披露；c*(S4-CP) 13/13 负。诊断并记录了 chemprop 在此环境对部分端点早停到 epoch 1 的真实波动（非 bug，保留）。
+- S43 scaffold 扩到 13 端点×2 划分×10 seeds（260 行）：inter 升价 8/13（DILI .539 vs .384、BBB .190 vs .087、HIA .221 vs .093），hERG 持平 .403/.414，5 端点下降；正文改“majority, not all”。
+- S44 label-noise 扩到 13 端点×5 率×200 draws（65 行）：中位 c* .705→1.151（0→20%），12/13 正价端点全翻转率下 100% 保持 c*>0；DILI 1% 翻转仅 48.5% 保号。
+- Note2/repro 更新 S43/S44/S46 的 13端点/3seed 范围。当前总数：47 SI tables / 40 SourceData sheets / 37 refs；main 4990 / abstract 125。当前版本 v4.71-dev。
+
+
+## v4.73-dev：第十六轮拔高件 + 第十五轮开放项（2026-12-22）
+
+- 证伪测试（S47）：oracle good 规则 c* 1.00-5.00（13/13 正），bad 规则 c* 0（13/13），仪器有牙。
+- 命题+证明（Note 6）：c*=(E_B-E_A)/(κ_B-κ_A)，符号条件与三条推论（归一化是定理要求、免费选择性 c*→∞、reward 约定空）。
+- estimand card（S48）：一页报告规范 + hERG 示例。
+- 前瞻性预注册 NPASS LD50 队列（S49）：协议冻结（SHA-256 407d2ac6…），预测 c*>0；实测 0.687（20-seed .671-.700）如预测，但 S4 覆盖 2.4% < 预注册 10% 下限 → 按失败条款保留确证性结论。
+- 校准样本量曲线（S50）：hERG 95% 宽度 .30(n=10)→.04(n=100)，n≥50 符号稳定。
+- 小修：S34 混合方向表述、S33 下界 .833、S41 DILI 反事实注、S31 剔除声明、tsq/tsr README；摘要锚点上移为“可报告价格”口吻。
+- 当前总数：51 SI tables / 6 notes / 44 SourceData sheets / 37 refs；main 4999 / abstract 133。当前版本 v4.73-dev。
+
+## v4.74：第十七轮闭环（2026-12-22）
+
+- 纠正审计方两处错误前提：S47 bad 规则 c*=0 为构造恒等式（非 bug、非 floored）；S43 CYP2C9_Substrate 的 c_star 本就正确、6 空白属 c_star_vs_S3 且 cov_S3==cov_S4 无定义。
+- S47 补 cost_triple 与构造注；S49 补 B=2000 CI [0.478,0.905] 与 FP/FF 分解并改判 failed prospective test；S43 补 cov_S1/risk_S1/risk_S4/E_* 与 protocol_note。
+- 门禁派生化：G0.7 refs 从 xstatus、G0.21 S33 范围从 CSV。
+- P1/P2 全部闭合：S27 正典/S19 退役、Fig7 图注下界统一、Fig8a P2RX7 pIC50、S28 端点限定、S50 非单调、Fig3/4a 虚线、FIGURE_MAP、S40 零触发注、Note6 术语、xstatus 日期+manuscript_sha256、8 图注逐条 <350 词。
+- C4 scaffold 偏移 oracle（S52）、C5 外部校准量曲线（S53）：10% 覆盖地板不能靠单纯增加校准量达成。
+- 封面信 6 项更新；Zenodo deposit 就绪包（EXPECTED_SHA256/CITATION/METADATA/可复现 notebook 实跑通过）+ 作者交接清单与实测网址。
+- 当前总数：51 SI tables / 6 notes / 47 SourceData sheets / 37 refs；main 4970 / abstract 133 / Methods 2980。
+
+## v4.75：第二十一轮投稿前终审闭环（2026-12-22）
+
+- 核验 S47 BBB=(3,1,0.5) 与 13/13 断言、S43 260/260 恒等式与 8/13（6 个 c_star_vs_S3 空白为 cov_S3==cov_S4 数学无定义）、T1 DILI Δu(0)=+0.4271 并修正正文。
+- S7 列名与 L/c_false_PASS 口径调和；S2 false_pass 耦合声明；Methods 前瞻限定；Note2 B=2000 补 S49。
+- 三个自动化产物：reconciliation_ledger 第 7/8 项改为从当前 docx+Table1 真正派生（15/15 ALL OK）；00_评审指南最终门禁后重生成；FIGURE_MAP 同步。
+- S3b 逐化合物决定表 60×15 入 SourceData + 聚合表 endpoint 列；作者占位符统一为 4 类。
+- 新增 NC_SUBMISSION_READY/（Reporting Summary 预填草稿 + 投稿终检清单）。
+- 当前总数：51 SI tables / 6 notes / 48 SourceData sheets / 37 refs；main 4970 / abstract 133 / Methods 2993。
+
+## v4.75：第二十一轮投稿前终审闭环（2026-12-22）
+
+- 核验 S47 BBB=(3,1,0.5) 与 13/13 断言、S43 260/260 恒等式与 8/13（6 个 c_star_vs_S3 空白为 cov_S3==cov_S4 数学无定义）、T1 DILI Δu(0)=+0.4271 并修正正文。
+- S7 列名与 L/c_false_PASS 口径调和；S2 false_pass 耦合声明；Methods 前瞻限定；Note2 B=2000 补 S49。
+- 三个自动化产物：reconciliation_ledger 第 7/8 项改为从当前 docx+Table1 真正派生（15/15 ALL OK）；00_评审指南最终门禁后重生成；FIGURE_MAP 同步。
+- S3b 逐化合物决定表 60×15 入 SourceData + 聚合表 endpoint 列；作者占位符统一为 4 类。
+- 新增 NC_SUBMISSION_READY/（Reporting Summary 预填草稿 + 投稿终检清单）。
+- 当前总数：51 SI tables / 6 notes / 48 SourceData sheets / 37 refs；main 4970 / abstract 133 / Methods 2993。
+
+## v4.76：第二十二轮数据-文本传播修复（2026-12-23）
+
+- S43 `c_star_vs_S3_closed` 符号翻转（分母顺序）→ 14 行全 1.0000；protocol_note 限定零成本列仅 CYP2C9_Substrate。
+- scaffold 段按交付 S43 重生成：PGP (0.266/0.433, −39%) 与 CYP3A4_Substrate (1.087/1.350, −20%) 为最大相对降幅；标题改 a majority of endpoints；CYP2D6_Veith −39% 错值删除。
+- T2 加 per-endpoint 限定 ([1,3] where c_false_PASS=3; [1,5] otherwise; global envelope [1,5])；S47 −0.0→0.0。
+- FIGURE_SOURCE_MAPPING Fig 3–6 按实际图件重建（Fig3/Fig4/Fig5/Fig6 sheets），17 行完整；00_评审指南引用正则对齐 xaudit，7 项补齐；SSOT §42 去重、--refs 30 标为历史。
+- main 4970 / abstract 133 / Methods 2993；SI 51 / notes 6 / sheets 48 / refs 37。
+
+## v4.76：第二十二轮数据-文本传播修复（2026-12-23）
+
+- S43 `c_star_vs_S3_closed` 符号翻转（分母顺序）→ 14 行全 1.0000；protocol_note 限定零成本列仅 CYP2C9_Substrate。
+- scaffold 段按交付 S43 重生成：PGP (0.266/0.433, −39%) 与 CYP3A4_Substrate (1.087/1.350, −20%) 为最大相对降幅；标题改 a majority of endpoints；CYP2D6_Veith −39% 错值删除。
+- T2 加 per-endpoint 限定 ([1,3] where c_false_PASS=3; [1,5] otherwise; global envelope [1,5])；S47 −0.0→0.0。
+- FIGURE_SOURCE_MAPPING Fig 3–6 按实际图件重建（Fig3/Fig4/Fig5/Fig6 sheets），17 行完整；00_评审指南引用正则对齐 xaudit，7 项补齐；SSOT §42 去重、--refs 30 标为历史。
+- main 4970 / abstract 133 / Methods 2993；SI 51 / notes 6 / sheets 48 / refs 37。
+
+## v4.77：第二十四轮双评审合并裁决修复（2026-12-23）
+
+- A1: decision-cost 公式改写为对称 d（c*(d)=c*(0)+d；Δu=Δu0+(d−c)(1−cov4)），非对称变体单列，R² 与平移分开；幽灵 Table S2 改指 SourceData Fig5_6。
+- A2: 头条统一 compound-level 8/4/1（seed 9/3/1 对照）；摘要/Results/Discussion/封面信同步。
+- A3: 嵌套恒等式显式化；Table2 加 mean_error_cost_of_abstained_set + estimand_status 列。
+- A9: pre-registered→pre-specified（3 处）；A10 Note4 重复改指针；A11 装 pypdf，G6 真跑 9 图 OK；A6 三处处鼠 AUC 口径注；A7 门禁 G0.23（S43 中位数断言）；A8 正文定义 L；A5 Note2 日期说明。
+- B1 生成式 AI 声明入 Methods（同段压缩）；B4 封面信 878→453 词、5 段、去中文附录。
+- 终态：main 4992 / abstract 137 / Methods 2985；gate ALL PASS（含 G6 OK）；XA 0 FAIL；ledger 15/15。
+- 未做：A12 图件生产级（字号/色盲）、C1 非嵌套二维策略、D1 外部 admet_ai 重算。
+## v4.78：第二十五轮 最高分路线起步（C1 2D策略 + D1 外部admet_ai + A12图件生产级，2026-12-23）
+
+- C1 非嵌套二维源准入（S54）：S7a 逐分子 outlier drop（spread>0.30 去掉离其他两源最远的源，再校准重定阈值）与 S7b 端点级 worst-source drop。决策门触发：S7a cov>S3 22/57 runs（7/13 端点，CYP2C9_Veith 0.290 vs 0.180）、双向偏离 13 runs；S7b 19/57、27 runs 双向、11/13 端点；S4 原管线保持 0/13、无双向（仅 S3 独有 6167）。叙事升级：嵌套是设计属性而非必然，c* 也可以给鉴别力定价。
+- D1 外部 admet_ai（S55）：10,390 个外部唯一 SMILES（admet_ai 2.0.1, --drugbank_path none --num_workers 0 以避开 percentile 卡死，4m12s）。外部 AUC 0.629-0.682（DILIrank2 0.673），远低于内部 0.91-0.96 但高于 RF 面板外部 0.60-0.64；c*(S4−admet_ai) 五队列全正（1.321/0.491/0.596/0.623/0.504，bootstrap 区间不含 0）；S4 外部覆盖仅 2-12%。
+- A12 图件：九 PDF 全部字号≥7pt（pdfminer 实测；mathtext 子字形除外的伪小字号）、Okabe-Ito、Fig1 加流程示意、Fig2 改 dumbbell、Fig4a 空心点入图例、Fig5a 标签45°、Fig6 灰度加深、Fig7d 改蓝/橙、Fig7f 改 sky/blue/orange、Fig8c 标注下移、图例避让。
+- 文本：摘要加 C1 句（149/150），Results 加 S54 段，Discussion 外部队列段加 D1 句（main 4985/5000）；封面信加 C1/D1（510 词）。
+- 终态：51 SI tables / 6 notes / 50 SourceData sheets / 37 refs（新增 S54_C1_2D、S55_D1_EXTERNAL 两 sheet）；gate 5/5 PASS；XA 0 FAIL。
+## v4.80：第二十六轮 最高分路线收尾（D2/D3/C2/D4，2026-12-23）
+
+- D2 异构 4 源面板（SourceData S56）：3 学习器 + admet_ai 第4源；13端点57 runs；中位 AUC .860→.902（13/13 正增益 +.001~+.117），中位 c*(S4−S1) .775→.360（11/13 下降；Bioavailability −.062→.205、CYP2C9_Substrate 1.346→1.369 上升）；中位 c*(S4−admet_ai) .288。
+- D3 可引成本（SourceData S57，refs 38–42）：公开价目 $80–29,000/化合物（Enamine 2023、MEDINA 2024、Lapchak&Zhang 2017、TTUHSC 2025）+ Paul 2010 阶段成本（preclinical $5.0M、Phase1 $14.9M/candidate）⇒ 0.000005–0.006×L；正文 Regime A 段改写；refs 37→42。
+- C2 不对称决策成本（SourceData S58）：d 仅 S4 付时 c*(d)=c*(0)−d·cov_S4/(1−cov_S4)；d=0.8 位移 −0.018 至 −0.852，4/13 端点正价消失。
+- D4 图位重排：旧 Fig.7/8→Extended Data Fig.1/2（extfig1_label_calibration / extfig2_species_censoring）；新 Fig.7 2D admission、Fig.8 comparator sensitivity；正文引用/图注/门禁 G0.19/G0.21/FIGURE_MAP 同步。
+- 终态（XA 串）：51 SI tables; 6 notes; 53 SourceData sheets; 42 refs；main 4975 / abstract 149 / Methods 2985；gate 5/5 PASS；XA 0 FAIL。

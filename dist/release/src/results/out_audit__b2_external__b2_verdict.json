@@ -1,0 +1,45 @@
+{
+  "n_compounds": 60,
+  "n_positive": 39,
+  "n_seed": 10,
+  "delta_u_S4_S1": {
+    "median": 1.1042,
+    "min": 1.0250000000000001,
+    "max": 1.2083,
+    "sign_positive": 10,
+    "n": 10
+  },
+  "delta_u_S4_S3": {
+    "median": -0.07915,
+    "sign_positive": 0,
+    "n": 10
+  },
+  "by_strategy": {
+    "S1_naive_majority": {
+      "median": -1.5667,
+      "mean": -1.5416700000000003,
+      "cov": 1.0
+    },
+    "S2_ad_guard": {
+      "median": -1.0667,
+      "mean": -1.10002,
+      "cov": 0.4
+    },
+    "S3_calibrated_conformal": {
+      "median": -0.37085,
+      "mean": -0.375,
+      "cov": 0.5585
+    },
+    "S4_full_admission": {
+      "median": -0.45,
+      "mean": -0.45083,
+      "cov": 0.1
+    },
+    "S5_uncalibrated_conf": {
+      "median": -0.4083,
+      "mean": -0.40833,
+      "cov": 0.45
+    }
+  },
+  "direction": "S4 优于 S1"
+}

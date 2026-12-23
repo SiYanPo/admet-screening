@@ -1,0 +1,29 @@
+[
+ {
+  "endpoint": "hERG",
+  "n": 132,
+  "admet_ai_auc": 0.9115,
+  "du_at_0": 0.1806,
+  "slope": -0.8182,
+  "c_star_vs_admet_ai": 0.2407,
+  "admet_ai_accuracy": 0.8485
+ },
+ {
+  "endpoint": "DILI",
+  "n": 96,
+  "admet_ai_auc": 0.9557,
+  "du_at_0": 0.3681,
+  "slope": -0.8646,
+  "c_star_vs_admet_ai": 0.4458,
+  "admet_ai_accuracy": 0.8958
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "n": 406,
+  "admet_ai_auc": 0.9502,
+  "du_at_0": 0.0439,
+  "slope": -0.6379,
+  "c_star_vs_admet_ai": 0.0888,
+  "admet_ai_accuracy": 0.9236
+ }
+]

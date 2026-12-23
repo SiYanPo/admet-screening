@@ -1,0 +1,97 @@
+{
+  "B": 4000,
+  "results": {
+    "hERG|S4-S1": {
+      "median": -0.1856060606060606,
+      "lo": -0.2878787878787879,
+      "hi": -0.056818181818181816,
+      "width": 0.23106060606060608,
+      "p_two_sided": 0.0065,
+      "frac_positive": 0.00275,
+      "endpoint": "hERG",
+      "comparison": "S4-S1",
+      "n_compounds": 132,
+      "point_estimate": -0.18181818181818182,
+      "ci_over_seed_iqr": 27.0
+    },
+    "hERG|S4-S3": {
+      "median": -0.17045454545454544,
+      "lo": -0.2159090909090909,
+      "hi": -0.12878787878787878,
+      "width": 0.08712121212121213,
+      "p_two_sided": 0.0,
+      "frac_positive": 0.0,
+      "endpoint": "hERG",
+      "comparison": "S4-S3",
+      "n_compounds": 132,
+      "point_estimate": -0.17045454545454544
+    },
+    "DILI|S4-S1": {
+      "median": -0.015625,
+      "lo": -0.25,
+      "hi": 0.265625,
+      "width": 0.515625,
+      "p_two_sided": 0.9105,
+      "frac_positive": 0.44025,
+      "endpoint": "DILI",
+      "comparison": "S4-S1",
+      "n_compounds": 96,
+      "point_estimate": -0.005208333333333333,
+      "ci_over_seed_iqr": 15.8
+    },
+    "DILI|S4-S3": {
+      "median": -0.09895833333333333,
+      "lo": -0.16666666666666666,
+      "hi": -0.03125,
+      "width": 0.13541666666666666,
+      "p_two_sided": 0.0035,
+      "frac_positive": 0.001,
+      "endpoint": "DILI",
+      "comparison": "S4-S3",
+      "n_compounds": 96,
+      "point_estimate": -0.09895833333333333
+    },
+    "BBB_Martins|S4-S1": {
+      "median": -0.22167487684729065,
+      "lo": -0.2647783251231527,
+      "hi": -0.17238300492610828,
+      "width": 0.09239532019704441,
+      "p_two_sided": 0.0,
+      "frac_positive": 0.0,
+      "endpoint": "BBB_Martins",
+      "comparison": "S4-S1",
+      "n_compounds": 406,
+      "point_estimate": -0.2204433497536946,
+      "ci_over_seed_iqr": 13.0
+    },
+    "BBB_Martins|S4-S3": {
+      "median": -0.21921182266009853,
+      "lo": -0.25985221674876846,
+      "hi": -0.1748768472906404,
+      "width": 0.08497536945812806,
+      "p_two_sided": 0.0,
+      "frac_positive": 0.0,
+      "endpoint": "BBB_Martins",
+      "comparison": "S4-S3",
+      "n_compounds": 406,
+      "point_estimate": -0.21798029556650247
+    }
+  },
+  "seed_level": {
+    "hERG": {
+      "iqr": 0.008550000000000002,
+      "n_seed": 20,
+      "median": -0.197
+    },
+    "DILI": {
+      "iqr": 0.03259999999999999,
+      "n_seed": 20,
+      "median": 0.012999999999999984
+    },
+    "BBB_Martins": {
+      "iqr": 0.007099999999999995,
+      "n_seed": 20,
+      "median": -0.22290000000000001
+    }
+  }
+}

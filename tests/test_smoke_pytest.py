@@ -134,6 +134,13 @@ SCRIPTS = [
 # 以 `pytest <file>` 子进程逐个执行（2026-11-22 修复：此前因 pyproject 只收集
 # smoke，这些原生测试实际从未进入默认批跑）。
 SKIP = {
+    # 2026-12-08 A1-续：近几轮新增的 pytest 原生风格回归，
+    # 由 pytest 直接收集，脚本式包装会空跑，故登记到 SKIP 而非 SCRIPTS。
+    "tests/test_compound_level.py",          # 化合物层判定
+    "tests/test_cstar_cli.py",               # cstar CLI 接线
+    "tests/test_prereg_temporal.py",         # 预注册时间性
+    "tests/test_source_dependence.py",       # 源依赖性
+    "tests/test_conflict_detector.py",       # B3-续-三 三列冲突合成回归
     # 2026-11-04 新增的三份 **pytest 原生风格** 回归锁（函数式 + fixtures/tmp_path）：
     # 由 pytest 直接收集，脚本式包装不会执行任何 assert，故不得放进 SCRIPTS。
     "tests/test_selective_denominator.py",   # B1 / C06 分母不变性
@@ -165,10 +172,21 @@ def test_script_passes(script):
     # pytest 的垃圾清理会触发环境的"批量删除确认"而返回非零退出码（误报失败）。
     # 固定 PYTEST_DEBUG_TEMPROOT，让所有子会话复用同一个根，避免累积。
     env = dict(os.environ)
-    temproot = os.path.join(HERE, ".pytest_tmp",
-                            os.path.basename(script).replace(".py", ""))
-    os.makedirs(temproot, exist_ok=True)   # 父目录必须先存在，否则 pytest 建临时根会失败
+    # A1 根治（2026-12-07）：给每个子会话三样独立资源——
+    #   ① PYTEST_DEBUG_TEMPROOT：pytest 自己的临时根
+    #   ② TMPDIR：OS 级临时目录
+    #   ③ ADMET_SCRATCH_ROOT：conftest.py 的 tmp_path 覆盖根
+    # 三者此前共享，是"单独跑 rc=0、全量跑失败"的状态耦合根因。
+    sname = os.path.basename(script).replace(".py", "")
+    temproot = os.path.join(HERE, ".pytest_tmp", sname)
+    subtmp = os.path.join(temproot, "os_tmp")
+    scratch = os.path.join(HERE, ".scratch", sname)
+    for d in (temproot, subtmp, scratch):
+        os.makedirs(d, exist_ok=True)
     env["PYTEST_DEBUG_TEMPROOT"] = temproot
+    env["TMPDIR"] = subtmp
+    env["ADMET_SCRATCH_ROOT"] = scratch
+    env.pop("PYTEST_DEBUG", None)
     # 2026-11-19：子会话里必须清掉外层 pytest 注入的 PYTEST_* 变量。
     # 实测证据：全量跑期间若**并发**再起一个 pytest 会话（共享 tests/.scratch 与
     # .pytest_tmp），tests/test_redline_wiring.py 的嵌套执行会崩在 pytest 内部

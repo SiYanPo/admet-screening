@@ -1,0 +1,50 @@
+[
+ {
+  "endpoint": "hERG",
+  "cost_triple": [
+   5.0,
+   1.0,
+   0.5
+  ],
+  "n_test": 132,
+  "cov_S4": 0.1818,
+  "cov_S4drop": 0.3864,
+  "c_star_S4_vs_S1": 0.2778,
+  "c_star_S4drop_vs_S1": 0.358,
+  "decide_err_S1": 0.1818,
+  "decide_err_S4drop": 0.0588,
+  "drop_rate": 1.0
+ },
+ {
+  "endpoint": "DILI",
+  "cost_triple": [
+   5.0,
+   1.0,
+   0.5
+  ],
+  "n_test": 96,
+  "cov_S4": 0.1354,
+  "cov_S4drop": 0.0833,
+  "c_star_S4_vs_S1": 0.494,
+  "c_star_S4drop_vs_S1": 0.4773,
+  "decide_err_S1": 0.1458,
+  "decide_err_S4drop": 0.0,
+  "drop_rate": 1.0
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "cost_triple": [
+   3.0,
+   1.0,
+   0.5
+  ],
+  "n_test": 406,
+  "cov_S4": 0.3621,
+  "cov_S4drop": 0.4138,
+  "c_star_S4_vs_S1": 0.1544,
+  "c_star_S4drop_vs_S1": 0.1975,
+  "decide_err_S1": 0.1084,
+  "decide_err_S4drop": 0.0774,
+  "drop_rate": 1.0
+ }
+]

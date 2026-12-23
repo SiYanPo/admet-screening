@@ -1,11 +1,11 @@
 {
   "schema": "adt-env-audit/1.0",
-  "generated_at": "2026-11-06T09:18:14+08:00",
+  "generated_at": "2026-12-09T22:32:06+08:00",
   "skill_root": "C:\\Users\\huawei\\.workbuddy\\skills\\admet-screening",
   "python": {
     "version": "3.13.14",
     "executable": "C:\\Users\\huawei\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
-    "platform": "Windows-11-10.0.26200-SP0"
+    "platform": "Windows-11-10.0.26300-SP0"
   },
   "resolved_paths": {
     "osp_dir": "C:\\Users\\huawei\\.workbuddy\\binaries\\osp",
@@ -32,7 +32,7 @@
       "id": "py.version",
       "tier": "required",
       "status": "ok",
-      "detail": "Python 3.13.14 (Windows-11-10.0.26200-SP0)",
+      "detail": "Python 3.13.14 (Windows-11-10.0.26300-SP0)",
       "evidence": "C:\\Users\\huawei\\.workbuddy\\binaries\\python\\versions\\3.13.12\\python.exe",
       "fix": ""
     },
@@ -329,7 +329,7 @@
       "tier": "required",
       "status": "ok",
       "detail": "存在且非空",
-      "evidence": "20552 bytes / 491 lines",
+      "evidence": "24911 bytes / 554 lines",
       "fix": ""
     },
     {
@@ -353,7 +353,7 @@
       "tier": "required",
       "status": "ok",
       "detail": "存在且非空",
-      "evidence": "21609 bytes / 311 lines",
+      "evidence": "22404 bytes / 317 lines",
       "fix": ""
     },
     {
@@ -369,7 +369,7 @@
       "tier": "optional",
       "status": "ok",
       "detail": "环境指纹一致",
-      "evidence": "{\"python\": \"3.13.14\", \"platform\": \"Windows-11-10.0.26200-SP0\", \"machine\": \"AMD64\", \"impl\": \"CPython\", \"rdkit\": \"2026.09.1\", \"numpy\": \"2.5.4\", \"scipy\": \"1.18.1\", \"sklearn\": \"1.9.1\", \"pandas\": \"3.1.0\", \"yaml\": \"6.0.3\"}",
+      "evidence": "{\"python\": \"3.13.14\", \"platform\": \"Windows-11-10.0.26300-SP0\", \"machine\": \"AMD64\", \"impl\": \"CPython\", \"rdkit\": \"2026.09.1\", \"numpy\": \"2.5.4\", \"scipy\": \"1.18.1\", \"sklearn\": \"1.9.1\", \"pandas\": \"3.1.0\", \"yaml\": \"6.0.3\"}",
       "fix": ""
     }
   ]

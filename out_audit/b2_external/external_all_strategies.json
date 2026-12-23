@@ -1,0 +1,41 @@
+{
+ "n": 60,
+ "pos": 39,
+ "table": [
+  {
+   "strategy": "S1_naive_majority",
+   "coverage": 1.0,
+   "n_decided": 60,
+   "risk_decided": 0.4167,
+   "n_errors": 25
+  },
+  {
+   "strategy": "S2_ad_guard",
+   "coverage": 0.4,
+   "n_decided": 24,
+   "risk_decided": 0.4167,
+   "n_errors": 10
+  },
+  {
+   "strategy": "S3_calibrated_conformal",
+   "coverage": 0.6333,
+   "n_decided": 38,
+   "risk_decided": 0.2632,
+   "n_errors": 10
+  },
+  {
+   "strategy": "S4_full_admission",
+   "coverage": 0.1333,
+   "n_decided": 8,
+   "risk_decided": 0.0,
+   "n_errors": 0
+  },
+  {
+   "strategy": "S5_uncalibrated_conf",
+   "coverage": 0.55,
+   "n_decided": 33,
+   "risk_decided": 0.2727,
+   "n_errors": 9
+  }
+ ]
+}

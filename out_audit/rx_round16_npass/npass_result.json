@@ -1,0 +1,18 @@
+{
+ "endpoint": "NPASS_rat_LD50_500",
+ "n_total": 1247,
+ "positive_rate": 0.1772,
+ "n_fit": 798,
+ "n_cal": 200,
+ "n_test": 249,
+ "auc_mean_cal": 0.8117,
+ "cov_S4": 0.0241,
+ "err_S4": 0.5,
+ "err_S1": 0.1365,
+ "c_star_S4_vs_S1": 0.6872,
+ "c_star_S4_vs_S3": 0.5625,
+ "seed20_c_star_median": 0.6917,
+ "seed20_c_star_min": 0.6708,
+ "seed20_c_star_max": 0.7,
+ "n_seeds_cstar": 20
+}

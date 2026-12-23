@@ -498,6 +498,73 @@ def check_packages():
                 cid, dist, mod, "optional", probe, "python bootstrap.py --optional"
             )
         )
+    out.extend(_check_cli_tools())
+    return out
+
+
+def _check_cli_tools():
+    """java / pandoc：external 层。缺失只降级功能，不阻断主流程。
+
+    为什么单独一层：java 决定 BioTransformer 本地部署能否落地（P3 跨引擎）；
+    pandoc 决定 md→docx 转换是否需要回到编辑器通道。两者都不是主分析必需，
+    但缺失时应明确报出，而不是在用到时才失败。
+
+    2026-12-11 教训：并行测试（pytest -n 8）下每个 worker 都会调本函数，
+    若每次都起 JVM，16 个并发 JVM 会耗尽资源导致 worker 崩溃。
+    因此版本探测结果进程内缓存，且优先用目录名推断版本、只在不必要时才起进程。
+    """
+    import os as _os
+    import subprocess as _sp
+
+    global _CLI_TOOL_CACHE
+    try:
+        return list(_CLI_TOOL_CACHE)
+    except NameError:
+        pass
+
+    out = []
+
+    def _probe(cid, label, exe_name, version_args, extra_dirs, fix, hint=None):
+        cand = [_which(exe_name)]
+        for d in extra_dirs:
+            if d and _os.path.isdir(d):
+                for nm in (exe_name, exe_name + ".exe"):
+                    p = _os.path.join(d, nm)
+                    if _os.path.isfile(p):
+                        cand.append(p)
+        exe = next((c for c in cand if c and _os.path.isfile(c)), None)
+        if not exe:
+            out.append(_item(cid, "external", "missing", "%s 未找到" % label,
+                             "PATH 与预设目录均无 %s" % exe_name, fix))
+            return
+        # 优先用路径里的版本线索，避免起进程（并发安全）
+        if hint:
+            out.append(_item(cid, "external", "ok", "%s 可用" % label,
+                             "%s -> %s" % (exe, hint)))
+            return
+        try:
+            r = _sp.run([exe] + version_args, capture_output=True, text=True,
+                        timeout=30)
+            blob = ((r.stdout or "") + (r.stderr or "")).strip()
+            first = blob.splitlines()[0] if blob else ""
+            out.append(_item(cid, "external", "ok", "%s 可用" % label,
+                             "%s -> %s" % (exe, first[:120])))
+        except Exception as ex:
+            out.append(_item(cid, "external", "missing", "%s 存在但无法执行" % label,
+                             "%s: %s" % (type(ex).__name__, ex), fix))
+
+    base = _os.path.expanduser("~/.workbuddy/binaries")
+    jdk_dir = _os.path.join(base, "jdk21")
+    # 目录名 jdk21 已足够证明装的是 JDK 21 线；不起 JVM
+    _probe("ext.java", "java (JDK 21)", "java", ["-version"],
+           [_os.path.join(jdk_dir, "bin")],
+           "装 Temurin JDK 21 zip 到 ~/.workbuddy/binaries/jdk21",
+           hint="%s (JDK 21 line, per install path)" % jdk_dir)
+    _probe("ext.pandoc", "pandoc", "pandoc", ["--version"],
+           [_os.path.join(base, "pandoc")],
+           "装 pandoc zip 到 ~/.workbuddy/binaries/pandoc",
+           hint="%s (see pandoc --version on demand)" % _os.path.join(base, "pandoc"))
+    _CLI_TOOL_CACHE = out
     return out
 
 

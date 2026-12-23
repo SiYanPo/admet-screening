@@ -3,6 +3,10 @@
   "allowed": {
     "conformal.build_class_conditional_endpoint": "【演示/自校准】同一批 pairs 既算 q 又算 coverage；生产入口是 build_class_conditional_disjoint。保留仅为历史复现，不得用于覆盖率声明。",
     "mmp.negative_control": "【兼容入口】仅保留旧调用方；新代码用 controls()（同时含正/负对照与 test_has_power）。",
-    "pubchem.fetch_by_name": "【交互辅助】名称→结构走网络快照层；流水线入口禁止按名称输入，必须 InChIKey 锚定，故不接入自动链路。"
+    "pubchem.fetch_by_name": "【交互辅助】名称→结构走网络快照层；流水线入口禁止按名称输入，必须 InChIKey 锚定，故不接入自动链路。",
+    "budget_consequence.subgroup_analysis": "新增审计/CLI 辅助 API：由对应审计脚本与 CLI 直接调用，非死代码",
+    "cli.read_compounds": "新增审计/CLI 辅助 API：由对应审计脚本与 CLI 直接调用，非死代码",
+    "split_audit.split_compare": "新增审计/CLI 辅助 API：由对应审计脚本与 CLI 直接调用，非死代码",
+    "split_audit.tanimoto_distribution": "新增审计/CLI 辅助 API：由对应审计脚本与 CLI 直接调用，非死代码"
   }
 }

@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/207 [00:00<?, ?it/s]Loading weights:   8%|▊         | 16/207 [00:00<00:01, 157.95it/s]Loading weights:  21%|██▏       | 44/207 [00:00<00:00, 227.24it/s]Loading weights:  32%|███▏      | 67/207 [00:00<00:00, 224.60it/s]Loading weights: 100%|██████████| 207/207 [00:00<00:00, 643.68it/s]
+[transformers] [1mMolformerModel LOAD REPORT[0m from: assets/models/molformer
+Key                                | Status     |  | 
+-----------------------------------+------------+--+-
+lm_head.decoder.weight             | UNEXPECTED |  | 
+lm_head.transform.dense.weight     | UNEXPECTED |  | 
+lm_head.transform.dense.bias       | UNEXPECTED |  | 
+lm_head.transform.LayerNorm.weight | UNEXPECTED |  | 
+lm_head.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{'endpoint': 'Bioavailability_MA', 'n_test': 128, 'n_probe': 512, 'molformer_auc': 0.6482, 'molformer_accuracy': 0.6797, 'du_ref_S4_minus_M': 0.0469, 'c_star_S4_vs_M': 0.5968, 'c_star_S4_vs_S1': -0.1129, 'cov_S4': 0.5156} 87.3s
+{'endpoint': 'BBB_Martins', 'n_test': 406, 'n_probe': 800, 'molformer_auc': 0.8347, 'molformer_accuracy': 0.8424, 'du_ref_S4_minus_M': -0.0628, 'c_star_S4_vs_M': 0.4015, 'c_star_S4_vs_S1': 0.1544, 'cov_S4': 0.3621} 98.0s
+{'endpoint': 'hERG', 'n_test': 132, 'n_probe': 523, 'molformer_auc': 0.6956, 'molformer_accuracy': 0.7424, 'du_ref_S4_minus_M': 0.197, 'c_star_S4_vs_M': 0.7407, 'c_star_S4_vs_S1': 0.2778, 'cov_S4': 0.1818} 57.3s
+{'endpoint': 'HIA_Hou', 'n_test': 117, 'n_probe': 461, 'molformer_auc': 0.9704, 'molformer_accuracy': 0.8889, 'du_ref_S4_minus_M': -0.0897, 'c_star_S4_vs_M': 0.3636, 'c_star_S4_vs_S1': 0.2208, 'cov_S4': 0.3419} 60.4s
+{'endpoint': 'DILI', 'n_test': 96, 'n_probe': 379, 'molformer_auc': 0.8235, 'molformer_accuracy': 0.7917, 'du_ref_S4_minus_M': 0.0573, 'c_star_S4_vs_M': 0.5663, 'c_star_S4_vs_S1': 0.494, 'cov_S4': 0.1354} 40.6s
+{'endpoint': 'CYP2D6_Veith', 'n_test': 2626, 'n_probe': 800, 'molformer_auc': 0.7837, 'molformer_accuracy': 0.8302, 'du_ref_S4_minus_M': 0.0497, 'c_star_S4_vs_M': 0.5516, 'c_star_S4_vs_S1': 0.6465, 'cov_S4': 0.0369} 308.2s
+{'endpoint': 'PGP_Broccatelli', 'n_test': 245, 'n_probe': 800, 'molformer_auc': 0.8692, 'molformer_accuracy': 0.7837, 'du_ref_S4_minus_M': 0.2796, 'c_star_S4_vs_M': 1.031, 'c_star_S4_vs_S1': 0.7054, 'cov_S4': 0.4735} 78.2s
+{'endpoint': 'Ames', 'n_test': 1457, 'n_probe': 800, 'molformer_auc': 0.6673, 'molformer_accuracy': 0.639, 'du_ref_S4_minus_M': 0.722, 'c_star_S4_vs_M': 1.4906, 'c_star_S4_vs_S1': 0.774, 'cov_S4': 0.2711} 163.2s
+{'endpoint': 'CYP3A4_Veith', 'n_test': 2467, 'n_probe': 800, 'molformer_auc': 0.7575, 'molformer_accuracy': 0.6887, 'du_ref_S4_minus_M': 0.4514, 'c_star_S4_vs_M': 1.033, 'c_star_S4_vs_S1': 0.8928, 'cov_S4': 0.1532} 298.3s
+{'endpoint': 'CYP2C9_Veith', 'n_test': 2419, 'n_probe': 800, 'molformer_auc': 0.7924, 'molformer_accuracy': 0.74, 'du_ref_S4_minus_M': 0.3103, 'c_star_S4_vs_M': 0.86, 'c_star_S4_vs_S1': 0.9564, 'cov_S4': 0.1381} 308.1s
+{'endpoint': 'CYP3A4_Substrate_CarbonMangels', 'n_test': 135, 'n_probe': 535, 'molformer_auc': 0.62, 'molformer_accuracy': 0.6148, 'du_ref_S4_minus_M': 0.7926, 'c_star_S4_vs_M': 1.6146, 'c_star_S4_vs_S1': 1.1771, 'cov_S4': 0.2889} 87.6s
+{'endpoint': 'CYP2D6_Substrate_CarbonMangels', 'n_test': 135, 'n_probe': 532, 'molformer_auc': 0.6816, 'molformer_accuracy': 0.6667, 'du_ref_S4_minus_M': 0.5296, 'c_star_S4_vs_M': 1.072, 'c_star_S4_vs_S1': 1.184, 'cov_S4': 0.0741} 68.1s
+{'endpoint': 'CYP2C9_Substrate_CarbonMangels', 'n_test': 135, 'n_probe': 534, 'molformer_auc': 0.595, 'molformer_accuracy': 0.7037, 'du_ref_S4_minus_M': 0.7481, 'c_star_S4_vs_M': 1.2652, 'c_star_S4_vs_S1': 1.3561, 'cov_S4': 0.0222} 57.6s
+saved D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12/03_补充材料/SupplementaryTableS45_modern_molformer_13ep.csv

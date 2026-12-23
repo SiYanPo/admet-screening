@@ -1,0 +1,38 @@
+[
+ {
+  "endpoint": "hERG",
+  "ad_definition": "k=1 max",
+  "cov_S4": 0.1818,
+  "c_star": 0.2778
+ },
+ {
+  "endpoint": "hERG",
+  "ad_definition": "k=5 mean",
+  "cov_S4": 0.1591,
+  "c_star": 0.2703
+ },
+ {
+  "endpoint": "DILI",
+  "ad_definition": "k=1 max",
+  "cov_S4": 0.1354,
+  "c_star": 0.494
+ },
+ {
+  "endpoint": "DILI",
+  "ad_definition": "k=5 mean",
+  "cov_S4": 0.0208,
+  "c_star": 0.4468
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "ad_definition": "k=1 max",
+  "cov_S4": 0.3621,
+  "c_star": 0.1544
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "ad_definition": "k=5 mean",
+  "cov_S4": 0.2414,
+  "c_star": 0.1753
+ }
+]

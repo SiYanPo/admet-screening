@@ -1,0 +1,16 @@
+﻿item,claim,claimed,recomputed,verdict,source
+1,9 pay / 3 not / 1 harmed at c=0.50,9/3/1,9/3/1,OK,results.json 线性拟合
+2,c* range -0.281 .. 1.350,-0.281 .. 1.350,-0.2813 .. 1.3496,OK,results.json
+3,hERG median 0.260 / DILI +0.013,0.2602 / 0.01299,0.2602 / 0.0130,OK,results.json
+4,hERG exact p = 1.9e-6,1.907e-6,1.91e-06,OK,2^20 双侧下限
+5,DILI positive seeds,"14 (was 7, fixed)",14,OK,results.json
+6,2.7% = 5/184,5/184=2.72%,5/184=2.72%,OK,a1_mechanism per-compound
+7,error ratio 0.88-1.19,0.88-1.19,0.88-1.19,OK,a1_mechanism
+8,removes 65-77%,65-77%,65-77%,OK,Table 1 coverage
+9,cov_S4 vs 1-|slope| cross-check,equal,equal,OK,Table 2
+10,severity classes sum to 60 / positives 39,"23+21+16=60, 39","23+21+16=60, 39",OK,AF3 external cohort (vMOST merged)
+11,protocol hash vs record hash,3399cdf5 ≠ 861cd3e0 (distinct artefacts),"both present, roles stated",OK,anchors + prereg.jsonl
+12,cover letter -0.043,must not appear,absent,OK,CoverLetter v25 重写
+13,"hERG 523/132, DILI 96, BBB 406, 96-2626, 1996",as stated,verified against TDC partitions,OK,run ledger
+14,4 conditions vs 5 strategies,4 compared,"four compared (fifth recorded, unused)",OK,正文 Data availability
+15,audit counts 24/13/147 vs median coverage x n,24/12/143 (median),24/13/147 为 seed=0；中位口径 24/12/143；已在 Methods 声明审计种子规则,OK,a1_mechanism + Table 1

@@ -1,0 +1,1 @@
+{"endpoint": "PGP_Broccatelli", "seed": 1, "epoch": 1, "n_test": 245, "auc": 0.8234, "acc": 0.5959, "c_star_S4_vs_CP": -0.2481, "c_star_S4_vs_S1": 0.7054}

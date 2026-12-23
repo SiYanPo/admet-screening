@@ -1,0 +1,10 @@
+hERG                             seed0 auc=0.770 acc=0.735 c*(S4-CP)=-0.12765957446808507
+hERG                             seed1 auc=0.783 acc=0.735 c*(S4-CP)=-0.12765957446808507
+hERG                             seed2 auc=0.752 acc=0.742 c*(S4-CP)=-0.12765957446808507
+DILI                             seed0 auc=0.879 acc=0.792 c*(S4-CP)=-0.09589041095890406
+DILI                             seed1 auc=0.830 acc=0.729 c*(S4-CP)=-0.09589041095890406
+DILI                             seed2 auc=0.743 acc=0.552 c*(S4-CP)=-0.09589041095890406
+BBB_Martins                      seed0 auc=0.256 acc=0.808 c*(S4-CP)=-0.14112903225806453
+BBB_Martins                      seed1 auc=0.253 acc=0.808 c*(S4-CP)=-0.14112903225806453
+BBB_Martins                      seed2 auc=0.256 acc=0.808 c*(S4-CP)=-0.14112903225806453
+wrote D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12/03_补充材料/SupplementaryTableS46_chemprop_baseline.csv rows 3

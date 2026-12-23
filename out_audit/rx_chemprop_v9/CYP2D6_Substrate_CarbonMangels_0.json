@@ -1,0 +1,1 @@
+{"endpoint": "CYP2D6_Substrate_CarbonMangels", "seed": 0, "epoch": 1, "n_test": 135, "auc": 0.561, "acc": 0.6815, "c_star_S4_vs_CP": -0.024, "c_star_S4_vs_S1": 1.184}

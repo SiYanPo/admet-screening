@@ -1,0 +1,12 @@
+{
+ "source": "oneADMET_hERG_HAMSTER_cell_pIC50",
+ "n_total": 1824,
+ "n_pos": 1315,
+ "positive_rate": 0.7209,
+ "median_max_tanimoto_to_tdc": 0.2558,
+ "auc_all": 0.628,
+ "ad_threshold": 0.35,
+ "ad_coverage": 0.199,
+ "auc_within_ad": 0.6631,
+ "comparator": "TDC internal test AUC 0.8352; ChEMBL post-cutoff AUC 0.581"
+}

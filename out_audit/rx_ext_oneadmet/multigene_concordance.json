@@ -1,0 +1,658 @@
+[
+ {
+  "gene": "5HT1A",
+  "n": 169,
+  "pearson": 0.3694,
+  "spearman": 0.493,
+  "agree_at_6": 0.6095,
+  "med_diff": 0.834
+ },
+ {
+  "gene": "5HT2A",
+  "n": 76,
+  "pearson": 0.7377,
+  "spearman": 0.7066,
+  "agree_at_6": 0.7763,
+  "med_diff": 0.7075
+ },
+ {
+  "gene": "5HT6R",
+  "n": 327,
+  "pearson": 0.5629,
+  "spearman": 0.5641,
+  "agree_at_6": 0.6881,
+  "med_diff": 0.9308
+ },
+ {
+  "gene": "AA2AR",
+  "n": 101,
+  "pearson": 0.6284,
+  "spearman": 0.5391,
+  "agree_at_6": 0.7525,
+  "med_diff": 0.4245
+ },
+ {
+  "gene": "AA2BR",
+  "n": 117,
+  "pearson": 0.7993,
+  "spearman": 0.7904,
+  "agree_at_6": 0.6496,
+  "med_diff": 0.5836
+ },
+ {
+  "gene": "AA3R",
+  "n": 192,
+  "pearson": 0.583,
+  "spearman": 0.5979,
+  "agree_at_6": 0.7292,
+  "med_diff": 0.5325
+ },
+ {
+  "gene": "ACES",
+  "n": 186,
+  "pearson": 0.8655,
+  "spearman": 0.8466,
+  "agree_at_6": 0.8871,
+  "med_diff": 0.0671
+ },
+ {
+  "gene": "ACM2",
+  "n": 53,
+  "pearson": 0.9,
+  "spearman": 0.8277,
+  "agree_at_6": 0.9057,
+  "med_diff": 0.31
+ },
+ {
+  "gene": "ANDR",
+  "n": 366,
+  "pearson": 0.6296,
+  "spearman": 0.6356,
+  "agree_at_6": 0.7814,
+  "med_diff": 0.1754
+ },
+ {
+  "gene": "AOFA",
+  "n": 107,
+  "pearson": 0.8638,
+  "spearman": 0.8971,
+  "agree_at_6": 0.8972,
+  "med_diff": 0.4728
+ },
+ {
+  "gene": "AOFB",
+  "n": 167,
+  "pearson": 0.8866,
+  "spearman": 0.8835,
+  "agree_at_6": 0.8862,
+  "med_diff": 0.3522
+ },
+ {
+  "gene": "B2CL1",
+  "n": 52,
+  "pearson": 0.7678,
+  "spearman": 0.7011,
+  "agree_at_6": 0.7308,
+  "med_diff": 0.5381
+ },
+ {
+  "gene": "BACE1",
+  "n": 252,
+  "pearson": 0.7525,
+  "spearman": 0.7705,
+  "agree_at_6": 0.7341,
+  "med_diff": 0.656
+ },
+ {
+  "gene": "BCL2",
+  "n": 69,
+  "pearson": 0.9349,
+  "spearman": 0.9495,
+  "agree_at_6": 0.913,
+  "med_diff": 0.5882
+ },
+ {
+  "gene": "BRD4",
+  "n": 149,
+  "pearson": 0.9438,
+  "spearman": 0.9526,
+  "agree_at_6": 0.8591,
+  "med_diff": 0.4901
+ },
+ {
+  "gene": "CAH1",
+  "n": 159,
+  "pearson": 0.9095,
+  "spearman": 0.9363,
+  "agree_at_6": 0.9434,
+  "med_diff": 0.0687
+ },
+ {
+  "gene": "CAH2",
+  "n": 193,
+  "pearson": 0.9064,
+  "spearman": 0.9117,
+  "agree_at_6": 0.9378,
+  "med_diff": 0.1323
+ },
+ {
+  "gene": "CALRL",
+  "n": 288,
+  "pearson": 0.9453,
+  "spearman": 0.9504,
+  "agree_at_6": 0.8542,
+  "med_diff": 0.5153
+ },
+ {
+  "gene": "CASP1",
+  "n": 69,
+  "pearson": 0.9136,
+  "spearman": 0.8445,
+  "agree_at_6": 0.8116,
+  "med_diff": 0.5449
+ },
+ {
+  "gene": "CCR1",
+  "n": 34,
+  "pearson": 0.6701,
+  "spearman": 0.5468,
+  "agree_at_6": 0.4412,
+  "med_diff": 1.7568
+ },
+ {
+  "gene": "CDK2",
+  "n": 42,
+  "pearson": 0.7881,
+  "spearman": 0.8192,
+  "agree_at_6": 0.881,
+  "med_diff": 0.2846
+ },
+ {
+  "gene": "CHLE",
+  "n": 60,
+  "pearson": 0.8619,
+  "spearman": 0.8515,
+  "agree_at_6": 0.8833,
+  "med_diff": 0.0957
+ },
+ {
+  "gene": "CNR1",
+  "n": 170,
+  "pearson": 0.9247,
+  "spearman": 0.9341,
+  "agree_at_6": 0.8765,
+  "med_diff": 0.35
+ },
+ {
+  "gene": "CNR2",
+  "n": 301,
+  "pearson": 0.8793,
+  "spearman": 0.913,
+  "agree_at_6": 0.8239,
+  "med_diff": 0.3547
+ },
+ {
+  "gene": "CTNB1",
+  "n": 44,
+  "pearson": 0.9981,
+  "spearman": 0.9996,
+  "agree_at_6": 1.0,
+  "med_diff": 0.5947
+ },
+ {
+  "gene": "DHI1",
+  "n": 149,
+  "pearson": 0.8148,
+  "spearman": 0.6738,
+  "agree_at_6": 0.6577,
+  "med_diff": 0.7782
+ },
+ {
+  "gene": "DPP4",
+  "n": 32,
+  "pearson": 0.6593,
+  "spearman": 0.6199,
+  "agree_at_6": 0.9375,
+  "med_diff": 0.3586
+ },
+ {
+  "gene": "DRD2",
+  "n": 152,
+  "pearson": 0.6688,
+  "spearman": 0.6601,
+  "agree_at_6": 0.7105,
+  "med_diff": 0.5538
+ },
+ {
+  "gene": "ELNE",
+  "n": 45,
+  "pearson": 0.926,
+  "spearman": 0.9063,
+  "agree_at_6": 0.9111,
+  "med_diff": 0.0773
+ },
+ {
+  "gene": "ESR1",
+  "n": 119,
+  "pearson": 0.7532,
+  "spearman": 0.7751,
+  "agree_at_6": 0.8319,
+  "med_diff": 0.5098
+ },
+ {
+  "gene": "ESR2",
+  "n": 39,
+  "pearson": 0.604,
+  "spearman": 0.5429,
+  "agree_at_6": 0.7179,
+  "med_diff": 0.5979
+ },
+ {
+  "gene": "FA10",
+  "n": 111,
+  "pearson": 0.9088,
+  "spearman": 0.8386,
+  "agree_at_6": 0.955,
+  "med_diff": 0.4472
+ },
+ {
+  "gene": "FA9",
+  "n": 36,
+  "pearson": 0.8026,
+  "spearman": 0.8611,
+  "agree_at_6": 1.0,
+  "med_diff": -0.0008
+ },
+ {
+  "gene": "FAAH1",
+  "n": 64,
+  "pearson": 0.8851,
+  "spearman": 0.8938,
+  "agree_at_6": 0.7188,
+  "med_diff": 1.0263
+ },
+ {
+  "gene": "GCR",
+  "n": 148,
+  "pearson": 0.7942,
+  "spearman": 0.7666,
+  "agree_at_6": 0.8514,
+  "med_diff": 0.369
+ },
+ {
+  "gene": "GRM2",
+  "n": 39,
+  "pearson": 0.9207,
+  "spearman": 0.8287,
+  "agree_at_6": 0.8718,
+  "med_diff": 0.301
+ },
+ {
+  "gene": "GRM5",
+  "n": 182,
+  "pearson": 0.7268,
+  "spearman": 0.7184,
+  "agree_at_6": 0.8077,
+  "med_diff": -0.0806
+ },
+ {
+  "gene": "HDAC1",
+  "n": 31,
+  "pearson": 0.7415,
+  "spearman": 0.7046,
+  "agree_at_6": 0.9032,
+  "med_diff": 0.4393
+ },
+ {
+  "gene": "HRH3",
+  "n": 126,
+  "pearson": 0.9582,
+  "spearman": 0.9231,
+  "agree_at_6": 0.9444,
+  "med_diff": 0.3562
+ },
+ {
+  "gene": "HYES",
+  "n": 31,
+  "pearson": 0.9096,
+  "spearman": 0.8528,
+  "agree_at_6": 0.9355,
+  "med_diff": -0.2014
+ },
+ {
+  "gene": "I23O1",
+  "n": 58,
+  "pearson": 0.8031,
+  "spearman": 0.3861,
+  "agree_at_6": 0.3793,
+  "med_diff": 1.1762
+ },
+ {
+  "gene": "JAK2",
+  "n": 41,
+  "pearson": 0.68,
+  "spearman": 0.6981,
+  "agree_at_6": 0.3902,
+  "med_diff": 2.0414
+ },
+ {
+  "gene": "KCNH2",
+  "n": 143,
+  "pearson": 0.7311,
+  "spearman": 0.7428,
+  "agree_at_6": 0.9441,
+  "med_diff": 0.6021
+ },
+ {
+  "gene": "KDM1A",
+  "n": 47,
+  "pearson": 0.7695,
+  "spearman": 0.8241,
+  "agree_at_6": 0.9362,
+  "med_diff": 0.0
+ },
+ {
+  "gene": "LRRK2",
+  "n": 83,
+  "pearson": 0.9039,
+  "spearman": 0.8743,
+  "agree_at_6": 0.7711,
+  "med_diff": 1.0
+ },
+ {
+  "gene": "MC4R",
+  "n": 101,
+  "pearson": 0.658,
+  "spearman": 0.7581,
+  "agree_at_6": 0.4455,
+  "med_diff": 1.5065
+ },
+ {
+  "gene": "MCHR1",
+  "n": 114,
+  "pearson": 0.8759,
+  "spearman": 0.8369,
+  "agree_at_6": 0.9474,
+  "med_diff": 0.03
+ },
+ {
+  "gene": "MCL1",
+  "n": 364,
+  "pearson": 0.9357,
+  "spearman": 0.9281,
+  "agree_at_6": 0.9808,
+  "med_diff": 0.0
+ },
+ {
+  "gene": "MCR",
+  "n": 38,
+  "pearson": 0.9242,
+  "spearman": 0.9204,
+  "agree_at_6": 0.7368,
+  "med_diff": 0.8
+ },
+ {
+  "gene": "MDM2",
+  "n": 86,
+  "pearson": 0.9737,
+  "spearman": 0.9639,
+  "agree_at_6": 0.8372,
+  "med_diff": 0.8614
+ },
+ {
+  "gene": "MK14",
+  "n": 102,
+  "pearson": 0.855,
+  "spearman": 0.8354,
+  "agree_at_6": 0.7157,
+  "med_diff": 0.7968
+ },
+ {
+  "gene": "MMP1",
+  "n": 44,
+  "pearson": 0.8965,
+  "spearman": 0.9459,
+  "agree_at_6": 0.9545,
+  "med_diff": 0.0
+ },
+ {
+  "gene": "NK1R",
+  "n": 38,
+  "pearson": 0.9811,
+  "spearman": 0.9783,
+  "agree_at_6": 0.9737,
+  "med_diff": 0.0
+ },
+ {
+  "gene": "NPY1R",
+  "n": 30,
+  "pearson": 0.9084,
+  "spearman": 0.9215,
+  "agree_at_6": 0.8333,
+  "med_diff": -0.215
+ },
+ {
+  "gene": "NPY5R",
+  "n": 35,
+  "pearson": 0.803,
+  "spearman": 0.822,
+  "agree_at_6": 0.9143,
+  "med_diff": 0.301
+ },
+ {
+  "gene": "OPRD",
+  "n": 207,
+  "pearson": 0.8199,
+  "spearman": 0.7741,
+  "agree_at_6": 0.8986,
+  "med_diff": 0.2866
+ },
+ {
+  "gene": "OPRK",
+  "n": 114,
+  "pearson": 0.7052,
+  "spearman": 0.7046,
+  "agree_at_6": 0.7807,
+  "med_diff": 0.5619
+ },
+ {
+  "gene": "OPRM",
+  "n": 276,
+  "pearson": 0.5412,
+  "spearman": 0.5084,
+  "agree_at_6": 0.7935,
+  "med_diff": 0.8526
+ },
+ {
+  "gene": "OX1R",
+  "n": 214,
+  "pearson": 0.904,
+  "spearman": 0.9387,
+  "agree_at_6": 0.785,
+  "med_diff": 0.7451
+ },
+ {
+  "gene": "OX2R",
+  "n": 230,
+  "pearson": 0.8451,
+  "spearman": 0.7116,
+  "agree_at_6": 0.9217,
+  "med_diff": 1.2513
+ },
+ {
+  "gene": "P2RX7",
+  "n": 302,
+  "pearson": 0.7415,
+  "spearman": 0.7086,
+  "agree_at_6": 0.8278,
+  "med_diff": -0.1901
+ },
+ {
+  "gene": "P2RY1",
+  "n": 70,
+  "pearson": 0.5935,
+  "spearman": 0.5981,
+  "agree_at_6": 0.7286,
+  "med_diff": 0.5625
+ },
+ {
+  "gene": "P2Y12",
+  "n": 148,
+  "pearson": 0.5711,
+  "spearman": 0.6775,
+  "agree_at_6": 0.1081,
+  "med_diff": 2.5877
+ },
+ {
+  "gene": "PD2R2",
+  "n": 160,
+  "pearson": 0.6429,
+  "spearman": 0.5886,
+  "agree_at_6": 0.7937,
+  "med_diff": 0.3961
+ },
+ {
+  "gene": "PDE4B",
+  "n": 125,
+  "pearson": 0.8009,
+  "spearman": 0.7388,
+  "agree_at_6": 0.76,
+  "med_diff": -0.301
+ },
+ {
+  "gene": "PE2R3",
+  "n": 114,
+  "pearson": 0.8228,
+  "spearman": 0.8334,
+  "agree_at_6": 0.7895,
+  "med_diff": 0.4701
+ },
+ {
+  "gene": "PK3CA",
+  "n": 121,
+  "pearson": 0.5415,
+  "spearman": 0.429,
+  "agree_at_6": 0.7603,
+  "med_diff": 1.415
+ },
+ {
+  "gene": "PPARG",
+  "n": 35,
+  "pearson": 0.8282,
+  "spearman": 0.7689,
+  "agree_at_6": 0.8571,
+  "med_diff": 0.1088
+ },
+ {
+  "gene": "PRGR",
+  "n": 144,
+  "pearson": 0.4055,
+  "spearman": 0.3546,
+  "agree_at_6": 0.4792,
+  "med_diff": 0.8047
+ },
+ {
+  "gene": "PTN1",
+  "n": 165,
+  "pearson": 0.9148,
+  "spearman": 0.8745,
+  "agree_at_6": 0.9818,
+  "med_diff": 0.2154
+ },
+ {
+  "gene": "PYRD",
+  "n": 85,
+  "pearson": 0.337,
+  "spearman": 0.4601,
+  "agree_at_6": 0.6235,
+  "med_diff": -2.699
+ },
+ {
+  "gene": "QPCT",
+  "n": 171,
+  "pearson": 0.955,
+  "spearman": 0.9627,
+  "agree_at_6": 0.7544,
+  "med_diff": 0.8244
+ },
+ {
+  "gene": "SC6A2",
+  "n": 234,
+  "pearson": 0.764,
+  "spearman": 0.78,
+  "agree_at_6": 0.7906,
+  "med_diff": -0.1376
+ },
+ {
+  "gene": "SC6A3",
+  "n": 193,
+  "pearson": 0.852,
+  "spearman": 0.8415,
+  "agree_at_6": 0.8549,
+  "med_diff": 0.0688
+ },
+ {
+  "gene": "SC6A4",
+  "n": 199,
+  "pearson": 0.8314,
+  "spearman": 0.834,
+  "agree_at_6": 0.8593,
+  "med_diff": 0.0969
+ },
+ {
+  "gene": "SCN9A",
+  "n": 142,
+  "pearson": 0.7414,
+  "spearman": 0.649,
+  "agree_at_6": 0.831,
+  "med_diff": 0.1623
+ },
+ {
+  "gene": "SOS1",
+  "n": 242,
+  "pearson": 0.6338,
+  "spearman": 0.542,
+  "agree_at_6": 0.6281,
+  "med_diff": 1.5671
+ },
+ {
+  "gene": "STAT3",
+  "n": 48,
+  "pearson": 0.7377,
+  "spearman": 0.7455,
+  "agree_at_6": 1.0,
+  "med_diff": 0.301
+ },
+ {
+  "gene": "THRB",
+  "n": 103,
+  "pearson": 0.8563,
+  "spearman": 0.8615,
+  "agree_at_6": 0.699,
+  "med_diff": 0.9916
+ },
+ {
+  "gene": "TNFA",
+  "n": 260,
+  "pearson": 0.539,
+  "spearman": 0.5148,
+  "agree_at_6": 0.1115,
+  "med_diff": 3.078
+ },
+ {
+  "gene": "TRPV1",
+  "n": 180,
+  "pearson": 0.4597,
+  "spearman": 0.4622,
+  "agree_at_6": 0.6167,
+  "med_diff": 1.104
+ },
+ {
+  "gene": "UPAR",
+  "n": 32,
+  "pearson": 0.7887,
+  "spearman": 0.7875,
+  "agree_at_6": 1.0,
+  "med_diff": 1.206
+ }
+]

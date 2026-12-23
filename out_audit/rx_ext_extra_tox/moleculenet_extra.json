@@ -1,0 +1,23 @@
+[
+ {
+  "dataset": "hiv",
+  "n_valid": 11974,
+  "pos_rate": 0.031,
+  "n_test": 2395,
+  "auc_random_split": 0.6915
+ },
+ {
+  "dataset": "tox21_anyassay",
+  "n_valid": 7823,
+  "pos_rate": 0.367,
+  "n_test": 1565,
+  "auc_random_split": 0.7555
+ },
+ {
+  "dataset": "bittersweet_bitter",
+  "n_valid": 2397,
+  "pos_rate": 0.373,
+  "n_test": 480,
+  "auc_random_split": 0.8916
+ }
+]

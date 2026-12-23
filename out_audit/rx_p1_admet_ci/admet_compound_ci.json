@@ -1,0 +1,26 @@
+[
+ {
+  "endpoint": "hERG",
+  "n": 132,
+  "c_star_vs_admet_ai": 0.2407,
+  "ci_lo": 0.1165,
+  "ci_hi": 0.3983,
+  "n_boot": 4000
+ },
+ {
+  "endpoint": "DILI",
+  "n": 96,
+  "c_star_vs_admet_ai": 0.4458,
+  "ci_lo": 0.1687,
+  "ci_hi": 0.7738,
+  "n_boot": 4000
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "n": 406,
+  "c_star_vs_admet_ai": 0.0888,
+  "ci_lo": 0.0253,
+  "ci_hi": 0.1606,
+  "n_boot": 4000
+ }
+]

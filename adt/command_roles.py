@@ -57,6 +57,13 @@ _ROWS = {
     "transport": ("sources", "evidence_only", "compounds.csv", "measurements.csv"),
     "background": ("sources", "evidence_only", "compounds.csv", "background.csv"),
     # --- decision：进结论链的裁决/弃权/封顶 ---
+    # 2026-12-07 A1：近几轮新增命令补登记（此前遗漏，validate_registry 正确抓到）
+    "met-risk": ("decision", "decision_chain", "metabolites", "parent_metabolite_map.csv"),
+    "joint-action": ("decision", "decision_chain", "metabolite-map", "joint_actions.csv"),
+    "md-axes": ("evidence", "evidence_only", "md-results", "md_axis_scores.csv"),
+    "input-reliability": ("evidence", "evidence_only", "metabolites", "products_tiered.csv"),
+    "import-external": ("sources", "evidence_only", "external-csv", "measurements"),
+    "cstar": ("evidence", "evidence_only", "predictions+truth", "cstar.csv"),
     "trust": ("decision", "decision_chain", "compounds+measurements", "trust.csv"),
     "reliab": ("decision", "decision_chain", "measurements", "reliability.csv"),
     "tier": ("decision", "decision_chain", "reliability+coverage", "tier.csv"),

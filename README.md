@@ -241,7 +241,7 @@ by a reviewer without contacting the authors.
 MIT Licence; see `LICENSE` at the repository root. OSI-approved, no registration
 or login required to obtain the code.
 
-Archived release: Zenodo DOI `10.5281/zenodo.XXXXXXX` *(reserved at submission;
+Archived release: Zenodo DOI `10.5281/zenodo.24550754` *(assigned;
 the live DOI replaces this line and is also recorded in `CITATION.cff` before
 publication)*.
 

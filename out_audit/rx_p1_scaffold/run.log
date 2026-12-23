@@ -1,0 +1,68 @@
+hERG inter 0 overlap 0.0 cov 0.313 c* 0.4 c*S3 0.5862
+hERG inter 1 overlap 0.0 cov 0.305 c* 0.4066 c*S3 0.5172
+hERG inter 2 overlap 0.0 cov 0.321 c* 0.3371 c*S3 0.5233
+hERG inter 3 overlap 0.0 cov 0.305 c* 0.3626 c*S3 0.6591
+hERG inter 4 overlap 0.0 cov 0.313 c* 0.4444 c*S3 0.7011
+hERG inter 5 overlap 0.0 cov 0.328 c* 0.3864 c*S3 0.5349
+hERG inter 6 overlap 0.0 cov 0.321 c* 0.427 c*S3 0.8488
+hERG inter 7 overlap 0.0 cov 0.305 c* 0.4176 c*S3 0.6364
+hERG inter 8 overlap 0.0 cov 0.298 c* 0.4891 c*S3 0.5862
+hERG inter 9 overlap 0.0 cov 0.321 c* 0.3483 c*S3 0.7241
+hERG intra 0 overlap 0.392 cov 0.267 c* 0.4583 c*S3 0.1
+hERG intra 1 overlap 0.392 cov 0.359 c* 0.3452 c*S3 0.4
+hERG intra 2 overlap 0.392 cov 0.336 c* 0.3218 c*S3 0.4074
+hERG intra 3 overlap 0.392 cov 0.267 c* 0.5 c*S3 0.0847
+hERG intra 4 overlap 0.392 cov 0.321 c* 0.3258 c*S3 0.1739
+hERG intra 5 overlap 0.392 cov 0.336 c* 0.3908 c*S3 0.127
+hERG intra 6 overlap 0.392 cov 0.336 c* 0.4368 c*S3 0.129
+hERG intra 7 overlap 0.392 cov 0.29 c* 0.5161 c*S3 0.1053
+hERG intra 8 overlap 0.392 cov 0.282 c* 0.5106 c*S3 0.1167
+hERG intra 9 overlap 0.392 cov 0.313 c* 0.3111 c*S3 0.1212
+DILI inter 0 overlap 0.0 cov 0.116 c* 0.5833 c*S3 0.2609
+DILI inter 1 overlap 0.0 cov 0.126 c* 0.5422 c*S3 0.2727
+DILI inter 2 overlap 0.0 cov 0.126 c* 0.5301 c*S3 0.4615
+DILI inter 3 overlap 0.0 cov 0.126 c* 0.5422 c*S3 0.1905
+DILI inter 4 overlap 0.0 cov 0.116 c* 0.5357 c*S3 0.2273
+DILI inter 5 overlap 0.0 cov 0.116 c* 0.5595 c*S3 0.2
+DILI inter 6 overlap 0.0 cov 0.284 c* 0.5882 c*S3 0.5882
+DILI inter 7 overlap 0.0 cov 0.126 c* 0.5301 c*S3 0.4545
+DILI inter 8 overlap 0.0 cov 0.284 c* 0.5 c*S3 0.5
+DILI inter 9 overlap 0.0 cov 0.274 c* 0.3913 c*S3 0.5652
+DILI intra 0 overlap 0.299 cov 0.232 c* 0.3836 c*S3 0.4167
+DILI intra 1 overlap 0.299 cov 0.105 c* 0.3412 c*S3 0.2813
+DILI intra 2 overlap 0.299 cov 0.221 c* 0.3919 c*S3 0.3611
+DILI intra 3 overlap 0.299 cov 0.095 c* 0.3372 c*S3 0.2424
+DILI intra 4 overlap 0.299 cov 0.242 c* 0.4028 c*S3 0.4366
+DILI intra 5 overlap 0.299 cov 0.095 c* 0.3372 c*S3 0.2424
+DILI intra 6 overlap 0.299 cov 0.221 c* 0.4595 c*S3 0.3973
+DILI intra 7 overlap 0.299 cov 0.253 c* 0.4789 c*S3 0.3571
+DILI intra 8 overlap 0.299 cov 0.095 c* 0.3256 c*S3 0.2857
+DILI intra 9 overlap 0.299 cov 0.095 c* 0.3837 c*S3 0.3684
+BBB_Martins inter 0 overlap 0.0 cov 0.429 c* 0.1853 c*S3 0.1889
+BBB_Martins inter 1 overlap 0.0 cov 0.438 c* 0.2018 c*S3 0.1905
+BBB_Martins inter 2 overlap 0.0 cov 0.433 c* 0.1913 c*S3 0.1887
+BBB_Martins inter 3 overlap 0.0 cov 0.441 c* 0.1938 c*S3 0.1784
+BBB_Martins inter 4 overlap 0.0 cov 0.451 c* 0.1973 c*S3 0.1991
+BBB_Martins inter 5 overlap 0.0 cov 0.421 c* 0.1915 c*S3 0.1898
+BBB_Martins inter 6 overlap 0.0 cov 0.421 c* 0.1702 c*S3 0.1822
+BBB_Martins inter 7 overlap 0.0 cov 0.414 c* 0.1849 c*S3 0.1757
+BBB_Martins inter 8 overlap 0.0 cov 0.438 c* 0.1886 c*S3 0.1831
+BBB_Martins inter 9 overlap 0.0 cov 0.421 c* 0.183 c*S3 0.1916
+BBB_Martins intra 0 overlap 0.464 cov 0.502 c* 0.104 c*S3 0.095
+BBB_Martins intra 1 overlap 0.464 cov 0.502 c* 0.0842 c*S3 0.099
+BBB_Martins intra 2 overlap 0.464 cov 0.51 c* 0.1055 c*S3 0.1061
+BBB_Martins intra 3 overlap 0.464 cov 0.507 c* 0.08 c*S3 0.1106
+BBB_Martins intra 4 overlap 0.464 cov 0.502 c* 0.0792 c*S3 0.09
+BBB_Martins intra 5 overlap 0.464 cov 0.502 c* 0.0941 c*S3 0.1045
+BBB_Martins intra 6 overlap 0.464 cov 0.49 c* 0.1401 c*S3 0.1073
+BBB_Martins intra 7 overlap 0.464 cov 0.505 c* 0.0896 c*S3 0.105
+BBB_Martins intra 8 overlap 0.464 cov 0.515 c* 0.0711 c*S3 0.1168
+BBB_Martins intra 9 overlap 0.464 cov 0.505 c* 0.0647 c*S3 0.1
+summary:
+{'endpoint': 'hERG', 'split': 'inter', 'n_train': 524, 'n_test': 131, 'scaffold_overlap_frac': 0.0, 'median_c_star': 0.4033, 'p25_c_star': 0.3685, 'p75_c_star': 0.4246, 'median_cov_S4': 0.313, 'median_c_star_vs_S3': 0.6113}
+{'endpoint': 'hERG', 'split': 'intra', 'n_train': 524, 'n_test': 131, 'scaffold_overlap_frac': 0.3922, 'median_c_star': 0.4138, 'p25_c_star': 0.3306, 'p75_c_star': 0.4896, 'median_cov_S4': 0.3168, 'median_c_star_vs_S3': 0.1241}
+{'endpoint': 'DILI', 'split': 'inter', 'n_train': 380, 'n_test': 95, 'scaffold_overlap_frac': 0.0, 'median_c_star': 0.539, 'p25_c_star': 0.5301, 'p75_c_star': 0.5552, 'median_cov_S4': 0.1263, 'median_c_star_vs_S3': 0.3636}
+{'endpoint': 'DILI', 'split': 'intra', 'n_train': 380, 'n_test': 95, 'scaffold_overlap_frac': 0.2987, 'median_c_star': 0.3836, 'p25_c_star': 0.3382, 'p75_c_star': 0.4001, 'median_cov_S4': 0.1632, 'median_c_star_vs_S3': 0.3591}
+{'endpoint': 'BBB_Martins', 'split': 'inter', 'n_train': 1624, 'n_test': 406, 'scaffold_overlap_frac': 0.0, 'median_c_star': 0.19, 'p25_c_star': 0.185, 'p75_c_star': 0.1932, 'median_cov_S4': 0.431, 'median_c_star_vs_S3': 0.1888}
+{'endpoint': 'BBB_Martins', 'split': 'intra', 'n_train': 1624, 'n_test': 406, 'scaffold_overlap_frac': 0.4642, 'median_c_star': 0.0869, 'p25_c_star': 0.0794, 'p75_c_star': 0.1015, 'median_cov_S4': 0.5037, 'median_c_star_vs_S3': 0.1047}
+saved D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12/03_补充材料/SupplementaryTableS43_scaffold_generalisation.csv

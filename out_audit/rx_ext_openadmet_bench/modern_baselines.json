@@ -1,0 +1,74 @@
+[
+ {
+  "endpoint": "LogD",
+  "n_test": 2270,
+  "HGB_desc_rho": 0.554,
+  "HGB_desc_auc": 0.769,
+  "MLP_desc_rho": 0.403,
+  "MLP_desc_auc": 0.69
+ },
+ {
+  "endpoint": "KSOL",
+  "n_test": 2170,
+  "HGB_desc_rho": 0.338,
+  "HGB_desc_auc": 0.692,
+  "MLP_desc_rho": 0.331,
+  "MLP_desc_auc": 0.696
+ },
+ {
+  "endpoint": "HLM CLint",
+  "n_test": 782,
+  "HGB_desc_rho": 0.273,
+  "HGB_desc_auc": 0.628,
+  "MLP_desc_rho": -0.031,
+  "MLP_desc_auc": 0.473
+ },
+ {
+  "endpoint": "MLM CLint",
+  "n_test": 1170,
+  "HGB_desc_rho": 0.186,
+  "HGB_desc_auc": 0.607,
+  "MLP_desc_rho": 0.134,
+  "MLP_desc_auc": 0.591
+ },
+ {
+  "endpoint": "Caco-2 Permeability Papp A>B",
+  "n_test": 1616,
+  "HGB_desc_rho": 0.389,
+  "HGB_desc_auc": 0.748,
+  "MLP_desc_rho": 0.439,
+  "MLP_desc_auc": 0.732
+ },
+ {
+  "endpoint": "Caco-2 Permeability Efflux",
+  "n_test": 1616,
+  "HGB_desc_rho": 0.512,
+  "HGB_desc_auc": 0.758,
+  "MLP_desc_rho": 0.502,
+  "MLP_desc_auc": 0.759
+ },
+ {
+  "endpoint": "MPPB",
+  "n_test": 454,
+  "HGB_desc_rho": 0.288,
+  "HGB_desc_auc": 0.613,
+  "MLP_desc_rho": 0.435,
+  "MLP_desc_auc": 0.645
+ },
+ {
+  "endpoint": "MBPB",
+  "n_test": 451,
+  "HGB_desc_rho": 0.446,
+  "HGB_desc_auc": 0.742,
+  "MLP_desc_rho": 0.581,
+  "MLP_desc_auc": 0.824
+ },
+ {
+  "endpoint": "MGMB",
+  "n_test": 209,
+  "HGB_desc_rho": 0.285,
+  "HGB_desc_auc": 0.676,
+  "MLP_desc_rho": 0.643,
+  "MLP_desc_auc": 0.864
+ }
+]

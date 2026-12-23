@@ -65,6 +65,22 @@ WHITELIST = {
     ("adt/external.py", "write_npass"): dict(
         allowed={"measured"}, why="NPASS 天然产物实测真值写出（measured）"
     ),
+    # 2026-12-07 A1：此前多轮新增模块未同步登记，导致 C2 白名单审计失败
+    # （测试本身是对的：它抓到了真实的"未登记写入点"技术债）。
+    ("adt/adapters/swissadme_import.py", "import_pkcsm"): dict(
+        allowed={"predicted"},
+        why="pkCSM 用户导出表是模型预测值，domain_flag=predicted",
+    ),
+    ("adt/md_axes.py", "build"): dict(
+        allowed={"predicted", "out_of_domain", "error"},
+        why="MD 轴的 domain_flag 直接透传上游 --domain 表，本身不产生判定；"
+            "域外/unknown 的分子不进 Pareto",
+    ),
+    ("adt/adapters/swissadme_import.py", "import_swissadme"): dict(
+        allowed={"predicted"},
+        why="SwissADME 用户导出表是模型预测值（非实测真值），"
+            "domain_flag=predicted 语义正确；写入点由 import-external 引入后补登记",
+    ),
     ("adt/reliability.py", "apply_class_blocks"): dict(
         allowed={"out_of_domain"},
         why="C82：化学类 blocked 端点（整类无区分度）降级为域外，含 registry 证据",

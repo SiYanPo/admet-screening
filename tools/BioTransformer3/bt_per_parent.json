@@ -1,0 +1,122 @@
+[
+  {
+    "i": 0,
+    "smiles": "NC(=O)c1cccc2cn(-c3ccc([C@@H]4CCCNC4)cc3)nc12",
+    "rc": 0,
+    "n_metabolites": 5
+  },
+  {
+    "i": 1,
+    "smiles": "CCCCCc1cc(O)c(C/C=C(\\C)CCC=C(C)C)c(O)c1",
+    "rc": 0,
+    "n_metabolites": 8
+  },
+  {
+    "i": 2,
+    "smiles": "CCN1C(=O)N([C@H]2CC[C@H](C(F)(F)F)CC2)C(=O)C12CCN(CC1CCOCC1)CC2",
+    "rc": 0,
+    "n_metabolites": 17
+  },
+  {
+    "i": 3,
+    "smiles": "COc1cc(Nc2c(C#N)cnc3cc(OCCON4CCN(C)CC4)c(OC)cc23)c(Cl)cc1Cl",
+    "rc": 0,
+    "n_metabolites": 11
+  },
+  {
+    "i": 4,
+    "smiles": "CC1(C)OC(=O)c2ccc(Nc3ncc(-c4nnco4)c(N[C@H](CO)c4ccccc4)n3)cc21",
+    "rc": 0,
+    "n_metabolites": 11
+  },
+  {
+    "i": 5,
+    "smiles": "C=C[C@]1(C)C[C@@H](OC(=O)CS[C@@H]2CC[C@@H](N)C[C@H]2O)[C@]2(C)[C@H](C)CC[C@]3(CCC(=O)[C@H]32)[C@@H](C)[C@@H]1O",
+    "rc": 0,
+    "n_metabolites": 18
+  },
+  {
+    "i": 6,
+    "smiles": "C/C(=N\\N=c1/[nH]c2cc(F)c(F)cc2n1C)c1ccc(F)cn1",
+    "rc": 0,
+    "n_metabolites": 8
+  },
+  {
+    "i": 7,
+    "smiles": "Cc1ccc(OCCNCCCF)cc1[C@@H]1c2[nH]c3ccccc3c2C[C@@H](C)N1CC(F)(F)F",
+    "rc": 0,
+    "n_metabolites": 20
+  },
+  {
+    "i": 8,
+    "smiles": "Cc1cncc(Cn2nc(-c3ccc4oc(N)nc4c3)c3c(N)ncnc32)c1",
+    "rc": 0,
+    "n_metabolites": 6
+  },
+  {
+    "i": 9,
+    "smiles": "Cc1c(CN(C)CC(O)c2ccc(O)cc2)sc2c(=O)c(C(=O)NCc3ccc(Cl)cc3)cn(C)c12",
+    "rc": 0,
+    "n_metabolites": 18
+  },
+  {
+    "i": 10,
+    "smiles": "Nc1nc(N)c(C(C[N+](=O)[O-])c2csc3ccccc23)c(N)n1",
+    "rc": 0,
+    "n_metabolites": 9
+  },
+  {
+    "i": 11,
+    "smiles": "COc1ccc(C(=O)N2CCN(C(=O)/C=C/c3ccc(Br)cc3)CC2)cc1",
+    "rc": 0,
+    "n_metabolites": 7
+  },
+  {
+    "i": 12,
+    "smiles": "Clc1ccc2c(c1)CC1(Cc3nnc(N4CCN(c5cccc6c5CCO6)CC4)n3-2)OCCO1",
+    "rc": 0,
+    "n_metabolites": 16
+  },
+  {
+    "i": 13,
+    "smiles": "CNc1nccc(Sc2ncc(N3CCC4(CC3)Cc3ncccc3[C@H]4N)nc2N)c1Cl",
+    "rc": 0,
+    "n_metabolites": 9
+  },
+  {
+    "i": 14,
+    "smiles": "Fc1ccc([C@H]2c3ccccc3CCN2C2=NC[C@H](C3CN4CCC3CC4)O2)cc1",
+    "rc": 0,
+    "n_metabolites": 16
+  },
+  {
+    "i": 15,
+    "smiles": "Nc1nnc(N2CCC(N3Cc4cncn4C[C@@H]3Cc3ccc(C(F)(F)F)cc3)CC2)[nH]1",
+    "rc": 0,
+    "n_metabolites": 17
+  },
+  {
+    "i": 16,
+    "smiles": "N#Cc1ccc2[nH]cc(CCCCN3CCN(c4cccc5c4ccn5S(=O)(=O)c4ccccc4)CC3)c2c1",
+    "rc": 0,
+    "n_metabolites": 18
+  },
+  {
+    "i": 17,
+    "smiles": "Fc1cc(NC2=NCC3(CCOCC3)CO2)cc(F)c1Oc1ccnc2[nH]cc(C3(C(F)(F)F)CC3)c12",
+    "rc": 0,
+    "n_metabolites": 3
+  },
+  {
+    "i": 18,
+    "smiles": "CN(C)CCC(Oc1cccc2c1OCO2)c1ccc2c(c1)OCO2.O=C(O)C(=O)O",
+    "rc": 0,
+    "n_metabolites": 0
+  },
+  {
+    "i": 19,
+    "smiles": "Cl.N=C(CC(O)c1cc2c(F)cc(F)cc2c2cc(C(F)(F)F)ccc12)Nc1ccc(F)cc1",
+    "rc": 0,
+    "n_metabolites": 0
+  }
+]

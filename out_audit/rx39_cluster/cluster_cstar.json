@@ -1,0 +1,74 @@
+[
+ {
+  "endpoint": "hERG",
+  "split": "scaffold",
+  "split_source": "official TDC scaffold",
+  "n_test": 132,
+  "c_star": 0.2778,
+  "c_star_vs_S3": 0.0588,
+  "cov_S3": 0.5682,
+  "cov_S4": 0.1818,
+  "pred_mismatch_S1_S3": 3,
+  "identity_holds": false
+ },
+ {
+  "endpoint": "hERG",
+  "split": "cluster",
+  "split_source": "rederived cluster (not official)",
+  "n_test": 135,
+  "c_star": 0.6667,
+  "c_star_vs_S3": 0.6207,
+  "cov_S3": 1.0,
+  "cov_S4": 0.3556,
+  "pred_mismatch_S1_S3": 2,
+  "identity_holds": false
+ },
+ {
+  "endpoint": "DILI",
+  "split": "scaffold",
+  "split_source": "official TDC scaffold",
+  "n_test": 96,
+  "c_star": 0.494,
+  "c_star_vs_S3": 0.2979,
+  "cov_S3": 0.625,
+  "cov_S4": 0.1354,
+  "pred_mismatch_S1_S3": 10,
+  "identity_holds": false
+ },
+ {
+  "endpoint": "DILI",
+  "split": "cluster",
+  "split_source": "rederived cluster (not official)",
+  "n_test": 95,
+  "c_star": 0.747,
+  "c_star_vs_S3": 0.2414,
+  "cov_S3": 0.4316,
+  "cov_S4": 0.1263,
+  "pred_mismatch_S1_S3": 5,
+  "identity_holds": false
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "split": "scaffold",
+  "split_source": "official TDC scaffold",
+  "n_test": 406,
+  "c_star": 0.1544,
+  "c_star_vs_S3": 0.1556,
+  "cov_S3": 0.9951,
+  "cov_S4": 0.3621,
+  "pred_mismatch_S1_S3": 10,
+  "identity_holds": true
+ },
+ {
+  "endpoint": "BBB_Martins",
+  "split": "cluster",
+  "split_source": "rederived cluster (not official)",
+  "n_test": 410,
+  "c_star": 0.1343,
+  "c_star_vs_S3": 0.1528,
+  "cov_S3": 1.0,
+  "cov_S4": 0.4732,
+  "pred_mismatch_S1_S3": 10,
+  "identity_holds": false
+ }
+]

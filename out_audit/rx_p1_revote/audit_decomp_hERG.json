@@ -1,0 +1,33 @@
+{
+ "endpoint": "hERG",
+ "seed": 0,
+ "rows": [
+  {
+   "endpoint": "hERG",
+   "set": "S4 retained (B retained too)",
+   "n": 24,
+   "B_error_rate": 0.0833,
+   "n_B_errors": 2,
+   "S1_error_rate": 0.0833,
+   "n_S1_errors": 2
+  },
+  {
+   "endpoint": "hERG",
+   "set": "S4 abstains, B decides (trigger response)",
+   "n": 30,
+   "B_error_rate": 0.0667,
+   "n_B_errors": 2,
+   "S1_error_rate": 0.0667,
+   "n_S1_errors": 2
+  },
+  {
+   "endpoint": "hERG",
+   "set": "both abstain",
+   "n": 78,
+   "B_error_rate": 0.2436,
+   "n_B_errors": 19,
+   "S1_error_rate": 0.2564,
+   "n_S1_errors": 20
+  }
+ ]
+}

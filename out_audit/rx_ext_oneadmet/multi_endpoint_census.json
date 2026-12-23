@@ -1,0 +1,66 @@
+[
+ {
+  "endpoint": "LogPow",
+  "task": "lipophilicity",
+  "n": 6000,
+  "median": 2.17,
+  "auc": 0.6853,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "LD50_rat",
+  "task": "toxicity",
+  "n": 6000,
+  "median": 2.9648,
+  "auc": 0.4273,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "LogS_water",
+  "task": "solubility",
+  "n": 6000,
+  "median": -2.885,
+  "auc": 0.2915,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "CYP3A4",
+  "task": "metabolism",
+  "n": 5528,
+  "median": 5.3,
+  "auc": 0.5816,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "LogD74",
+  "task": "distribution",
+  "n": 5108,
+  "median": 2.32,
+  "auc": 0.6179,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "HalfLife_human",
+  "task": "excretion",
+  "n": 3630,
+  "median": 0.1026,
+  "auc": 0.4178,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "PPB_human",
+  "task": "distribution",
+  "n": 3201,
+  "median": 91.6,
+  "auc": 0.5992,
+  "note": "median split, TDC hERG model as fixed extractor"
+ },
+ {
+  "endpoint": "CYP2D6",
+  "task": "metabolism",
+  "n": 2700,
+  "median": 4.5093,
+  "auc": 0.5151,
+  "note": "median split, TDC hERG model as fixed extractor"
+ }
+]

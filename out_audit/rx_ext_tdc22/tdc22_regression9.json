@@ -1,0 +1,74 @@
+[
+ {
+  "endpoint": "caco2_wang",
+  "n_train": 728,
+  "n_test": 182,
+  "spearman": 0.7686,
+  "auc_median_split": 0.8944,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "clearance_hepatocyte_az",
+  "n_train": 970,
+  "n_test": 243,
+  "spearman": 0.2555,
+  "auc_median_split": 0.6185,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "clearance_microsome_az",
+  "n_train": 881,
+  "n_test": 221,
+  "spearman": 0.3355,
+  "auc_median_split": 0.7395,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "half_life_obach",
+  "n_train": 532,
+  "n_test": 135,
+  "spearman": 0.1919,
+  "auc_median_split": 0.5538,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "ld50_zhu",
+  "n_train": 5907,
+  "n_test": 1478,
+  "spearman": 0.4644,
+  "auc_median_split": 0.7228,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "lipophilicity_astrazeneca",
+  "n_train": 3360,
+  "n_test": 840,
+  "spearman": 0.5928,
+  "auc_median_split": 0.8093,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "ppbr_az",
+  "n_train": 2231,
+  "n_test": 559,
+  "spearman": 0.4805,
+  "auc_median_split": 0.7267,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "solubility_aqsoldb",
+  "n_train": 7985,
+  "n_test": 1995,
+  "spearman": 0.8145,
+  "auc_median_split": 0.8886,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ },
+ {
+  "endpoint": "vdss_lombardo",
+  "n_train": 904,
+  "n_test": 226,
+  "spearman": 0.4465,
+  "auc_median_split": 0.7227,
+  "note": "TDC ADMET group official split; RF200 on 8 RDKit descriptors"
+ }
+]

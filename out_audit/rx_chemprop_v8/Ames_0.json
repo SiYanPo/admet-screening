@@ -1,0 +1,1 @@
+{"endpoint": "Ames", "seed": 0, "epoch": 1, "n_test": 1457, "auc": 0.7025, "acc": 0.6232, "c_star_S4_vs_CP": -0.0932, "c_star_S4_vs_S1": 0.774}

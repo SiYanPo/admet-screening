@@ -39,6 +39,11 @@ DEFAULTS = {
     "multi_criteria_ad_default": False,
     "mmp_endpoints_default": "hERG,BBB_Martins",
     "external_claim_scope": "no_extrapolation",
+    # 2026-12-08：四项审计负结果落成默认值（G11 要求 yaml 与代码逐键一致）
+    "abstention_signal": "DUAL_SIGNAL_TIERS",
+    "composite_score": "THREE_COLUMN_WITH_CONFLICT_DETECTOR",
+    "near_duplicate": "FLAG_NOT_BLOCK",
+    "protocol_deviation": "MACHINE_CHECKED_DEVIATION_TABLE",
 }
 
 # 【2026-11-04 已撤回 / R4·C18】原注释「弃权代价轴上准入层开始不划算的上界」基于

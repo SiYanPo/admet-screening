@@ -1,0 +1,6138 @@
+[
+ {
+  "column": "Set",
+  "n": 738161
+ },
+ {
+  "column": "PUBLIC___LogS_DMSO_Public.csv",
+  "n": 38494
+ },
+ {
+  "column": "PUBLIC___LogPow_Public.csv",
+  "n": 8520
+ },
+ {
+  "column": "BindingDB___pIC50_JAK2_HUMAN_Biochemical.csv",
+  "n": 8041
+ },
+ {
+  "column": "BindingDB___pIC50_EGFR_HUMAN_Biochemical.csv",
+  "n": 7737
+ },
+ {
+  "column": "BindingDB___pIC50_KCNH2_HUMAN_Biochemical.csv",
+  "n": 7717
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC1_HUMAN_Biochemical.csv",
+  "n": 7585
+ },
+ {
+  "column": "BindingDB___pIC50_VGFR2_HUMAN_Biochemical.csv",
+  "n": 7325
+ },
+ {
+  "column": "BindingDB___pIC50_SCN9A_HUMAN_Biochemical.csv",
+  "n": 7123
+ },
+ {
+  "column": "BindingDB___pIC50_RORG_HUMAN_Biochemical.csv",
+  "n": 7004
+ },
+ {
+  "column": "BindingDB___pKi_DRD2_HUMAN_Biochemical.csv",
+  "n": 6817
+ },
+ {
+  "column": "pLD50-po-Rat-pmg%kg_Public.csv",
+  "n": 6590
+ },
+ {
+  "column": "BindingDB___pIC50_BTK_HUMAN_Biochemical.csv",
+  "n": 6291
+ },
+ {
+  "column": "BindingDB___pKi_CAH2_HUMAN_Biochemical.csv",
+  "n": 6196
+ },
+ {
+  "column": "BindingDB___pIC50_JAK1_HUMAN_Biochemical.csv",
+  "n": 6162
+ },
+ {
+  "column": "PUBLIC___LogS_Water_Public.csv",
+  "n": 6148
+ },
+ {
+  "column": "BindingDB___pKi_CAH1_HUMAN_Biochemical.csv",
+  "n": 5861
+ },
+ {
+  "column": "BindingDB___pIC50_BRD4_HUMAN_Biochemical.csv",
+  "n": 5791
+ },
+ {
+  "column": "pLD50_Unknown_Public.csv",
+  "n": 5789
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CD_HUMAN_Biochemical.csv",
+  "n": 5660
+ },
+ {
+  "column": "BindingDB___pIC50_IRAK4_HUMAN_Biochemical.csv",
+  "n": 5629
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP3A4_HUMAN_Biochemical_Public.csv",
+  "n": 5528
+ },
+ {
+  "column": "BindingDB___pIC50_BACE1_HUMAN_Biochemical.csv",
+  "n": 5380
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_ELEEL_Biochemical.csv",
+  "n": 5250
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC6_HUMAN_Biochemical.csv",
+  "n": 5182
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CA_HUMAN_Biochemical.csv",
+  "n": 5181
+ },
+ {
+  "column": "BindingDB___pIC50_JAK3_HUMAN_Biochemical.csv",
+  "n": 5149
+ },
+ {
+  "column": "BindingDB___pKi_AA2AR_HUMAN_Biochemical.csv",
+  "n": 5120
+ },
+ {
+  "column": "PUBLIC___LogD74_Public.csv",
+  "n": 5108
+ },
+ {
+  "column": "PUBLIC___LogS_Apparent_Public.csv",
+  "n": 4849
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_HUMAN_Biochemical.csv",
+  "n": 4838
+ },
+ {
+  "column": "BindingDB___pKi_DRD3_HUMAN_Biochemical.csv",
+  "n": 4591
+ },
+ {
+  "column": "BindingDB___pIC50_PDE10_HUMAN_Biochemical.csv",
+  "n": 4582
+ },
+ {
+  "column": "BindingDB___pIC50_KSYK_HUMAN_Biochemical.csv",
+  "n": 4497
+ },
+ {
+  "column": "BindingDB___pKi_CAH9_HUMAN_Biochemical.csv",
+  "n": 4473
+ },
+ {
+  "column": "BindingDB___pIC50_CDK2_HUMAN_Biochemical.csv",
+  "n": 4447
+ },
+ {
+  "column": "BindingDB___pKi_OPRM_HUMAN_Biochemical.csv",
+  "n": 4380
+ },
+ {
+  "column": "BindingDB___pIC50_OX1R_HUMAN_Biochemical.csv",
+  "n": 4379
+ },
+ {
+  "column": "BindingDB___pIC50_OX2R_HUMAN_Biochemical.csv",
+  "n": 4333
+ },
+ {
+  "column": "BindingDB___pIC50_BRAF_HUMAN_Biochemical.csv",
+  "n": 4313
+ },
+ {
+  "column": "BindingDB___pIC50_P2RX3_HUMAN_Biochemical.csv",
+  "n": 4229
+ },
+ {
+  "column": "BindingDB___pIC50_MK14_HUMAN_Biochemical.csv",
+  "n": 4191
+ },
+ {
+  "column": "BindingDB___pKi_5HT1A_HUMAN_Biochemical.csv",
+  "n": 4187
+ },
+ {
+  "column": "BindingDB___pKi_AA1R_HUMAN_Biochemical.csv",
+  "n": 4136
+ },
+ {
+  "column": "BindingDB___pIC50_CP3A4_HUMAN_Biochemical.csv",
+  "n": 4083
+ },
+ {
+  "column": "BindingDB___pKi_5HT2A_HUMAN_Biochemical.csv",
+  "n": 3894
+ },
+ {
+  "column": "BindingDB___pIC50_ROCK2_HUMAN_Biochemical.csv",
+  "n": 3875
+ },
+ {
+  "column": "BindingDB___pIC50_MK01_HUMAN_Biochemical.csv",
+  "n": 3833
+ },
+ {
+  "column": "Stability-Microsomal_Mouse_Public.csv",
+  "n": 3797
+ },
+ {
+  "column": "Clearance-Microsomal_Mouse-pmL%min%kg_Public.csv",
+  "n": 3797
+ },
+ {
+  "column": "BindingDB___pIC50_CHLE_HORSE_Biochemical.csv",
+  "n": 3751
+ },
+ {
+  "column": "BindingDB___pIC50_ACACB_HUMAN_Biochemical.csv",
+  "n": 3730
+ },
+ {
+  "column": "BindingDB___pKi_AA3R_HUMAN_Biochemical.csv",
+  "n": 3721
+ },
+ {
+  "column": "BindingDB___pIC50_NAMPT_HUMAN_Biochemical.csv",
+  "n": 3677
+ },
+ {
+  "column": "BindingDB___pIC50_MTOR_HUMAN_Biochemical.csv",
+  "n": 3641
+ },
+ {
+  "column": "BindingDB___pIC50_TLR7_HUMAN_Biochemical.csv",
+  "n": 3640
+ },
+ {
+  "column": "Half-Life_Human-Plasma-pHours_Public.csv",
+  "n": 3630
+ },
+ {
+  "column": "BindingDB___pIC50_PGH2_HUMAN_Biochemical.csv",
+  "n": 3621
+ },
+ {
+  "column": "BindingDB___pIC50_NTRK1_HUMAN_Biochemical.csv",
+  "n": 3614
+ },
+ {
+  "column": "BindingDB___pKi_CAH12_HUMAN_Biochemical.csv",
+  "n": 3606
+ },
+ {
+  "column": "BindingDB___pKi_CNR2_HUMAN_Biochemical.csv",
+  "n": 3569
+ },
+ {
+  "column": "BindingDB___pIC50_AOFB_HUMAN_Biochemical.csv",
+  "n": 3453
+ },
+ {
+  "column": "BindingDB___pIC50_MET_HUMAN_Biochemical.csv",
+  "n": 3410
+ },
+ {
+  "column": "BindingDB___pIC50_P2RX7_HUMAN_Biochemical.csv",
+  "n": 3356
+ },
+ {
+  "column": "BindingDB___pIC50_R1AB_SARS2_Biochemical.csv",
+  "n": 3352
+ },
+ {
+  "column": "BindingDB___pIC50_TLR9_HUMAN_Biochemical.csv",
+  "n": 3336
+ },
+ {
+  "column": "BindingDB___pKi_5HT6R_HUMAN_Biochemical.csv",
+  "n": 3333
+ },
+ {
+  "column": "BindingDB___pKi_FA10_HUMAN_Biochemical.csv",
+  "n": 3308
+ },
+ {
+  "column": "BindingDB___pKi_THRB_HUMAN_Biochemical.csv",
+  "n": 3304
+ },
+ {
+  "column": "BindingDB___pIC50_MDM2_HUMAN_Biochemical.csv",
+  "n": 3304
+ },
+ {
+  "column": "BindingDB___pIC50_MCL1_HUMAN_Biochemical.csv",
+  "n": 3206
+ },
+ {
+  "column": "PPB_Human_Public.csv",
+  "n": 3201
+ },
+ {
+  "column": "BindingDB___pIC50_DPP4_HUMAN_Biochemical.csv",
+  "n": 3185
+ },
+ {
+  "column": "PUBLIC___LogER_MCDK-MDR1_Public.csv",
+  "n": 3182
+ },
+ {
+  "column": "BindingDB___pIC50_TLR8_HUMAN_Biochemical.csv",
+  "n": 3127
+ },
+ {
+  "column": "BindingDB___pIC50_PDE4B_HUMAN_Biochemical.csv",
+  "n": 3090
+ },
+ {
+  "column": "BindingDB___pKi_OPRK_HUMAN_Biochemical.csv",
+  "n": 3032
+ },
+ {
+  "column": "BindingDB___pIC50_SRC_HUMAN_Biochemical.csv",
+  "n": 3017
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CG_HUMAN_Biochemical.csv",
+  "n": 2997
+ },
+ {
+  "column": "BindingDB___pIC50_AKT1_HUMAN_Biochemical.csv",
+  "n": 2946
+ },
+ {
+  "column": "BindingDB___pIC50_CHLE_HUMAN_Biochemical.csv",
+  "n": 2943
+ },
+ {
+  "column": "BindingDB___pIC50_IDHC_HUMAN_Biochemical.csv",
+  "n": 2932
+ },
+ {
+  "column": "BindingDB___pIC50_PTN1_HUMAN_Biochemical.csv",
+  "n": 2931
+ },
+ {
+  "column": "BindingDB___pKi_5HT1A_RAT_Biochemical.csv",
+  "n": 2929
+ },
+ {
+  "column": "BindingDB___pKi_HRH3_HUMAN_Biochemical.csv",
+  "n": 2922
+ },
+ {
+  "column": "BindingDB___pIC50_POL_HV1H2_Biochemical.csv",
+  "n": 2920
+ },
+ {
+  "column": "BindingDB___pIC50_RIPK1_HUMAN_Biochemical.csv",
+  "n": 2908
+ },
+ {
+  "column": "BindingDB___pKi_OPRD_HUMAN_Biochemical.csv",
+  "n": 2897
+ },
+ {
+  "column": "BindingDB___pIC50_MMP2_HUMAN_Biochemical.csv",
+  "n": 2820
+ },
+ {
+  "column": "Half-Life_Human-Microsome-pHours_Public.csv",
+  "n": 2798
+ },
+ {
+  "column": "BindingDB___pIC50_I23O1_HUMAN_Biochemical.csv",
+  "n": 2749
+ },
+ {
+  "column": "BindingDB___pIC50_RET_HUMAN_Biochemical.csv",
+  "n": 2735
+ },
+ {
+  "column": "BindingDB___pIC50_CDK4_HUMAN_Biochemical.csv",
+  "n": 2704
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2D6_HUMAN_Biochemical_Public.csv",
+  "n": 2700
+ },
+ {
+  "column": "BindingDB___pIC50_TYK2_HUMAN_Biochemical.csv",
+  "n": 2698
+ },
+ {
+  "column": "BindingDB___pIC50_KDM1A_HUMAN_Biochemical.csv",
+  "n": 2683
+ },
+ {
+  "column": "BindingDB___pKi_CNR1_HUMAN_Biochemical.csv",
+  "n": 2681
+ },
+ {
+  "column": "BindingDB___pIC50_CCNT1_HUMAN_Biochemical.csv",
+  "n": 2658
+ },
+ {
+  "column": "BindingDB___pIC50_PARP1_HUMAN_Biochemical.csv",
+  "n": 2657
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2C9_HUMAN_Biochemical_Public.csv",
+  "n": 2652
+ },
+ {
+  "column": "BindingDB___pIC50_GSK3B_HUMAN_Biochemical.csv",
+  "n": 2617
+ },
+ {
+  "column": "BindingDB___pIC50_ESR1_HUMAN_Biochemical.csv",
+  "n": 2614
+ },
+ {
+  "column": "BindingDB___pIC50_FLT3_HUMAN_Biochemical.csv",
+  "n": 2595
+ },
+ {
+  "column": "BindingDB___pIC50_FGFR1_HUMAN_Biochemical.csv",
+  "n": 2565
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP1A2_HUMAN_Biochemical_Public.csv",
+  "n": 2560
+ },
+ {
+  "column": "BindingDB___pIC50_PD1L1_HUMAN_Biochemical.csv",
+  "n": 2520
+ },
+ {
+  "column": "BindingDB___pIC50_RAF1_HUMAN_Biochemical.csv",
+  "n": 2503
+ },
+ {
+  "column": "BindingDB___pIC50_AURKA_HUMAN_Biochemical.csv",
+  "n": 2498
+ },
+ {
+  "column": "PUBLIC___LogER_Caco2_Public.csv",
+  "n": 2471
+ },
+ {
+  "column": "BindingDB___pIC50_PIM1_HUMAN_Biochemical.csv",
+  "n": 2440
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC8_HUMAN_Biochemical.csv",
+  "n": 2404
+ },
+ {
+  "column": "BindingDB___pIC50_KLKB1_HUMAN_Biochemical.csv",
+  "n": 2384
+ },
+ {
+  "column": "BindingDB___pKi_JAK1_HUMAN_Biochemical.csv",
+  "n": 2366
+ },
+ {
+  "column": "BindingDB___pKi_SC6A4_RAT_Biochemical.csv",
+  "n": 2353
+ },
+ {
+  "column": "BindingDB___pIC50_CP2D6_HUMAN_Biochemical.csv",
+  "n": 2350
+ },
+ {
+  "column": "PUBLIC___LogPapp_PAMPA_Public.csv",
+  "n": 2277
+ },
+ {
+  "column": "BindingDB___pIC50_HYES_HUMAN_Biochemical.csv",
+  "n": 2276
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC3_HUMAN_Biochemical.csv",
+  "n": 2274
+ },
+ {
+  "column": "BindingDB___pKi_JAK2_HUMAN_Biochemical.csv",
+  "n": 2272
+ },
+ {
+  "column": "BindingDB___pIC50_CP2C9_HUMAN_Biochemical.csv",
+  "n": 2272
+ },
+ {
+  "column": "BindingDB___pIC50_AOFA_HUMAN_Biochemical.csv",
+  "n": 2269
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A4_HUMAN_Biochemical.csv",
+  "n": 2237
+ },
+ {
+  "column": "BindingDB___pKi_5HT7R_HUMAN_Biochemical.csv",
+  "n": 2235
+ },
+ {
+  "column": "BindingDB___pIC50_CBP_HUMAN_Biochemical.csv",
+  "n": 2233
+ },
+ {
+  "column": "BindingDB___pIC50_FA10_HUMAN_Biochemical.csv",
+  "n": 2212
+ },
+ {
+  "column": "BindingDB___pIC50_ANM5_HUMAN_Biochemical.csv",
+  "n": 2211
+ },
+ {
+  "column": "BindingDB___pIC50_DHI1_HUMAN_Biochemical.csv",
+  "n": 2210
+ },
+ {
+  "column": "BindingDB___pKi_AA1R_RAT_Biochemical.csv",
+  "n": 2207
+ },
+ {
+  "column": "BindingDB___pIC50_MMP13_HUMAN_Biochemical.csv",
+  "n": 2205
+ },
+ {
+  "column": "BindingDB___pIC50_ERBB2_HUMAN_Biochemical.csv",
+  "n": 2158
+ },
+ {
+  "column": "BindingDB___pKi_DRD2_RAT_Biochemical.csv",
+  "n": 2154
+ },
+ {
+  "column": "Stability-Microsomal_Rat_Public.csv",
+  "n": 2149
+ },
+ {
+  "column": "Clearance-Microsomal_Rat-pmL%min%kg_Public.csv",
+  "n": 2149
+ },
+ {
+  "column": "BindingDB___pIC50_ABL1_HUMAN_Biochemical.csv",
+  "n": 2125
+ },
+ {
+  "column": "BindingDB___pIC50_TRPV1_HUMAN_Biochemical.csv",
+  "n": 2116
+ },
+ {
+  "column": "BindingDB___pIC50_CATS_HUMAN_Biochemical.csv",
+  "n": 2102
+ },
+ {
+  "column": "BindingDB___pIC50_CHK1_HUMAN_Biochemical.csv",
+  "n": 2096
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC2_HUMAN_Biochemical.csv",
+  "n": 2081
+ },
+ {
+  "column": "BindingDB___pKi_DRD4_HUMAN_Biochemical.csv",
+  "n": 2059
+ },
+ {
+  "column": "BindingDB___pKi_SC6A4_HUMAN_Biochemical.csv",
+  "n": 2053
+ },
+ {
+  "column": "BindingDB___pKi_5HT2C_HUMAN_Biochemical.csv",
+  "n": 2030
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CB_HUMAN_Biochemical.csv",
+  "n": 2023
+ },
+ {
+  "column": "BindingDB___pIC50_UFO_HUMAN_Biochemical.csv",
+  "n": 2019
+ },
+ {
+  "column": "BindingDB___pKi_AA2AR_RAT_Biochemical.csv",
+  "n": 2009
+ },
+ {
+  "column": "BindingDB___pIC50_RENI_HUMAN_Biochemical.csv",
+  "n": 1997
+ },
+ {
+  "column": "BindingDB___pKi_SGMR1_CAVPO_Biochemical.csv",
+  "n": 1996
+ },
+ {
+  "column": "BindingDB___pIC50_TGFR1_HUMAN_Biochemical.csv",
+  "n": 1991
+ },
+ {
+  "column": "BindingDB___pIC50_PGFRB_HUMAN_Biochemical.csv",
+  "n": 1969
+ },
+ {
+  "column": "BindingDB___pIC50_PIM2_HUMAN_Biochemical.csv",
+  "n": 1965
+ },
+ {
+  "column": "BindingDB___pKi_AA2BR_HUMAN_Biochemical.csv",
+  "n": 1963
+ },
+ {
+  "column": "BindingDB___pKi_OPRM_RAT_Biochemical.csv",
+  "n": 1941
+ },
+ {
+  "column": "BindingDB___pIC50_SCN5A_HUMAN_Biochemical.csv",
+  "n": 1930
+ },
+ {
+  "column": "BindingDB___pIC50_LOX5_HUMAN_Biochemical.csv",
+  "n": 1926
+ },
+ {
+  "column": "pGI50_Growth-Tumor_Public.csv",
+  "n": 1902
+ },
+ {
+  "column": "BindingDB___pIC50_CDK1_HUMAN_Biochemical.csv",
+  "n": 1899
+ },
+ {
+  "column": "BindingDB___pIC50_CATD_HUMAN_Biochemical.csv",
+  "n": 1893
+ },
+ {
+  "column": "BindingDB___pKi_OX2R_HUMAN_Biochemical.csv",
+  "n": 1886
+ },
+ {
+  "column": "BindingDB___pIC50_LRRK2_HUMAN_Biochemical.csv",
+  "n": 1853
+ },
+ {
+  "column": "BindingDB___pIC50_MERTK_HUMAN_Biochemical.csv",
+  "n": 1842
+ },
+ {
+  "column": "BindingDB___pIC50_TRPA1_HUMAN_Biochemical.csv",
+  "n": 1834
+ },
+ {
+  "column": "PUBLIC___pIC50_hERG_HAMSTER_Cell_Public.csv",
+  "n": 1824
+ },
+ {
+  "column": "BindingDB___pIC50_MMP1_HUMAN_Biochemical.csv",
+  "n": 1819
+ },
+ {
+  "column": "BindingDB___pIC50_EZH2_HUMAN_Biochemical.csv",
+  "n": 1805
+ },
+ {
+  "column": "BindingDB___pIC50_MGLL_HUMAN_Biochemical.csv",
+  "n": 1804
+ },
+ {
+  "column": "BindingDB___pIC50_THRB_HUMAN_Biochemical.csv",
+  "n": 1798
+ },
+ {
+  "column": "BindingDB___pKi_5HT2A_RAT_Biochemical.csv",
+  "n": 1797
+ },
+ {
+  "column": "BindingDB___pIC50_MMP9_HUMAN_Biochemical.csv",
+  "n": 1797
+ },
+ {
+  "column": "BindingDB___pKi_OX1R_HUMAN_Biochemical.csv",
+  "n": 1783
+ },
+ {
+  "column": "BindingDB___pIC50_FAK1_HUMAN_Biochemical.csv",
+  "n": 1779
+ },
+ {
+  "column": "BindingDB___pIC50_PDE5A_HUMAN_Biochemical.csv",
+  "n": 1766
+ },
+ {
+  "column": "BindingDB___pIC50_AURKB_HUMAN_Biochemical.csv",
+  "n": 1762
+ },
+ {
+  "column": "BindingDB___pIC50_CCR5_HUMAN_Biochemical.csv",
+  "n": 1753
+ },
+ {
+  "column": "BindingDB___pIC50_ANDR_HUMAN_Biochemical.csv",
+  "n": 1750
+ },
+ {
+  "column": "BindingDB___pIC50_MCHR1_HUMAN_Biochemical.csv",
+  "n": 1738
+ },
+ {
+  "column": "BindingDB___pIC50_BCL2_HUMAN_Biochemical.csv",
+  "n": 1738
+ },
+ {
+  "column": "BindingDB___pIC50_EGLN1_HUMAN_Biochemical.csv",
+  "n": 1736
+ },
+ {
+  "column": "BindingDB___pIC50_LCK_HUMAN_Biochemical.csv",
+  "n": 1727
+ },
+ {
+  "column": "BindingDB___pKi_MC4R_HUMAN_Biochemical.csv",
+  "n": 1724
+ },
+ {
+  "column": "BindingDB___pIC50_PTN11_HUMAN_Biochemical.csv",
+  "n": 1723
+ },
+ {
+  "column": "BindingDB___pIC50_BLAN1_KLEPN_Biochemical.csv",
+  "n": 1719
+ },
+ {
+  "column": "BindingDB___pIC50_M4K1_HUMAN_Biochemical.csv",
+  "n": 1717
+ },
+ {
+  "column": "BindingDB___pKi_SGMR1_HUMAN_Biochemical.csv",
+  "n": 1710
+ },
+ {
+  "column": "BindingDB___pIC50_4EBP1_HUMAN_Biochemical.csv",
+  "n": 1674
+ },
+ {
+  "column": "BindingDB___pIC50_CSF1R_HUMAN_Biochemical.csv",
+  "n": 1651
+ },
+ {
+  "column": "BindingDB___pIC50_PD2R2_HUMAN_Biochemical.csv",
+  "n": 1648
+ },
+ {
+  "column": "BindingDB___pIC50_ROCK1_HUMAN_Biochemical.csv",
+  "n": 1643
+ },
+ {
+  "column": "BindingDB___pIC50_ENPP2_HUMAN_Biochemical.csv",
+  "n": 1640
+ },
+ {
+  "column": "BindingDB___pKi_MCL1_HUMAN_Biochemical.csv",
+  "n": 1636
+ },
+ {
+  "column": "BindingDB___pIC50_PYRD_HUMAN_Biochemical.csv",
+  "n": 1635
+ },
+ {
+  "column": "BindingDB___pIC50_FGFR2_HUMAN_Biochemical.csv",
+  "n": 1629
+ },
+ {
+  "column": "BindingDB___pIC50_CYP19A_HUMAN_Biochemical.csv",
+  "n": 1628
+ },
+ {
+  "column": "BindingDB___pIC50_ALK_HUMAN_Biochemical.csv",
+  "n": 1625
+ },
+ {
+  "column": "BindingDB___pKi_MCHR1_HUMAN_Biochemical.csv",
+  "n": 1605
+ },
+ {
+  "column": "BindingDB___pIC50_GCR_HUMAN_Biochemical.csv",
+  "n": 1540
+ },
+ {
+  "column": "BindingDB___pIC50_ELNE_HUMAN_Biochemical.csv",
+  "n": 1538
+ },
+ {
+  "column": "BindingDB___pIC50_PGH1_HUMAN_Biochemical.csv",
+  "n": 1537
+ },
+ {
+  "column": "BindingDB___pIC50_BLAB_SERMA_Biochemical.csv",
+  "n": 1523
+ },
+ {
+  "column": "BindingDB___pIC50_PSN1_HUMAN_Biochemical.csv",
+  "n": 1521
+ },
+ {
+  "column": "BindingDB___pIC50_CASP3_HUMAN_Biochemical.csv",
+  "n": 1519
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A2_HUMAN_Biochemical.csv",
+  "n": 1510
+ },
+ {
+  "column": "BindingDB___pIC50_FA11_HUMAN_Biochemical.csv",
+  "n": 1504
+ },
+ {
+  "column": "BindingDB___pIC50_NMDE2_HUMAN_Biochemical.csv",
+  "n": 1494
+ },
+ {
+  "column": "BindingDB___pIC50_PTGES_HUMAN_Biochemical.csv",
+  "n": 1486
+ },
+ {
+  "column": "BindingDB___pIC50_TBK1_HUMAN_Biochemical.csv",
+  "n": 1485
+ },
+ {
+  "column": "BindingDB___pIC50_IGF1R_HUMAN_Biochemical.csv",
+  "n": 1482
+ },
+ {
+  "column": "BindingDB___pIC50_CFAD_HUMAN_Biochemical.csv",
+  "n": 1477
+ },
+ {
+  "column": "BindingDB___pIC50_GRM5_HUMAN_Biochemical.csv",
+  "n": 1463
+ },
+ {
+  "column": "BindingDB___pIC50_ESR2_HUMAN_Biochemical.csv",
+  "n": 1442
+ },
+ {
+  "column": "BindingDB___pIC50_LOX5_RAT_Biochemical.csv",
+  "n": 1434
+ },
+ {
+  "column": "BindingDB___pIC50_RASK_HUMAN_Biochemical.csv",
+  "n": 1423
+ },
+ {
+  "column": "BindingDB___pIC50_P85A_HUMAN_Biochemical.csv",
+  "n": 1423
+ },
+ {
+  "column": "BindingDB___pIC50_CCR2_HUMAN_Biochemical.csv",
+  "n": 1423
+ },
+ {
+  "column": "BindingDB___pKi_PK3CA_HUMAN_Biochemical.csv",
+  "n": 1415
+ },
+ {
+  "column": "BindingDB___pKi_ACM3_HUMAN_Biochemical.csv",
+  "n": 1412
+ },
+ {
+  "column": "BindingDB___pKi_OPRD_RAT_Biochemical.csv",
+  "n": 1382
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A3_HUMAN_Biochemical.csv",
+  "n": 1377
+ },
+ {
+  "column": "BindingDB___pKi_HRH3_RAT_Biochemical.csv",
+  "n": 1369
+ },
+ {
+  "column": "BindingDB___pIC50_C11B2_HUMAN_Biochemical.csv",
+  "n": 1366
+ },
+ {
+  "column": "BindingDB___pIC50_FAAH1_HUMAN_Biochemical.csv",
+  "n": 1365
+ },
+ {
+  "column": "BindingDB___pIC50_OPRK_HUMAN_Biochemical.csv",
+  "n": 1363
+ },
+ {
+  "column": "BindingDB___pKi_SC6A3_RAT_Biochemical.csv",
+  "n": 1359
+ },
+ {
+  "column": "BindingDB___pKi_SC6A2_HUMAN_Biochemical.csv",
+  "n": 1352
+ },
+ {
+  "column": "BindingDB___pIC50_KS6B1_HUMAN_Biochemical.csv",
+  "n": 1347
+ },
+ {
+  "column": "BindingDB___pKi_POL_HV1H2_Biochemical.csv",
+  "n": 1345
+ },
+ {
+  "column": "pVDss_Dog-pL%kg_Public.csv",
+  "n": 1343
+ },
+ {
+  "column": "BindingDB___pIC50_NK1R_HUMAN_Biochemical.csv",
+  "n": 1336
+ },
+ {
+  "column": "BindingDB___pIC50_FGFR3_HUMAN_Biochemical.csv",
+  "n": 1336
+ },
+ {
+  "column": "BindingDB___pIC50_TYRO3_HUMAN_Biochemical.csv",
+  "n": 1335
+ },
+ {
+  "column": "BindingDB___pIC50_HS90A_HUMAN_Biochemical.csv",
+  "n": 1331
+ },
+ {
+  "column": "BindingDB___pKi_TRY1_HUMAN_Biochemical.csv",
+  "n": 1323
+ },
+ {
+  "column": "BindingDB___pIC50_DDR1_HUMAN_Biochemical.csv",
+  "n": 1321
+ },
+ {
+  "column": "BindingDB___pKi_AL5AP_HUMAN_Biochemical.csv",
+  "n": 1313
+ },
+ {
+  "column": "BindingDB___pKi_KCNH2_HUMAN_Biochemical.csv",
+  "n": 1311
+ },
+ {
+  "column": "BindingDB___pIC50_PRGR_HUMAN_Biochemical.csv",
+  "n": 1310
+ },
+ {
+  "column": "BindingDB___pIC50_PDE2A_HUMAN_Biochemical.csv",
+  "n": 1302
+ },
+ {
+  "column": "BindingDB___pIC50_CATK_HUMAN_Biochemical.csv",
+  "n": 1302
+ },
+ {
+  "column": "BindingDB___pIC50_SCN1A_HUMAN_Biochemical.csv",
+  "n": 1289
+ },
+ {
+  "column": "BindingDB___pIC50_PDE3A_HUMAN_Biochemical.csv",
+  "n": 1288
+ },
+ {
+  "column": "BindingDB___pIC50_FAAH1_RAT_Biochemical.csv",
+  "n": 1288
+ },
+ {
+  "column": "BindingDB___pIC50_PPARG_HUMAN_Biochemical.csv",
+  "n": 1278
+ },
+ {
+  "column": "BindingDB___pIC50_ADA17_HUMAN_Biochemical.csv",
+  "n": 1278
+ },
+ {
+  "column": "BindingDB___pKi_OPRK_CAVPO_Biochemical.csv",
+  "n": 1274
+ },
+ {
+  "column": "BindingDB___pIC50_M3K5_HUMAN_Biochemical.csv",
+  "n": 1266
+ },
+ {
+  "column": "BindingDB___pIC50_CNR1_HUMAN_Biochemical.csv",
+  "n": 1264
+ },
+ {
+  "column": "BindingDB___pIC50_PDE4D_HUMAN_Biochemical.csv",
+  "n": 1249
+ },
+ {
+  "column": "BindingDB___pIC50_ITA2B_HUMAN_Biochemical.csv",
+  "n": 1233
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_RAT_Biochemical.csv",
+  "n": 1231
+ },
+ {
+  "column": "BindingDB___pIC50_TNFA_HUMAN_Biochemical.csv",
+  "n": 1229
+ },
+ {
+  "column": "BindingDB___pKi_ACM2_HUMAN_Biochemical.csv",
+  "n": 1225
+ },
+ {
+  "column": "BindingDB___pIC50_MKNK1_HUMAN_Biochemical.csv",
+  "n": 1223
+ },
+ {
+  "column": "BindingDB___pIC50_XIAP_HUMAN_Biochemical.csv",
+  "n": 1216
+ },
+ {
+  "column": "BindingDB___pIC50_MMP3_HUMAN_Biochemical.csv",
+  "n": 1212
+ },
+ {
+  "column": "BindingDB___pKi_CRFR1_HUMAN_Biochemical.csv",
+  "n": 1207
+ },
+ {
+  "column": "BindingDB___pIC50_CD5R1_HUMAN_Biochemical.csv",
+  "n": 1207
+ },
+ {
+  "column": "BindingDB___pIC50_MK08_HUMAN_Biochemical.csv",
+  "n": 1203
+ },
+ {
+  "column": "Half-Life_Rat-Microsome-pHours_Public.csv",
+  "n": 1201
+ },
+ {
+  "column": "BindingDB___pIC50_SC5A2_HUMAN_Biochemical.csv",
+  "n": 1201
+ },
+ {
+  "column": "BindingDB___pKi_PIM1_HUMAN_Biochemical.csv",
+  "n": 1199
+ },
+ {
+  "column": "BindingDB___pIC50_PDE10_RAT_Biochemical.csv",
+  "n": 1193
+ },
+ {
+  "column": "PUBLIC___pIC50_CYP2C19_HUMAN_Biochemical_Public.csv",
+  "n": 1187
+ },
+ {
+  "column": "BindingDB___pKi_HRH1_HUMAN_Biochemical.csv",
+  "n": 1179
+ },
+ {
+  "column": "PUBLIC___pKi_hERG_HAMSTER_Cell_Public.csv",
+  "n": 1175
+ },
+ {
+  "column": "BindingDB___pKi_FA11_HUMAN_Biochemical.csv",
+  "n": 1169
+ },
+ {
+  "column": "PUBLIC___LogPapp_Caco_Public.csv",
+  "n": 1164
+ },
+ {
+  "column": "BindingDB___pIC50_AA2BR_HUMAN_Biochemical.csv",
+  "n": 1164
+ },
+ {
+  "column": "BindingDB___pKi_ADA1A_HUMAN_Biochemical.csv",
+  "n": 1161
+ },
+ {
+  "column": "BindingDB___pIC50_CYP1A2_HUMAN_Biochemical.csv",
+  "n": 1160
+ },
+ {
+  "column": "BindingDB___pIC50_FGFR4_HUMAN_Biochemical.csv",
+  "n": 1158
+ },
+ {
+  "column": "BindingDB___pKi_CAH4_BOVIN_Biochemical.csv",
+  "n": 1146
+ },
+ {
+  "column": "BindingDB___pKd_RORG_HUMAN_Biochemical.csv",
+  "n": 1143
+ },
+ {
+  "column": "BindingDB___pIC50_DGAT1_HUMAN_Biochemical.csv",
+  "n": 1143
+ },
+ {
+  "column": "BindingDB___pIC50_KC1D_HUMAN_Biochemical.csv",
+  "n": 1139
+ },
+ {
+  "column": "BindingDB___pIC50_ITB3_HUMAN_Biochemical.csv",
+  "n": 1136
+ },
+ {
+  "column": "BindingDB___pIC50_MK10_HUMAN_Biochemical.csv",
+  "n": 1129
+ },
+ {
+  "column": "BindingDB___pKi_BCL2_HUMAN_Biochemical.csv",
+  "n": 1127
+ },
+ {
+  "column": "BindingDB___pIC50_BACE2_HUMAN_Biochemical.csv",
+  "n": 1119
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRA_HUMAN_Biochemical.csv",
+  "n": 1108
+ },
+ {
+  "column": "BindingDB___pIC50_AA2AR_HUMAN_Biochemical.csv",
+  "n": 1107
+ },
+ {
+  "column": "BindingDB___pKi_HRH4_HUMAN_Biochemical.csv",
+  "n": 1104
+ },
+ {
+  "column": "BindingDB___pKi_SC6A3_HUMAN_Biochemical.csv",
+  "n": 1098
+ },
+ {
+  "column": "BindingDB___pIC50_MKNK2_HUMAN_Biochemical.csv",
+  "n": 1098
+ },
+ {
+  "column": "BindingDB___pIC50_LIPE_HUMAN_Biochemical.csv",
+  "n": 1098
+ },
+ {
+  "column": "PUBLIC___LogMRTD_mol%kg_Public.csv",
+  "n": 1097
+ },
+ {
+  "column": "BindingDB___pKi_PDE10_HUMAN_Biochemical.csv",
+  "n": 1091
+ },
+ {
+  "column": "BindingDB___pIC50_SC5A1_HUMAN_Biochemical.csv",
+  "n": 1088
+ },
+ {
+  "column": "BindingDB___pKi_PD2R2_HUMAN_Biochemical.csv",
+  "n": 1084
+ },
+ {
+  "column": "Half-Life_Rat-Plasma-pHours_Public.csv",
+  "n": 1076
+ },
+ {
+  "column": "BindingDB___pIC50_FAS_HUMAN_Biochemical.csv",
+  "n": 1072
+ },
+ {
+  "column": "BindingDB___pIC50_XDH_BOVIN_Biochemical.csv",
+  "n": 1071
+ },
+ {
+  "column": "BindingDB___pKi_ADA1B_RAT_Biochemical.csv",
+  "n": 1068
+ },
+ {
+  "column": "BindingDB___pIC50_MGAT2_HUMAN_Biochemical.csv",
+  "n": 1064
+ },
+ {
+  "column": "BindingDB___pIC50_GLSK_HUMAN_Biochemical.csv",
+  "n": 1050
+ },
+ {
+  "column": "BindingDB___pIC50_TTK_HUMAN_Biochemical.csv",
+  "n": 1047
+ },
+ {
+  "column": "BindingDB___pIC50_5HT2A_HUMAN_Biochemical.csv",
+  "n": 1046
+ },
+ {
+  "column": "BindingDB___pIC50_PSB5_HUMAN_Biochemical.csv",
+  "n": 1038
+ },
+ {
+  "column": "BindingDB___pKi_ACM1_HUMAN_Biochemical.csv",
+  "n": 1032
+ },
+ {
+  "column": "BindingDB___pIC50_CNR2_HUMAN_Biochemical.csv",
+  "n": 1029
+ },
+ {
+  "column": "BindingDB___pKi_DRD1_HUMAN_Biochemical.csv",
+  "n": 1025
+ },
+ {
+  "column": "BindingDB___pIC50_C11B1_HUMAN_Biochemical.csv",
+  "n": 1023
+ },
+ {
+  "column": "BindingDB___pIC50_MDR1_HUMAN_Biochemical.csv",
+  "n": 1020
+ },
+ {
+  "column": "BindingDB___pIC50_GSK3A_HUMAN_Biochemical.csv",
+  "n": 1015
+ },
+ {
+  "column": "BindingDB___pIC50_HS90B_HUMAN_Biochemical.csv",
+  "n": 1009
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC4_HUMAN_Biochemical.csv",
+  "n": 1007
+ },
+ {
+  "column": "BindingDB___pIC50_OPRM_HUMAN_Biochemical.csv",
+  "n": 1005
+ },
+ {
+  "column": "BindingDB___pKi_PARP1_HUMAN_Biochemical.csv",
+  "n": 1002
+ },
+ {
+  "column": "BindingDB___pKi_CAH4_HUMAN_Biochemical.csv",
+  "n": 997
+ },
+ {
+  "column": "BindingDB___pIC50_BUB1_HUMAN_Biochemical.csv",
+  "n": 990
+ },
+ {
+  "column": "BindingDB___pIC50_TRPV1_RAT_Biochemical.csv",
+  "n": 987
+ },
+ {
+  "column": "BindingDB___pIC50_CETP_HUMAN_Biochemical.csv",
+  "n": 987
+ },
+ {
+  "column": "BindingDB___pKi_FEN1_HUMAN_Biochemical.csv",
+  "n": 986
+ },
+ {
+  "column": "BindingDB___pIC50_KC1E_HUMAN_Biochemical.csv",
+  "n": 986
+ },
+ {
+  "column": "BindingDB___pIC50_CATL1_HUMAN_Biochemical.csv",
+  "n": 983
+ },
+ {
+  "column": "BindingDB___pIC50_PDPK1_HUMAN_Biochemical.csv",
+  "n": 980
+ },
+ {
+  "column": "BindingDB___pIC50_PLK1_HUMAN_Biochemical.csv",
+  "n": 974
+ },
+ {
+  "column": "BindingDB___pIC50_PDE1B_HUMAN_Biochemical.csv",
+  "n": 972
+ },
+ {
+  "column": "BindingDB___pIC50_IKKB_HUMAN_Biochemical.csv",
+  "n": 972
+ },
+ {
+  "column": "BindingDB___pIC50_CXCR3_HUMAN_Biochemical.csv",
+  "n": 971
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A3_RAT_Biochemical.csv",
+  "n": 960
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A4_RAT_Biochemical.csv",
+  "n": 957
+ },
+ {
+  "column": "BindingDB___pKi_ADA1B_HUMAN_Biochemical.csv",
+  "n": 954
+ },
+ {
+  "column": "BindingDB___pIC50_PDK2_HUMAN_Biochemical.csv",
+  "n": 953
+ },
+ {
+  "column": "BindingDB___pIC50_ITK_HUMAN_Biochemical.csv",
+  "n": 945
+ },
+ {
+  "column": "BindingDB___pIC50_PRKDC_HUMAN_Biochemical.csv",
+  "n": 936
+ },
+ {
+  "column": "BindingDB___pIC50_GRM2_HUMAN_Biochemical.csv",
+  "n": 936
+ },
+ {
+  "column": "BindingDB___pIC50_FNTA_HUMAN_Biochemical.csv",
+  "n": 933
+ },
+ {
+  "column": "BindingDB___pKi_ACHA4_RAT_Biochemical.csv",
+  "n": 931
+ },
+ {
+  "column": "BindingDB___pKi_ELNE_HUMAN_Biochemical.csv",
+  "n": 929
+ },
+ {
+  "column": "BindingDB___pIC50_ABCG2_HUMAN_Biochemical.csv",
+  "n": 925
+ },
+ {
+  "column": "BindingDB___pIC50_SMYD3_HUMAN_Biochemical.csv",
+  "n": 923
+ },
+ {
+  "column": "BindingDB___pKi_ACHA7_RAT_Biochemical.csv",
+  "n": 918
+ },
+ {
+  "column": "BindingDB___pIC50_ATS5_HUMAN_Biochemical.csv",
+  "n": 918
+ },
+ {
+  "column": "BindingDB___pKd_WDR5_HUMAN_Biochemical.csv",
+  "n": 910
+ },
+ {
+  "column": "BindingDB___pIC50_MP2K1_HUMAN_Biochemical.csv",
+  "n": 909
+ },
+ {
+  "column": "BindingDB___pKi_CNR1_RAT_Biochemical.csv",
+  "n": 907
+ },
+ {
+  "column": "BindingDB___pKi_CAH7_HUMAN_Biochemical.csv",
+  "n": 906
+ },
+ {
+  "column": "BindingDB___pKi_PDE2A_HUMAN_Biochemical.csv",
+  "n": 905
+ },
+ {
+  "column": "BindingDB___pIC50_ITA4_HUMAN_Biochemical.csv",
+  "n": 899
+ },
+ {
+  "column": "BindingDB___pIC50_CDK6_HUMAN_Biochemical.csv",
+  "n": 898
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRB_HUMAN_Biochemical.csv",
+  "n": 897
+ },
+ {
+  "column": "BindingDB___pIC50_AOFB_RAT_Biochemical.csv",
+  "n": 895
+ },
+ {
+  "column": "BindingDB___pIC50_AGTR1_RABIT_Biochemical.csv",
+  "n": 895
+ },
+ {
+  "column": "BindingDB___pIC50_A4_HUMAN_Biochemical.csv",
+  "n": 894
+ },
+ {
+  "column": "BindingDB___pIC50_AGTR1_HUMAN_Biochemical.csv",
+  "n": 893
+ },
+ {
+  "column": "BindingDB___pKi_ACM4_HUMAN_Biochemical.csv",
+  "n": 890
+ },
+ {
+  "column": "BindingDB___pIC50_AKT2_HUMAN_Biochemical.csv",
+  "n": 886
+ },
+ {
+  "column": "BindingDB___pIC50_DPP2_HUMAN_Biochemical.csv",
+  "n": 875
+ },
+ {
+  "column": "BindingDB___pIC50_PIM3_HUMAN_Biochemical.csv",
+  "n": 868
+ },
+ {
+  "column": "BindingDB___pIC50_P85B_HUMAN_Biochemical.csv",
+  "n": 865
+ },
+ {
+  "column": "BindingDB___pIC50_ABC3G_HUMAN_Biochemical.csv",
+  "n": 865
+ },
+ {
+  "column": "BindingDB___pIC50_MALT1_HUMAN_Biochemical.csv",
+  "n": 864
+ },
+ {
+  "column": "BindingDB___pIC50_TIE2_HUMAN_Biochemical.csv",
+  "n": 863
+ },
+ {
+  "column": "BindingDB___pIC50_S1PR1_HUMAN_Biochemical.csv",
+  "n": 860
+ },
+ {
+  "column": "BindingDB___pIC50_DHI1_MOUSE_Biochemical.csv",
+  "n": 860
+ },
+ {
+  "column": "BindingDB___pKi_TRPV1_HUMAN_Biochemical.csv",
+  "n": 858
+ },
+ {
+  "column": "BindingDB___pKi_CDK2_HUMAN_Biochemical.csv",
+  "n": 858
+ },
+ {
+  "column": "BindingDB___pIC50_STAT3_HUMAN_Biochemical.csv",
+  "n": 855
+ },
+ {
+  "column": "BindingDB___pIC50_SIR2_HUMAN_Biochemical.csv",
+  "n": 855
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1A_RAT_Biochemical.csv",
+  "n": 854
+ },
+ {
+  "column": "BindingDB___pIC50_GRM5_RAT_Biochemical.csv",
+  "n": 846
+ },
+ {
+  "column": "BindingDB___pIC50_AOFA_RAT_Biochemical.csv",
+  "n": 842
+ },
+ {
+  "column": "BindingDB___pIC50_AGTRA_RAT_Biochemical.csv",
+  "n": 837
+ },
+ {
+  "column": "BindingDB___pKi_UROK_HUMAN_Biochemical.csv",
+  "n": 832
+ },
+ {
+  "column": "BindingDB___pIC50_PPO2_AGABI_Biochemical.csv",
+  "n": 832
+ },
+ {
+  "column": "BindingDB___pIC50_B2CL1_HUMAN_Biochemical.csv",
+  "n": 832
+ },
+ {
+  "column": "BindingDB___pKi_OX1R_RAT_Biochemical.csv",
+  "n": 830
+ },
+ {
+  "column": "BindingDB___pKi_MTR1A_HUMAN_Biochemical.csv",
+  "n": 818
+ },
+ {
+  "column": "BindingDB___pKi_ADA2A_HUMAN_Biochemical.csv",
+  "n": 818
+ },
+ {
+  "column": "BindingDB___pKi_TAAR1_RAT_Biochemical.csv",
+  "n": 813
+ },
+ {
+  "column": "BindingDB___pKi_M4K1_HUMAN_Biochemical.csv",
+  "n": 813
+ },
+ {
+  "column": "BindingDB___pKi_BACE1_HUMAN_Biochemical.csv",
+  "n": 813
+ },
+ {
+  "column": "BindingDB___pIC50_SCNAA_HUMAN_Biochemical.csv",
+  "n": 812
+ },
+ {
+  "column": "BindingDB___pIC50_INSR_HUMAN_Biochemical.csv",
+  "n": 808
+ },
+ {
+  "column": "BindingDB___pKi_ADA1D_HUMAN_Biochemical.csv",
+  "n": 799
+ },
+ {
+  "column": "BindingDB___pKi_5HT1D_HUMAN_Biochemical.csv",
+  "n": 796
+ },
+ {
+  "column": "BindingDB___pIC50_OPRD_HUMAN_Biochemical.csv",
+  "n": 796
+ },
+ {
+  "column": "BindingDB___pIC50_SOAT1_RAT_Biochemical.csv",
+  "n": 783
+ },
+ {
+  "column": "BindingDB___pIC50_GASR_HUMAN_Biochemical.csv",
+  "n": 777
+ },
+ {
+  "column": "BindingDB___pIC50_MAP2_HUMAN_Biochemical.csv",
+  "n": 776
+ },
+ {
+  "column": "BindingDB___pIC50_ALDR_RAT_Biochemical.csv",
+  "n": 775
+ },
+ {
+  "column": "BindingDB___pIC50_POLG_HCV77_Biochemical.csv",
+  "n": 774
+ },
+ {
+  "column": "BindingDB___pIC50_5HT6R_HUMAN_Biochemical.csv",
+  "n": 774
+ },
+ {
+  "column": "BindingDB___pIC50_TNKS1_HUMAN_Biochemical.csv",
+  "n": 763
+ },
+ {
+  "column": "BindingDB___pIC50_LKHA4_HUMAN_Biochemical.csv",
+  "n": 762
+ },
+ {
+  "column": "BindingDB___pIC50_WEE1_HUMAN_Biochemical.csv",
+  "n": 759
+ },
+ {
+  "column": "BindingDB___pIC50_ATRIP_HUMAN_Biochemical.csv",
+  "n": 759
+ },
+ {
+  "column": "BindingDB___pIC50_MELK_HUMAN_Biochemical.csv",
+  "n": 756
+ },
+ {
+  "column": "BindingDB___pKi_GCR_HUMAN_Biochemical.csv",
+  "n": 755
+ },
+ {
+  "column": "BindingDB___pIC50_S1PR3_HUMAN_Biochemical.csv",
+  "n": 755
+ },
+ {
+  "column": "BindingDB___pIC50_PGH2_SHEEP_Biochemical.csv",
+  "n": 751
+ },
+ {
+  "column": "BindingDB___pIC50_KIF11_HUMAN_Biochemical.csv",
+  "n": 748
+ },
+ {
+  "column": "BindingDB___pKi_SGMR2_RAT_Biochemical.csv",
+  "n": 747
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1B_HUMAN_Biochemical.csv",
+  "n": 743
+ },
+ {
+  "column": "BindingDB___pKi_MMP2_HUMAN_Biochemical.csv",
+  "n": 741
+ },
+ {
+  "column": "BindingDB___pIC50_MAPK2_HUMAN_Biochemical.csv",
+  "n": 741
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRA_RAT_Biochemical.csv",
+  "n": 740
+ },
+ {
+  "column": "BindingDB___pIC50_AAK1_HUMAN_Biochemical.csv",
+  "n": 740
+ },
+ {
+  "column": "BindingDB___pKi_ANDR_HUMAN_Biochemical.csv",
+  "n": 735
+ },
+ {
+  "column": "BindingDB___pIC50_RXRA_HUMAN_Biochemical.csv",
+  "n": 727
+ },
+ {
+  "column": "PUBLIC___LogPapp_MDCK-LE_Public.csv",
+  "n": 721
+ },
+ {
+  "column": "BindingDB___pIC50_CCG8_HUMAN_Biochemical.csv",
+  "n": 720
+ },
+ {
+  "column": "BindingDB___pIC50_TPH1_HUMAN_Biochemical.csv",
+  "n": 719
+ },
+ {
+  "column": "BindingDB___pIC50_R1AB_SARS_Biochemical.csv",
+  "n": 719
+ },
+ {
+  "column": "BindingDB___pIC50_THAS_HUMAN_Biochemical.csv",
+  "n": 715
+ },
+ {
+  "column": "BindingDB___pIC50_OPRM_CAVPO_Biochemical.csv",
+  "n": 715
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1H_HUMAN_Biochemical.csv",
+  "n": 715
+ },
+ {
+  "column": "BindingDB___pIC50_ALDR_HUMAN_Biochemical.csv",
+  "n": 712
+ },
+ {
+  "column": "BindingDB___pKi_5HT1B_HUMAN_Biochemical.csv",
+  "n": 706
+ },
+ {
+  "column": "BindingDB___pIC50_DRD2_HUMAN_Biochemical.csv",
+  "n": 704
+ },
+ {
+  "column": "BindingDB___pIC50_MCR_HUMAN_Biochemical.csv",
+  "n": 703
+ },
+ {
+  "column": "BindingDB___pIC50_AMPN_PIG_Biochemical.csv",
+  "n": 703
+ },
+ {
+  "column": "BindingDB___pIC50_PDE4A_HUMAN_Biochemical.csv",
+  "n": 702
+ },
+ {
+  "column": "BindingDB___pIC50_CAH2_HUMAN_Biochemical.csv",
+  "n": 701
+ },
+ {
+  "column": "BindingDB___pIC50_CATB_HUMAN_Biochemical.csv",
+  "n": 699
+ },
+ {
+  "column": "BindingDB___pIC50_PAR1_HUMAN_Biochemical.csv",
+  "n": 697
+ },
+ {
+  "column": "BindingDB___pIC50_DYR_RAT_Biochemical.csv",
+  "n": 697
+ },
+ {
+  "column": "BindingDB___pIC50_ATR_HUMAN_Biochemical.csv",
+  "n": 696
+ },
+ {
+  "column": "BindingDB___pIC50_RIPK2_HUMAN_Biochemical.csv",
+  "n": 695
+ },
+ {
+  "column": "BindingDB___pIC50_ACM3_HUMAN_Biochemical.csv",
+  "n": 694
+ },
+ {
+  "column": "BindingDB___pKi_CATL1_HUMAN_Biochemical.csv",
+  "n": 692
+ },
+ {
+  "column": "BindingDB___pIC50_DRTS_TOXGO_Biochemical.csv",
+  "n": 691
+ },
+ {
+  "column": "BindingDB___pIC50_TNKS2_HUMAN_Biochemical.csv",
+  "n": 688
+ },
+ {
+  "column": "BindingDB___pIC50_KLK1_HUMAN_Biochemical.csv",
+  "n": 688
+ },
+ {
+  "column": "BindingDB___pIC50_NOD2_HUMAN_Biochemical.csv",
+  "n": 687
+ },
+ {
+  "column": "BindingDB___pIC50_AOC3_HUMAN_Biochemical.csv",
+  "n": 687
+ },
+ {
+  "column": "BindingDB___pIC50_P2RX7_RAT_Biochemical.csv",
+  "n": 684
+ },
+ {
+  "column": "BindingDB___pKi_ADA2A_RAT_Biochemical.csv",
+  "n": 681
+ },
+ {
+  "column": "BindingDB___pIC50_CCKAR_RAT_Biochemical.csv",
+  "n": 680
+ },
+ {
+  "column": "BindingDB___pIC50_ACM2_HUMAN_Biochemical.csv",
+  "n": 680
+ },
+ {
+  "column": "BindingDB___pIC50_CXCR2_HUMAN_Biochemical.csv",
+  "n": 679
+ },
+ {
+  "column": "BindingDB___pKi_NK1R_HUMAN_Biochemical.csv",
+  "n": 678
+ },
+ {
+  "column": "BindingDB___pIC50_NPY5R_HUMAN_Biochemical.csv",
+  "n": 678
+ },
+ {
+  "column": "BindingDB___pIC50_GNRHR_HUMAN_Biochemical.csv",
+  "n": 677
+ },
+ {
+  "column": "BindingDB___pIC50_C5AR1_HUMAN_Biochemical.csv",
+  "n": 676
+ },
+ {
+  "column": "BindingDB___pIC50_AMPN_PLAF7_Biochemical.csv",
+  "n": 675
+ },
+ {
+  "column": "BindingDB___pIC50_AK1C3_HUMAN_Biochemical.csv",
+  "n": 675
+ },
+ {
+  "column": "BindingDB___pIC50_BIRC2_HUMAN_Biochemical.csv",
+  "n": 673
+ },
+ {
+  "column": "BindingDB___pIC50_T23O_HUMAN_Biochemical.csv",
+  "n": 668
+ },
+ {
+  "column": "BindingDB___pIC50_CSK21_HUMAN_Biochemical.csv",
+  "n": 668
+ },
+ {
+  "column": "BindingDB___pKi_P2RY1_HUMAN_Biochemical.csv",
+  "n": 666
+ },
+ {
+  "column": "BindingDB___pIC50_PPARA_HUMAN_Biochemical.csv",
+  "n": 666
+ },
+ {
+  "column": "BindingDB___pIC50_MC4R_HUMAN_Biochemical.csv",
+  "n": 663
+ },
+ {
+  "column": "BindingDB___pIC50_KPCT_HUMAN_Biochemical.csv",
+  "n": 658
+ },
+ {
+  "column": "BindingDB___pIC50_GHSR_HUMAN_Biochemical.csv",
+  "n": 654
+ },
+ {
+  "column": "BindingDB___pIC50_SIR1_HUMAN_Biochemical.csv",
+  "n": 652
+ },
+ {
+  "column": "BindingDB___pIC50_KPCA_HUMAN_Biochemical.csv",
+  "n": 650
+ },
+ {
+  "column": "BindingDB___pKi_PLMN_HUMAN_Biochemical.csv",
+  "n": 648
+ },
+ {
+  "column": "BindingDB___pKi_TSPO_RAT_Biochemical.csv",
+  "n": 647
+ },
+ {
+  "column": "BindingDB___pKi_TRY1_BOVIN_Biochemical.csv",
+  "n": 647
+ },
+ {
+  "column": "BindingDB___pIC50_HMDH_RAT_Biochemical.csv",
+  "n": 638
+ },
+ {
+  "column": "BindingDB___pKi_PTN1_HUMAN_Biochemical.csv",
+  "n": 637
+ },
+ {
+  "column": "BindingDB___pIC50_PARG_HUMAN_Biochemical.csv",
+  "n": 637
+ },
+ {
+  "column": "BindingDB___pIC50_KCNA5_HUMAN_Biochemical.csv",
+  "n": 632
+ },
+ {
+  "column": "BindingDB___pIC50_PTN2_HUMAN_Biochemical.csv",
+  "n": 631
+ },
+ {
+  "column": "BindingDB___pKi_CALRL_HUMAN_Biochemical.csv",
+  "n": 630
+ },
+ {
+  "column": "BindingDB___pIC50_PAR4_HUMAN_Biochemical.csv",
+  "n": 627
+ },
+ {
+  "column": "BindingDB___pIC50_CATC_HUMAN_Biochemical.csv",
+  "n": 621
+ },
+ {
+  "column": "BindingDB___pKi_MMP9_HUMAN_Biochemical.csv",
+  "n": 617
+ },
+ {
+  "column": "BindingDB___pKi_DRD3_RAT_Biochemical.csv",
+  "n": 617
+ },
+ {
+  "column": "BindingDB___pIC50_MMP8_HUMAN_Biochemical.csv",
+  "n": 616
+ },
+ {
+  "column": "BindingDB___pIC50_GYRA_ECOLI_Biochemical.csv",
+  "n": 614
+ },
+ {
+  "column": "BindingDB___pIC50_GLR_HUMAN_Biochemical.csv",
+  "n": 612
+ },
+ {
+  "column": "BindingDB___pIC50_CNR1_RAT_Biochemical.csv",
+  "n": 612
+ },
+ {
+  "column": "BindingDB___pIC50_NMDE2_RAT_Biochemical.csv",
+  "n": 610
+ },
+ {
+  "column": "BindingDB___pIC50_CCR3_HUMAN_Biochemical.csv",
+  "n": 609
+ },
+ {
+  "column": "BindingDB___pKi_ACHA4_HUMAN_Biochemical.csv",
+  "n": 608
+ },
+ {
+  "column": "BindingDB___pKi_ABL1_HUMAN_Biochemical.csv",
+  "n": 608
+ },
+ {
+  "column": "BindingDB___pIC50_FA12_HUMAN_Biochemical.csv",
+  "n": 608
+ },
+ {
+  "column": "BindingDB___pKi_ACHA7_HUMAN_Biochemical.csv",
+  "n": 607
+ },
+ {
+  "column": "BindingDB___pIC50_BRD2_HUMAN_Biochemical.csv",
+  "n": 606
+ },
+ {
+  "column": "BindingDB___pIC50_TRY1_HUMAN_Biochemical.csv",
+  "n": 605
+ },
+ {
+  "column": "BindingDB___pIC50_SCD_HUMAN_Biochemical.csv",
+  "n": 605
+ },
+ {
+  "column": "BindingDB___pIC50_TERA_HUMAN_Biochemical.csv",
+  "n": 603
+ },
+ {
+  "column": "BindingDB___pIC50_KAT6A_HUMAN_Biochemical.csv",
+  "n": 602
+ },
+ {
+  "column": "BindingDB___pKi_GRM5_RAT_Biochemical.csv",
+  "n": 601
+ },
+ {
+  "column": "BindingDB___pIC50_SGMR1_HUMAN_Biochemical.csv",
+  "n": 601
+ },
+ {
+  "column": "BindingDB___pIC50_MMP14_HUMAN_Biochemical.csv",
+  "n": 600
+ },
+ {
+  "column": "BindingDB___pIC50_BRD3_HUMAN_Biochemical.csv",
+  "n": 600
+ },
+ {
+  "column": "BindingDB___pKi_NK2R_HUMAN_Biochemical.csv",
+  "n": 597
+ },
+ {
+  "column": "BindingDB___pIC50_P2Y12_HUMAN_Biochemical.csv",
+  "n": 597
+ },
+ {
+  "column": "BindingDB___pIC50_GRM1_HUMAN_Biochemical.csv",
+  "n": 597
+ },
+ {
+  "column": "BindingDB___pIC50_AA3R_HUMAN_Biochemical.csv",
+  "n": 594
+ },
+ {
+  "column": "BindingDB___pKi_MMP1_HUMAN_Biochemical.csv",
+  "n": 593
+ },
+ {
+  "column": "BindingDB___pIC50_ACM1_HUMAN_Biochemical.csv",
+  "n": 593
+ },
+ {
+  "column": "Clearance-Total_iv-Rat-pmL%min%kg_Public.csv",
+  "n": 592
+ },
+ {
+  "column": "BindingDB___pIC50_IKKE_HUMAN_Biochemical.csv",
+  "n": 592
+ },
+ {
+  "column": "BindingDB___pIC50_PTAFR_CAVPO_Biochemical.csv",
+  "n": 589
+ },
+ {
+  "column": "BindingDB___pIC50_SGK1_HUMAN_Biochemical.csv",
+  "n": 587
+ },
+ {
+  "column": "BindingDB___pKi_LRRK2_HUMAN_Biochemical.csv",
+  "n": 586
+ },
+ {
+  "column": "BindingDB___pIC50_TPA_HUMAN_Biochemical.csv",
+  "n": 586
+ },
+ {
+  "column": "BindingDB___pIC50_PGDH_HUMAN_Biochemical.csv",
+  "n": 584
+ },
+ {
+  "column": "BindingDB___pIC50_PPBT_HUMAN_Biochemical.csv",
+  "n": 583
+ },
+ {
+  "column": "BindingDB___pIC50_S22AC_HUMAN_Biochemical.csv",
+  "n": 582
+ },
+ {
+  "column": "BindingDB___pIC50_LDHA_HUMAN_Biochemical.csv",
+  "n": 581
+ },
+ {
+  "column": "BindingDB___pIC50_SOS1_HUMAN_Biochemical.csv",
+  "n": 579
+ },
+ {
+  "column": "BindingDB___pKi_OPRM_CAVPO_Biochemical.csv",
+  "n": 577
+ },
+ {
+  "column": "BindingDB___pKi_B2CL1_HUMAN_Biochemical.csv",
+  "n": 576
+ },
+ {
+  "column": "BindingDB___pIC50_POL_HV1B1_Biochemical.csv",
+  "n": 575
+ },
+ {
+  "column": "BindingDB___pIC50_5NTD_HUMAN_Biochemical.csv",
+  "n": 572
+ },
+ {
+  "column": "BindingDB___pIC50_EGLN2_HUMAN_Biochemical.csv",
+  "n": 571
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A9_HUMAN_Biochemical.csv",
+  "n": 568
+ },
+ {
+  "column": "BindingDB___pIC50_ERN1_HUMAN_Biochemical.csv",
+  "n": 567
+ },
+ {
+  "column": "BindingDB___pKi_MC3R_HUMAN_Biochemical.csv",
+  "n": 566
+ },
+ {
+  "column": "BindingDB___pIC50_KDM5A_HUMAN_Biochemical.csv",
+  "n": 566
+ },
+ {
+  "column": "BindingDB___pIC50_PDE1C_HUMAN_Biochemical.csv",
+  "n": 564
+ },
+ {
+  "column": "BindingDB___pKi_WDR5_HUMAN_Biochemical.csv",
+  "n": 560
+ },
+ {
+  "column": "BindingDB___pIC50_PDE1A_HUMAN_Biochemical.csv",
+  "n": 557
+ },
+ {
+  "column": "BindingDB___pIC50_5HT2A_RAT_Biochemical.csv",
+  "n": 557
+ },
+ {
+  "column": "BindingDB___pIC50_CCR1_HUMAN_Biochemical.csv",
+  "n": 556
+ },
+ {
+  "column": "BindingDB___pKi_GNRHR_HUMAN_Biochemical.csv",
+  "n": 553
+ },
+ {
+  "column": "BindingDB___pIC50_PARP2_HUMAN_Biochemical.csv",
+  "n": 552
+ },
+ {
+  "column": "BindingDB___pKi_CATK_HUMAN_Biochemical.csv",
+  "n": 551
+ },
+ {
+  "column": "BindingDB___pIC50_QPCT_HUMAN_Biochemical.csv",
+  "n": 549
+ },
+ {
+  "column": "BindingDB___pIC50_NOS2_HUMAN_Biochemical.csv",
+  "n": 549
+ },
+ {
+  "column": "BindingDB___pKi_P2Y12_HUMAN_Biochemical.csv",
+  "n": 548
+ },
+ {
+  "column": "BindingDB___pIC50_F16P1_HUMAN_Biochemical.csv",
+  "n": 545
+ },
+ {
+  "column": "BindingDB___pIC50_MK09_HUMAN_Biochemical.csv",
+  "n": 543
+ },
+ {
+  "column": "PUBLIC___LogBB_Public.csv",
+  "n": 540
+ },
+ {
+  "column": "BindingDB___pIC50_AGTR2_RAT_Biochemical.csv",
+  "n": 538
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1A_HUMAN_Biochemical.csv",
+  "n": 535
+ },
+ {
+  "column": "BindingDB___pIC50_NOS1_HUMAN_Biochemical.csv",
+  "n": 534
+ },
+ {
+  "column": "BindingDB___pIC50_DHB2_HUMAN_Biochemical.csv",
+  "n": 533
+ },
+ {
+  "column": "BindingDB___pIC50_PGH2_MOUSE_Biochemical.csv",
+  "n": 530
+ },
+ {
+  "column": "BindingDB___pIC50_PGFRA_HUMAN_Biochemical.csv",
+  "n": 530
+ },
+ {
+  "column": "BindingDB___pIC50_DYR_PNECA_Biochemical.csv",
+  "n": 530
+ },
+ {
+  "column": "Clearance-Renal_pmL%min%kg_Public.csv",
+  "n": 529
+ },
+ {
+  "column": "BindingDB___pKi_GSK3B_HUMAN_Biochemical.csv",
+  "n": 524
+ },
+ {
+  "column": "BindingDB___pIC50_HRH3_HUMAN_Biochemical.csv",
+  "n": 524
+ },
+ {
+  "column": "BindingDB___pIC50_ACKR3_HUMAN_Biochemical.csv",
+  "n": 523
+ },
+ {
+  "column": "BindingDB___pKi_5HT3A_HUMAN_Biochemical.csv",
+  "n": 522
+ },
+ {
+  "column": "BindingDB___pIC50_AGTR2_HUMAN_Biochemical.csv",
+  "n": 518
+ },
+ {
+  "column": "BindingDB___pKi_ADA2C_HUMAN_Biochemical.csv",
+  "n": 516
+ },
+ {
+  "column": "BindingDB___pKi_ACM2_RAT_Biochemical.csv",
+  "n": 516
+ },
+ {
+  "column": "BindingDB___pIC50_SMO_HUMAN_Biochemical.csv",
+  "n": 515
+ },
+ {
+  "column": "BindingDB___pIC50_FNTB_HUMAN_Biochemical.csv",
+  "n": 512
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1G_HUMAN_Biochemical.csv",
+  "n": 510
+ },
+ {
+  "column": "BindingDB___pIC50_ACK1_HUMAN_Biochemical.csv",
+  "n": 508
+ },
+ {
+  "column": "BindingDB___pIC50_CALRL_HUMAN_Biochemical.csv",
+  "n": 507
+ },
+ {
+  "column": "BindingDB___pIC50_DPP9_HUMAN_Biochemical.csv",
+  "n": 506
+ },
+ {
+  "column": "BindingDB___pIC50_ADRB1_HUMAN_Biochemical.csv",
+  "n": 506
+ },
+ {
+  "column": "BindingDB___pKi_AOFA_HUMAN_Biochemical.csv",
+  "n": 505
+ },
+ {
+  "column": "BindingDB___pIC50_CCNH_HUMAN_Biochemical.csv",
+  "n": 505
+ },
+ {
+  "column": "BindingDB___pKi_CATB_HUMAN_Biochemical.csv",
+  "n": 504
+ },
+ {
+  "column": "BindingDB___pIC50_MPIP2_HUMAN_Biochemical.csv",
+  "n": 503
+ },
+ {
+  "column": "BindingDB___pKi_NPY1R_HUMAN_Biochemical.csv",
+  "n": 502
+ },
+ {
+  "column": "BindingDB___pKi_BRD4_HUMAN_Biochemical.csv",
+  "n": 501
+ },
+ {
+  "column": "BindingDB___pKi_CAH14_HUMAN_Biochemical.csv",
+  "n": 497
+ },
+ {
+  "column": "BindingDB___pIC50_MGAL_HUMAN_Biochemical.csv",
+  "n": 497
+ },
+ {
+  "column": "BindingDB___pIC50_DHB1_HUMAN_Biochemical.csv",
+  "n": 495
+ },
+ {
+  "column": "BindingDB___pIC50_TAF1_HUMAN_Biochemical.csv",
+  "n": 493
+ },
+ {
+  "column": "BindingDB___pKi_ACM1_RAT_Biochemical.csv",
+  "n": 489
+ },
+ {
+  "column": "BindingDB___pIC50_TERT_HUMAN_Biochemical.csv",
+  "n": 489
+ },
+ {
+  "column": "BindingDB___pIC50_LPXC_PSEAE_Biochemical.csv",
+  "n": 489
+ },
+ {
+  "column": "BindingDB___pIC50_ADRB2_HUMAN_Biochemical.csv",
+  "n": 488
+ },
+ {
+  "column": "BindingDB___pIC50_XDH_HUMAN_Biochemical.csv",
+  "n": 487
+ },
+ {
+  "column": "BindingDB___pIC50_EP300_HUMAN_Biochemical.csv",
+  "n": 487
+ },
+ {
+  "column": "BindingDB___pIC50_ACACA_HUMAN_Biochemical.csv",
+  "n": 485
+ },
+ {
+  "column": "BindingDB___pIC50_TRPM8_HUMAN_Biochemical.csv",
+  "n": 484
+ },
+ {
+  "column": "BindingDB___pIC50_EED_HUMAN_Biochemical.csv",
+  "n": 484
+ },
+ {
+  "column": "BindingDB___pKi_MMP8_HUMAN_Biochemical.csv",
+  "n": 482
+ },
+ {
+  "column": "BindingDB___pIC50_TNIK_HUMAN_Biochemical.csv",
+  "n": 481
+ },
+ {
+  "column": "BindingDB___pKi_AOFB_HUMAN_Biochemical.csv",
+  "n": 480
+ },
+ {
+  "column": "BindingDB___pIC50_PLMN_HUMAN_Biochemical.csv",
+  "n": 480
+ },
+ {
+  "column": "BindingDB___pIC50_M3K14_HUMAN_Biochemical.csv",
+  "n": 479
+ },
+ {
+  "column": "BindingDB___pKi_DRD1_RAT_Biochemical.csv",
+  "n": 477
+ },
+ {
+  "column": "BindingDB___pKi_DPP4_HUMAN_Biochemical.csv",
+  "n": 477
+ },
+ {
+  "column": "BindingDB___pIC50_OPRX_HUMAN_Biochemical.csv",
+  "n": 477
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_MOUSE_Biochemical.csv",
+  "n": 473
+ },
+ {
+  "column": "BindingDB___pIC50_UROK_HUMAN_Biochemical.csv",
+  "n": 472
+ },
+ {
+  "column": "BindingDB___pIC50_CASP1_HUMAN_Biochemical.csv",
+  "n": 472
+ },
+ {
+  "column": "BindingDB___pIC50_CYSP_TRYCR_Biochemical.csv",
+  "n": 471
+ },
+ {
+  "column": "BindingDB___pKi_ACES_HUMAN_Biochemical.csv",
+  "n": 470
+ },
+ {
+  "column": "BindingDB___pIC50_V1AR_HUMAN_Biochemical.csv",
+  "n": 470
+ },
+ {
+  "column": "BindingDB___pIC50_PDE7A_HUMAN_Biochemical.csv",
+  "n": 469
+ },
+ {
+  "column": "BindingDB___pKi_PRGR_HUMAN_Biochemical.csv",
+  "n": 467
+ },
+ {
+  "column": "BindingDB___pKd_BCL6_HUMAN_Biochemical.csv",
+  "n": 467
+ },
+ {
+  "column": "BindingDB___pIC50_MEN1_HUMAN_Biochemical.csv",
+  "n": 466
+ },
+ {
+  "column": "BindingDB___pIC50_FABP4_HUMAN_Biochemical.csv",
+  "n": 463
+ },
+ {
+  "column": "BindingDB___pKi_GRM5_HUMAN_Biochemical.csv",
+  "n": 462
+ },
+ {
+  "column": "BindingDB___pKi_ACM5_HUMAN_Biochemical.csv",
+  "n": 461
+ },
+ {
+  "column": "BindingDB___pIC50_KCC2D_HUMAN_Biochemical.csv",
+  "n": 459
+ },
+ {
+  "column": "BindingDB___pIC50_ACE_HUMAN_Biochemical.csv",
+  "n": 458
+ },
+ {
+  "column": "BindingDB___pIC50_NRAM_I33A0_Biochemical.csv",
+  "n": 457
+ },
+ {
+  "column": "BindingDB___pIC50_AL5AP_HUMAN_Biochemical.csv",
+  "n": 457
+ },
+ {
+  "column": "BindingDB___pIC50_IMDH2_HUMAN_Biochemical.csv",
+  "n": 456
+ },
+ {
+  "column": "BindingDB___pIC50_UREA_CANEN_Biochemical.csv",
+  "n": 455
+ },
+ {
+  "column": "BindingDB___pIC50_TRPV4_HUMAN_Biochemical.csv",
+  "n": 453
+ },
+ {
+  "column": "BindingDB___pKi_NPY5R_HUMAN_Biochemical.csv",
+  "n": 452
+ },
+ {
+  "column": "BindingDB___pIC50_FA9_HUMAN_Biochemical.csv",
+  "n": 452
+ },
+ {
+  "column": "BindingDB___pIC50_NOS3_HUMAN_Biochemical.csv",
+  "n": 450
+ },
+ {
+  "column": "BindingDB___pKi_FURIN_HUMAN_Biochemical.csv",
+  "n": 449
+ },
+ {
+  "column": "BindingDB___pIC50_PA21B_HUMAN_Biochemical.csv",
+  "n": 449
+ },
+ {
+  "column": "BindingDB___pKi_OPRM_MOUSE_Biochemical.csv",
+  "n": 445
+ },
+ {
+  "column": "BindingDB___pIC50_TYDP2_HUMAN_Biochemical.csv",
+  "n": 444
+ },
+ {
+  "column": "BindingDB___pIC50_MMP12_HUMAN_Biochemical.csv",
+  "n": 444
+ },
+ {
+  "column": "BindingDB___pKi_THRB_BOVIN_Biochemical.csv",
+  "n": 439
+ },
+ {
+  "column": "BindingDB___pIC50_NTRK2_HUMAN_Biochemical.csv",
+  "n": 436
+ },
+ {
+  "column": "BindingDB___pIC50_PPCE_HUMAN_Biochemical.csv",
+  "n": 435
+ },
+ {
+  "column": "BindingDB___pIC50_EPAS1_HUMAN_Biochemical.csv",
+  "n": 435
+ },
+ {
+  "column": "BindingDB___pKi_FA9_HUMAN_Biochemical.csv",
+  "n": 434
+ },
+ {
+  "column": "BindingDB___pKi_CATS_HUMAN_Biochemical.csv",
+  "n": 432
+ },
+ {
+  "column": "BindingDB___pIC50_PSDE_HUMAN_Biochemical.csv",
+  "n": 430
+ },
+ {
+  "column": "BindingDB___pKd_LEG3_HUMAN_Biochemical.csv",
+  "n": 428
+ },
+ {
+  "column": "BindingDB___pIC50_GSTP1_HUMAN_Biochemical.csv",
+  "n": 427
+ },
+ {
+  "column": "BindingDB___pKi_SGMR2_HUMAN_Biochemical.csv",
+  "n": 426
+ },
+ {
+  "column": "BindingDB___pIC50_SERA_HUMAN_Biochemical.csv",
+  "n": 426
+ },
+ {
+  "column": "BindingDB___pIC50_CCR4_HUMAN_Biochemical.csv",
+  "n": 426
+ },
+ {
+  "column": "BindingDB___pIC50_KCNA3_HUMAN_Biochemical.csv",
+  "n": 425
+ },
+ {
+  "column": "BindingDB___pIC50_APAF_HUMAN_Biochemical.csv",
+  "n": 425
+ },
+ {
+  "column": "BindingDB___pIC50_KPCD_HUMAN_Biochemical.csv",
+  "n": 423
+ },
+ {
+  "column": "BindingDB___pIC50_ITAL_HUMAN_Biochemical.csv",
+  "n": 422
+ },
+ {
+  "column": "BindingDB___pKi_RIPK1_HUMAN_Biochemical.csv",
+  "n": 419
+ },
+ {
+  "column": "BindingDB___pKi_MDM2_HUMAN_Biochemical.csv",
+  "n": 419
+ },
+ {
+  "column": "BindingDB___pKi_CNR2_MOUSE_Biochemical.csv",
+  "n": 419
+ },
+ {
+  "column": "BindingDB___pIC50_5HT3A_HUMAN_Biochemical.csv",
+  "n": 419
+ },
+ {
+  "column": "BindingDB___pIC50_NOTUM_HUMAN_Biochemical.csv",
+  "n": 418
+ },
+ {
+  "column": "BindingDB___pIC50_NOD1_HUMAN_Biochemical.csv",
+  "n": 417
+ },
+ {
+  "column": "BindingDB___pIC50_PA2GA_HUMAN_Biochemical.csv",
+  "n": 416
+ },
+ {
+  "column": "PUBLIC___LogPapp_MDCK-MDR1_Public.csv",
+  "n": 415
+ },
+ {
+  "column": "BindingDB___pKi_MSHR_HUMAN_Biochemical.csv",
+  "n": 415
+ },
+ {
+  "column": "BindingDB___pKi_ADA2B_HUMAN_Biochemical.csv",
+  "n": 413
+ },
+ {
+  "column": "BindingDB___pIC50_CYP4F2_HUMAN_Biochemical.csv",
+  "n": 413
+ },
+ {
+  "column": "BindingDB___pIC50_FNTA_BOVIN_Biochemical.csv",
+  "n": 410
+ },
+ {
+  "column": "BindingDB___pIC50_PYGL_HUMAN_Biochemical.csv",
+  "n": 409
+ },
+ {
+  "column": "BindingDB___pIC50_WNT3A_HUMAN_Biochemical.csv",
+  "n": 405
+ },
+ {
+  "column": "BindingDB___pIC50_ENV_HV1H2_Biochemical.csv",
+  "n": 405
+ },
+ {
+  "column": "BindingDB___pIC50_DCNL1_HUMAN_Biochemical.csv",
+  "n": 405
+ },
+ {
+  "column": "BindingDB___pKi_FA7_HUMAN_Biochemical.csv",
+  "n": 404
+ },
+ {
+  "column": "BindingDB___pIC50_PI4KB_HUMAN_Biochemical.csv",
+  "n": 404
+ },
+ {
+  "column": "BindingDB___pIC50_EHMT2_HUMAN_Biochemical.csv",
+  "n": 401
+ },
+ {
+  "column": "pTD50_Rat_Public.csv",
+  "n": 400
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC5_HUMAN_Biochemical.csv",
+  "n": 400
+ },
+ {
+  "column": "BindingDB___pKi_PE2R3_HUMAN_Biochemical.csv",
+  "n": 399
+ },
+ {
+  "column": "BindingDB___pIC50_PAFA_HUMAN_Biochemical.csv",
+  "n": 398
+ },
+ {
+  "column": "BindingDB___pKi_P2RX7_HUMAN_Biochemical.csv",
+  "n": 397
+ },
+ {
+  "column": "BindingDB___pKi_ADA1A_RAT_Biochemical.csv",
+  "n": 396
+ },
+ {
+  "column": "BindingDB___pIC50_CASP7_HUMAN_Biochemical.csv",
+  "n": 394
+ },
+ {
+  "column": "BindingDB___pKi_PPARG_HUMAN_Biochemical.csv",
+  "n": 392
+ },
+ {
+  "column": "BindingDB___pKi_HRH2_HUMAN_Biochemical.csv",
+  "n": 392
+ },
+ {
+  "column": "BindingDB___pKi_CCR3_HUMAN_Biochemical.csv",
+  "n": 392
+ },
+ {
+  "column": "BindingDB___pKi_P85A_HUMAN_Biochemical.csv",
+  "n": 391
+ },
+ {
+  "column": "BindingDB___pIC50_PTAFR_HUMAN_Biochemical.csv",
+  "n": 391
+ },
+ {
+  "column": "BindingDB___pKi_OPRD_MOUSE_Biochemical.csv",
+  "n": 390
+ },
+ {
+  "column": "BindingDB___pIC50_ACOD1_RAT_Biochemical.csv",
+  "n": 390
+ },
+ {
+  "column": "BindingDB___pIC50_OXDA_HUMAN_Biochemical.csv",
+  "n": 389
+ },
+ {
+  "column": "BindingDB___pIC50_ADA1B_RAT_Biochemical.csv",
+  "n": 389
+ },
+ {
+  "column": "BindingDB___pKi_ESR1_HUMAN_Biochemical.csv",
+  "n": 386
+ },
+ {
+  "column": "BindingDB___pIC50_VNN1_HUMAN_Biochemical.csv",
+  "n": 386
+ },
+ {
+  "column": "BindingDB___pIC50_LEF_BACAN_Biochemical.csv",
+  "n": 386
+ },
+ {
+  "column": "BindingDB___pIC50_THB_HUMAN_Biochemical.csv",
+  "n": 384
+ },
+ {
+  "column": "BindingDB___pIC50_BGLR_HUMAN_Biochemical.csv",
+  "n": 384
+ },
+ {
+  "column": "BindingDB___pIC50_PDE3B_HUMAN_Biochemical.csv",
+  "n": 382
+ },
+ {
+  "column": "BindingDB___pIC50_NRAM_I34A1_Biochemical.csv",
+  "n": 382
+ },
+ {
+  "column": "BindingDB___pKi_NOS1_RAT_Biochemical.csv",
+  "n": 378
+ },
+ {
+  "column": "BindingDB___pKi_MC5R_HUMAN_Biochemical.csv",
+  "n": 376
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_BOVIN_Biochemical.csv",
+  "n": 375
+ },
+ {
+  "column": "BindingDB___pIC50_WNT1_HUMAN_Biochemical.csv",
+  "n": 374
+ },
+ {
+  "column": "BindingDB___pKi_BCL2_MOUSE_Biochemical.csv",
+  "n": 371
+ },
+ {
+  "column": "BindingDB___pIC50_CAH1_HUMAN_Biochemical.csv",
+  "n": 370
+ },
+ {
+  "column": "BindingDB___pKi_SSR2_HUMAN_Biochemical.csv",
+  "n": 369
+ },
+ {
+  "column": "BindingDB___pKi_GCYA1_HUMAN_Biochemical.csv",
+  "n": 368
+ },
+ {
+  "column": "BindingDB___pKi_MK01_HUMAN_Biochemical.csv",
+  "n": 366
+ },
+ {
+  "column": "BindingDB___pIC50_CHK2_HUMAN_Biochemical.csv",
+  "n": 366
+ },
+ {
+  "column": "BindingDB___pIC50_NPY1R_HUMAN_Biochemical.csv",
+  "n": 365
+ },
+ {
+  "column": "BindingDB___pIC50_ANDR_RAT_Biochemical.csv",
+  "n": 364
+ },
+ {
+  "column": "BindingDB___pIC50_CCNC_HUMAN_Biochemical.csv",
+  "n": 363
+ },
+ {
+  "column": "BindingDB___pKi_PE2R4_HUMAN_Biochemical.csv",
+  "n": 360
+ },
+ {
+  "column": "BindingDB___pIC50_SMYD2_HUMAN_Biochemical.csv",
+  "n": 359
+ },
+ {
+  "column": "BindingDB___pIC50_SOAT1_HUMAN_Biochemical.csv",
+  "n": 357
+ },
+ {
+  "column": "BindingDB___pIC50_PSB8_HUMAN_Biochemical.csv",
+  "n": 356
+ },
+ {
+  "column": "BindingDB___pIC50_NR1H4_HUMAN_Biochemical.csv",
+  "n": 354
+ },
+ {
+  "column": "BindingDB___pIC50_MMP7_HUMAN_Biochemical.csv",
+  "n": 354
+ },
+ {
+  "column": "BindingDB___pIC50_SEPR_HUMAN_Biochemical.csv",
+  "n": 353
+ },
+ {
+  "column": "BindingDB___pIC50_BIRC3_HUMAN_Biochemical.csv",
+  "n": 353
+ },
+ {
+  "column": "BindingDB___pIC50_CCR6_HUMAN_Biochemical.csv",
+  "n": 351
+ },
+ {
+  "column": "BindingDB___pIC50_ATP4A_PIG_Biochemical.csv",
+  "n": 351
+ },
+ {
+  "column": "BindingDB___pIC50_NMDZ1_RAT_Biochemical.csv",
+  "n": 349
+ },
+ {
+  "column": "BindingDB___pKi_CAH5A_HUMAN_Biochemical.csv",
+  "n": 348
+ },
+ {
+  "column": "BindingDB___pIC50_SCNAA_RAT_Biochemical.csv",
+  "n": 348
+ },
+ {
+  "column": "BindingDB___pIC50_IKKA_HUMAN_Biochemical.csv",
+  "n": 348
+ },
+ {
+  "column": "BindingDB___pIC50_CD38_HUMAN_Biochemical.csv",
+  "n": 348
+ },
+ {
+  "column": "BindingDB___pKi_QPCT_HUMAN_Biochemical.csv",
+  "n": 347
+ },
+ {
+  "column": "BindingDB___pIC50_TXK_HUMAN_Biochemical.csv",
+  "n": 347
+ },
+ {
+  "column": "BindingDB___pIC50_RIR1_HUMAN_Biochemical.csv",
+  "n": 347
+ },
+ {
+  "column": "BindingDB___pIC50_P2RX2_HUMAN_Biochemical.csv",
+  "n": 347
+ },
+ {
+  "column": "BindingDB___pIC50_CAN1_HUMAN_Biochemical.csv",
+  "n": 347
+ },
+ {
+  "column": "BindingDB___pKi_PDE4B_HUMAN_Biochemical.csv",
+  "n": 343
+ },
+ {
+  "column": "BindingDB___pIC50_ATM_HUMAN_Biochemical.csv",
+  "n": 343
+ },
+ {
+  "column": "BindingDB___pIC50_TOP1_HUMAN_Biochemical.csv",
+  "n": 342
+ },
+ {
+  "column": "BindingDB___pIC50_CCKAR_HUMAN_Biochemical.csv",
+  "n": 342
+ },
+ {
+  "column": "BindingDB___pKi_TRPV1_RAT_Biochemical.csv",
+  "n": 339
+ },
+ {
+  "column": "BindingDB___pIC50_TA2R_HUMAN_Biochemical.csv",
+  "n": 339
+ },
+ {
+  "column": "BindingDB___pIC50_KDM2B_HUMAN_Biochemical.csv",
+  "n": 339
+ },
+ {
+  "column": "BindingDB___pIC50_NPY2R_HUMAN_Biochemical.csv",
+  "n": 338
+ },
+ {
+  "column": "BindingDB___pIC50_CCKAR_CAVPO_Biochemical.csv",
+  "n": 337
+ },
+ {
+  "column": "BindingDB___pIC50_VGFR3_HUMAN_Biochemical.csv",
+  "n": 334
+ },
+ {
+  "column": "BindingDB___pIC50_HYEP_HUMAN_Biochemical.csv",
+  "n": 332
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRB_PIG_Biochemical.csv",
+  "n": 332
+ },
+ {
+  "column": "BindingDB___pKi_UFO_HUMAN_Biochemical.csv",
+  "n": 330
+ },
+ {
+  "column": "BindingDB___pIC50_NMT1_HUMAN_Biochemical.csv",
+  "n": 330
+ },
+ {
+  "column": "BindingDB___pIC50_LYN_HUMAN_Biochemical.csv",
+  "n": 330
+ },
+ {
+  "column": "BindingDB___pKi_GASR_HUMAN_Biochemical.csv",
+  "n": 329
+ },
+ {
+  "column": "BindingDB___pKi_ST14_HUMAN_Biochemical.csv",
+  "n": 327
+ },
+ {
+  "column": "BindingDB___pIC50_V2R_RAT_Biochemical.csv",
+  "n": 326
+ },
+ {
+  "column": "BindingDB___pIC50_NPBW1_HUMAN_Biochemical.csv",
+  "n": 326
+ },
+ {
+  "column": "BindingDB___pIC50_ACM2_RAT_Biochemical.csv",
+  "n": 326
+ },
+ {
+  "column": "BindingDB___pIC50_NOS2_MOUSE_Biochemical.csv",
+  "n": 325
+ },
+ {
+  "column": "BindingDB___pKi_KDM1A_HUMAN_Biochemical.csv",
+  "n": 324
+ },
+ {
+  "column": "BindingDB___pIC50_ACHA4_HUMAN_Biochemical.csv",
+  "n": 323
+ },
+ {
+  "column": "BindingDB___pIC50_BXA1_CLOBO_Biochemical.csv",
+  "n": 321
+ },
+ {
+  "column": "BindingDB___pIC50_APJ_HUMAN_Biochemical.csv",
+  "n": 321
+ },
+ {
+  "column": "BindingDB___pKi_KPCA_HUMAN_Biochemical.csv",
+  "n": 320
+ },
+ {
+  "column": "BindingDB___pIC50_HDA11_HUMAN_Biochemical.csv",
+  "n": 320
+ },
+ {
+  "column": "BindingDB___pIC50_AA1R_RAT_Biochemical.csv",
+  "n": 320
+ },
+ {
+  "column": "BindingDB___pKi_AA3R_RAT_Biochemical.csv",
+  "n": 319
+ },
+ {
+  "column": "BindingDB___pIC50_PGH1_RAT_Biochemical.csv",
+  "n": 319
+ },
+ {
+  "column": "BindingDB___pKi_PTAFR_CAVPO_Biochemical.csv",
+  "n": 317
+ },
+ {
+  "column": "BindingDB___pIC50_ITB5_HUMAN_Biochemical.csv",
+  "n": 317
+ },
+ {
+  "column": "BindingDB___pIC50_NK3R_HUMAN_Biochemical.csv",
+  "n": 316
+ },
+ {
+  "column": "BindingDB___pKi_CNR2_RAT_Biochemical.csv",
+  "n": 315
+ },
+ {
+  "column": "BindingDB___pIC50_V2R_HUMAN_Biochemical.csv",
+  "n": 315
+ },
+ {
+  "column": "BindingDB___pIC50_ADK_HUMAN_Biochemical.csv",
+  "n": 315
+ },
+ {
+  "column": "BindingDB___pKi_CASP1_HUMAN_Biochemical.csv",
+  "n": 314
+ },
+ {
+  "column": "BindingDB___pIC50_FABP5_HUMAN_Biochemical.csv",
+  "n": 314
+ },
+ {
+  "column": "BindingDB___pIC50_PCP_HUMAN_Biochemical.csv",
+  "n": 313
+ },
+ {
+  "column": "BindingDB___pIC50_BMP1_HUMAN_Biochemical.csv",
+  "n": 313
+ },
+ {
+  "column": "BindingDB___pIC50_V1BR_HUMAN_Biochemical.csv",
+  "n": 312
+ },
+ {
+  "column": "BindingDB___pIC50_GYRB_MYCSM_Biochemical.csv",
+  "n": 312
+ },
+ {
+  "column": "BindingDB___pKi_A4_HUMAN_Biochemical.csv",
+  "n": 311
+ },
+ {
+  "column": "BindingDB___pKi_DRD5_HUMAN_Biochemical.csv",
+  "n": 309
+ },
+ {
+  "column": "BindingDB___pIC50_GASR_MOUSE_Biochemical.csv",
+  "n": 309
+ },
+ {
+  "column": "BindingDB___pKi_SRC_HUMAN_Biochemical.csv",
+  "n": 308
+ },
+ {
+  "column": "BindingDB___pIC50_POL_HV1N5_Biochemical.csv",
+  "n": 308
+ },
+ {
+  "column": "BindingDB___pKi_NOS1_HUMAN_Biochemical.csv",
+  "n": 307
+ },
+ {
+  "column": "BindingDB___pIC50_LCAP_HUMAN_Biochemical.csv",
+  "n": 307
+ },
+ {
+  "column": "BindingDB___pIC50_HYES_MOUSE_Biochemical.csv",
+  "n": 306
+ },
+ {
+  "column": "BindingDB___pKi_SOS1_HUMAN_Biochemical.csv",
+  "n": 304
+ },
+ {
+  "column": "BindingDB___pIC50_ALDR_BOVIN_Biochemical.csv",
+  "n": 304
+ },
+ {
+  "column": "BindingDB___pKi_DYR_HUMAN_Biochemical.csv",
+  "n": 302
+ },
+ {
+  "column": "BindingDB___pKi_ADRB1_HUMAN_Biochemical.csv",
+  "n": 301
+ },
+ {
+  "column": "BindingDB___pIC50_ATS4_HUMAN_Biochemical.csv",
+  "n": 300
+ },
+ {
+  "column": "BindingDB___pKi_CDK4_HUMAN_Biochemical.csv",
+  "n": 299
+ },
+ {
+  "column": "BindingDB___pIC50_KHK_HUMAN_Biochemical.csv",
+  "n": 299
+ },
+ {
+  "column": "BindingDB___pIC50_ACES_TETCF_Biochemical.csv",
+  "n": 299
+ },
+ {
+  "column": "BindingDB___pKi_ENTK_HUMAN_Biochemical.csv",
+  "n": 298
+ },
+ {
+  "column": "BindingDB___pIC50_MRP1_HUMAN_Biochemical.csv",
+  "n": 298
+ },
+ {
+  "column": "BindingDB___pKd_CAH2_HUMAN_Biochemical.csv",
+  "n": 297
+ },
+ {
+  "column": "BindingDB___pIC50_ADA17_PIG_Biochemical.csv",
+  "n": 297
+ },
+ {
+  "column": "BindingDB___pIC50_ACVL1_HUMAN_Biochemical.csv",
+  "n": 297
+ },
+ {
+  "column": "BindingDB___pKi_MMP13_HUMAN_Biochemical.csv",
+  "n": 291
+ },
+ {
+  "column": "BindingDB___pKi_ESR2_HUMAN_Biochemical.csv",
+  "n": 291
+ },
+ {
+  "column": "BindingDB___pKi_ROCK2_HUMAN_Biochemical.csv",
+  "n": 290
+ },
+ {
+  "column": "BindingDB___pKi_CHLE_HUMAN_Biochemical.csv",
+  "n": 289
+ },
+ {
+  "column": "BindingDB___pKd_BRD4_HUMAN_Biochemical.csv",
+  "n": 288
+ },
+ {
+  "column": "BindingDB___pIC50_S5A2_HUMAN_Biochemical.csv",
+  "n": 288
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC9_HUMAN_Biochemical.csv",
+  "n": 288
+ },
+ {
+  "column": "BindingDB___pIC50_SUV92_HUMAN_Biochemical.csv",
+  "n": 287
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A1_RAT_Biochemical.csv",
+  "n": 287
+ },
+ {
+  "column": "BindingDB___pKi_TPA_HUMAN_Biochemical.csv",
+  "n": 286
+ },
+ {
+  "column": "BindingDB___pIC50_WNT3A_MOUSE_Biochemical.csv",
+  "n": 284
+ },
+ {
+  "column": "BindingDB___pKi_NR1H2_HUMAN_Biochemical.csv",
+  "n": 283
+ },
+ {
+  "column": "BindingDB___pKi_SGMR1_MOUSE_Biochemical.csv",
+  "n": 282
+ },
+ {
+  "column": "BindingDB___pIC50_PE2R1_HUMAN_Biochemical.csv",
+  "n": 281
+ },
+ {
+  "column": "BindingDB___pIC50_PE2R3_HUMAN_Biochemical.csv",
+  "n": 280
+ },
+ {
+  "column": "BindingDB___pKi_M3K12_HUMAN_Biochemical.csv",
+  "n": 279
+ },
+ {
+  "column": "BindingDB___pIC50_CYP1A1_HUMAN_Biochemical.csv",
+  "n": 278
+ },
+ {
+  "column": "BindingDB___pKi_MK14_HUMAN_Biochemical.csv",
+  "n": 276
+ },
+ {
+  "column": "BindingDB___pIC50_ANM1_HUMAN_Biochemical.csv",
+  "n": 276
+ },
+ {
+  "column": "BindingDB___pKi_TRYB2_HUMAN_Biochemical.csv",
+  "n": 275
+ },
+ {
+  "column": "BindingDB___pIC50_SSR3_HUMAN_Biochemical.csv",
+  "n": 275
+ },
+ {
+  "column": "BindingDB___pIC50_HAOX1_HUMAN_Biochemical.csv",
+  "n": 275
+ },
+ {
+  "column": "BindingDB___pKi_GNRHR_RAT_Biochemical.csv",
+  "n": 274
+ },
+ {
+  "column": "BindingDB___pIC50_TAU_HUMAN_Biochemical.csv",
+  "n": 274
+ },
+ {
+  "column": "BindingDB___pIC50_CYP1B1_HUMAN_Biochemical.csv",
+  "n": 272
+ },
+ {
+  "column": "BindingDB___pIC50_CSF1R_MOUSE_Biochemical.csv",
+  "n": 270
+ },
+ {
+  "column": "BindingDB___pKi_TNFA_HUMAN_Biochemical.csv",
+  "n": 269
+ },
+ {
+  "column": "BindingDB___pIC50_S1PR2_HUMAN_Biochemical.csv",
+  "n": 269
+ },
+ {
+  "column": "BindingDB___pIC50_HDAC7_HUMAN_Biochemical.csv",
+  "n": 269
+ },
+ {
+  "column": "BindingDB___pKi_FKB1A_HUMAN_Biochemical.csv",
+  "n": 268
+ },
+ {
+  "column": "BindingDB___pKi_DHI1_HUMAN_Biochemical.csv",
+  "n": 268
+ },
+ {
+  "column": "BindingDB___pIC50_NQO2_HUMAN_Biochemical.csv",
+  "n": 268
+ },
+ {
+  "column": "BindingDB___pKi_SSR3_HUMAN_Biochemical.csv",
+  "n": 267
+ },
+ {
+  "column": "BindingDB___pIC50_OPRK_CAVPO_Biochemical.csv",
+  "n": 267
+ },
+ {
+  "column": "BindingDB___pIC50_PAI1_HUMAN_Biochemical.csv",
+  "n": 266
+ },
+ {
+  "column": "BindingDB___pIC50_S1PR4_HUMAN_Biochemical.csv",
+  "n": 265
+ },
+ {
+  "column": "BindingDB___pIC50_INHA_MYCTU_Biochemical.csv",
+  "n": 265
+ },
+ {
+  "column": "BindingDB___pIC50_5HT3A_RAT_Biochemical.csv",
+  "n": 264
+ },
+ {
+  "column": "BindingDB___pKi_CAH5B_HUMAN_Biochemical.csv",
+  "n": 263
+ },
+ {
+  "column": "BindingDB___pIC50_MBOA4_HUMAN_Biochemical.csv",
+  "n": 263
+ },
+ {
+  "column": "BindingDB___pIC50_AMPN_HUMAN_Biochemical.csv",
+  "n": 262
+ },
+ {
+  "column": "BindingDB___pKi_NMDZ1_RAT_Biochemical.csv",
+  "n": 261
+ },
+ {
+  "column": "BindingDB___pKi_NOS3_BOVIN_Biochemical.csv",
+  "n": 259
+ },
+ {
+  "column": "BindingDB___pKi_GLR_HUMAN_Biochemical.csv",
+  "n": 259
+ },
+ {
+  "column": "BindingDB___pIC50_TYDP1_HUMAN_Biochemical.csv",
+  "n": 258
+ },
+ {
+  "column": "BindingDB___pKi_DRD1_PIG_Biochemical.csv",
+  "n": 256
+ },
+ {
+  "column": "BindingDB___pIC50_TRPA1_RAT_Biochemical.csv",
+  "n": 256
+ },
+ {
+  "column": "BindingDB___pKi_ADA1D_RAT_Biochemical.csv",
+  "n": 255
+ },
+ {
+  "column": "BindingDB___pIC50_SL9A3_HUMAN_Biochemical.csv",
+  "n": 255
+ },
+ {
+  "column": "BindingDB___pIC50_M3K7_HUMAN_Biochemical.csv",
+  "n": 255
+ },
+ {
+  "column": "BindingDB___pIC50_DDR2_HUMAN_Biochemical.csv",
+  "n": 254
+ },
+ {
+  "column": "BindingDB___pIC50_POLG_HCVBK_Biochemical.csv",
+  "n": 253
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1C_HUMAN_Biochemical.csv",
+  "n": 252
+ },
+ {
+  "column": "BindingDB___pKd_KEAP1_HUMAN_Biochemical.csv",
+  "n": 251
+ },
+ {
+  "column": "BindingDB___pIC50_ACM4_HUMAN_Biochemical.csv",
+  "n": 251
+ },
+ {
+  "column": "BindingDB___pIC50_SSR1_HUMAN_Biochemical.csv",
+  "n": 250
+ },
+ {
+  "column": "BindingDB___pKi_CAH6_HUMAN_Biochemical.csv",
+  "n": 249
+ },
+ {
+  "column": "BindingDB___pKi_5HT5A_HUMAN_Biochemical.csv",
+  "n": 249
+ },
+ {
+  "column": "BindingDB___pIC50_VDR_HUMAN_Biochemical.csv",
+  "n": 248
+ },
+ {
+  "column": "BindingDB___pIC50_KDM4A_HUMAN_Biochemical.csv",
+  "n": 248
+ },
+ {
+  "column": "BindingDB___pKi_CXCR3_HUMAN_Biochemical.csv",
+  "n": 247
+ },
+ {
+  "column": "BindingDB___pIC50_TYSY_HUMAN_Biochemical.csv",
+  "n": 247
+ },
+ {
+  "column": "BindingDB___pIC50_MIF_HUMAN_Biochemical.csv",
+  "n": 247
+ },
+ {
+  "column": "BindingDB___pIC50_LYAM2_HUMAN_Biochemical.csv",
+  "n": 247
+ },
+ {
+  "column": "BindingDB___pIC50_DYR_BOVIN_Biochemical.csv",
+  "n": 247
+ },
+ {
+  "column": "BindingDB___pIC50_ACM1_RAT_Biochemical.csv",
+  "n": 246
+ },
+ {
+  "column": "BindingDB___pIC50_SL9A1_HUMAN_Biochemical.csv",
+  "n": 245
+ },
+ {
+  "column": "pIC50_Cell-Prolif_Public.csv",
+  "n": 243
+ },
+ {
+  "column": "BindingDB___pIC50_GASR_RAT_Biochemical.csv",
+  "n": 243
+ },
+ {
+  "column": "BindingDB___pIC50_PDK1_HUMAN_Biochemical.csv",
+  "n": 241
+ },
+ {
+  "column": "BindingDB___pIC50_FEN1_HUMAN_Biochemical.csv",
+  "n": 241
+ },
+ {
+  "column": "BindingDB___pIC50_CDK5_HUMAN_Biochemical.csv",
+  "n": 241
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1B_HUMAN_Biochemical.csv",
+  "n": 241
+ },
+ {
+  "column": "BindingDB___pKi_SSR1_HUMAN_Biochemical.csv",
+  "n": 239
+ },
+ {
+  "column": "BindingDB___pKi_GRM1_RAT_Biochemical.csv",
+  "n": 237
+ },
+ {
+  "column": "BindingDB___pIC50_LCAP_RAT_Biochemical.csv",
+  "n": 235
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRA_PIG_Biochemical.csv",
+  "n": 235
+ },
+ {
+  "column": "BindingDB___pIC50_NTRK3_HUMAN_Biochemical.csv",
+  "n": 234
+ },
+ {
+  "column": "BindingDB___pIC50_GPR35_HUMAN_Biochemical.csv",
+  "n": 234
+ },
+ {
+  "column": "BindingDB___pKi_CNR1_MOUSE_Biochemical.csv",
+  "n": 233
+ },
+ {
+  "column": "BindingDB___pIC50_ICMT_HUMAN_Biochemical.csv",
+  "n": 233
+ },
+ {
+  "column": "BindingDB___pIC50_GRIA1_HUMAN_Biochemical.csv",
+  "n": 232
+ },
+ {
+  "column": "BindingDB___pKi_CXCR2_HUMAN_Biochemical.csv",
+  "n": 231
+ },
+ {
+  "column": "BindingDB___pIC50_SSR2_HUMAN_Biochemical.csv",
+  "n": 231
+ },
+ {
+  "column": "BindingDB___pIC50_SGMR1_RAT_Biochemical.csv",
+  "n": 230
+ },
+ {
+  "column": "BindingDB___pIC50_GRM1_RAT_Biochemical.csv",
+  "n": 230
+ },
+ {
+  "column": "BindingDB___pIC50_DYRK2_HUMAN_Biochemical.csv",
+  "n": 230
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1I_HUMAN_Biochemical.csv",
+  "n": 230
+ },
+ {
+  "column": "BindingDB___pIC50_SCD5_HUMAN_Biochemical.csv",
+  "n": 229
+ },
+ {
+  "column": "BindingDB___pIC50_HRH1_HUMAN_Biochemical.csv",
+  "n": 229
+ },
+ {
+  "column": "BindingDB___pIC50_FOLH1_HUMAN_Biochemical.csv",
+  "n": 228
+ },
+ {
+  "column": "BindingDB___pIC50_VHL_HUMAN_Biochemical.csv",
+  "n": 226
+ },
+ {
+  "column": "BindingDB___pKi_FAAH1_HUMAN_Biochemical.csv",
+  "n": 222
+ },
+ {
+  "column": "BindingDB___pKi_PE2R3_MOUSE_Biochemical.csv",
+  "n": 220
+ },
+ {
+  "column": "BindingDB___pIC50_KAT2B_HUMAN_Biochemical.csv",
+  "n": 219
+ },
+ {
+  "column": "BindingDB___pIC50_FAK2_HUMAN_Biochemical.csv",
+  "n": 217
+ },
+ {
+  "column": "BindingDB___pIC50_PPBN_HUMAN_Biochemical.csv",
+  "n": 216
+ },
+ {
+  "column": "BindingDB___pIC50_OPRD_RAT_Biochemical.csv",
+  "n": 215
+ },
+ {
+  "column": "BindingDB___pIC50_GYRB_STAAU_Biochemical.csv",
+  "n": 215
+ },
+ {
+  "column": "BindingDB___pIC50_ACHA7_RAT_Biochemical.csv",
+  "n": 215
+ },
+ {
+  "column": "BindingDB___pIC50_KLK7_HUMAN_Biochemical.csv",
+  "n": 214
+ },
+ {
+  "column": "BindingDB___pIC50_HBSAG_HBVD3_Biochemical.csv",
+  "n": 213
+ },
+ {
+  "column": "BindingDB___pIC50_FNTA_RAT_Biochemical.csv",
+  "n": 213
+ },
+ {
+  "column": "BindingDB___pKi_FA12_HUMAN_Biochemical.csv",
+  "n": 210
+ },
+ {
+  "column": "BindingDB___pIC50_THA_HUMAN_Biochemical.csv",
+  "n": 210
+ },
+ {
+  "column": "BindingDB___pIC50_NLRP3_MOUSE_Biochemical.csv",
+  "n": 209
+ },
+ {
+  "column": "BindingDB___pIC50_ARBK1_HUMAN_Biochemical.csv",
+  "n": 209
+ },
+ {
+  "column": "BindingDB___pIC50_PTPRC_HUMAN_Biochemical.csv",
+  "n": 207
+ },
+ {
+  "column": "BindingDB___pIC50_FABI_STAAR_Biochemical.csv",
+  "n": 207
+ },
+ {
+  "column": "BindingDB___pIC50_BMR1A_HUMAN_Biochemical.csv",
+  "n": 207
+ },
+ {
+  "column": "BindingDB___pIC50_S5A1_RAT_Biochemical.csv",
+  "n": 206
+ },
+ {
+  "column": "BindingDB___pKi_CCR2_HUMAN_Biochemical.csv",
+  "n": 204
+ },
+ {
+  "column": "BindingDB___pIC50_PLD1_HUMAN_Biochemical.csv",
+  "n": 204
+ },
+ {
+  "column": "BindingDB___pIC50_LPXC_ECOLI_Biochemical.csv",
+  "n": 203
+ },
+ {
+  "column": "BindingDB___pIC50_HSF1_HUMAN_Biochemical.csv",
+  "n": 203
+ },
+ {
+  "column": "BindingDB___pIC50_URE1_HELPY_Biochemical.csv",
+  "n": 201
+ },
+ {
+  "column": "BindingDB___pIC50_S6A13_MOUSE_Biochemical.csv",
+  "n": 201
+ },
+ {
+  "column": "BindingDB___pIC50_PSB2_HUMAN_Biochemical.csv",
+  "n": 201
+ },
+ {
+  "column": "BindingDB___pIC50_NK1R_CAVPO_Biochemical.csv",
+  "n": 200
+ },
+ {
+  "column": "BindingDB___pKd_PPIA_HUMAN_Biochemical.csv",
+  "n": 199
+ },
+ {
+  "column": "BindingDB___pIC50_KC1A_HUMAN_Biochemical.csv",
+  "n": 199
+ },
+ {
+  "column": "BindingDB___pKi_NPY2R_HUMAN_Biochemical.csv",
+  "n": 198
+ },
+ {
+  "column": "BindingDB___pIC50_PDE5A_BOVIN_Biochemical.csv",
+  "n": 198
+ },
+ {
+  "column": "BindingDB___pIC50_P2Y14_HUMAN_Biochemical.csv",
+  "n": 198
+ },
+ {
+  "column": "BindingDB___pIC50_TNI3K_HUMAN_Biochemical.csv",
+  "n": 197
+ },
+ {
+  "column": "BindingDB___pIC50_MSHR_HUMAN_Biochemical.csv",
+  "n": 196
+ },
+ {
+  "column": "BindingDB___pKi_DYR_CHICK_Biochemical.csv",
+  "n": 194
+ },
+ {
+  "column": "BindingDB___pIC50_PLD2_HUMAN_Biochemical.csv",
+  "n": 194
+ },
+ {
+  "column": "BindingDB___pIC50_LYAM3_HUMAN_Biochemical.csv",
+  "n": 194
+ },
+ {
+  "column": "BindingDB___pIC50_IL2_HUMAN_Biochemical.csv",
+  "n": 194
+ },
+ {
+  "column": "BindingDB___pKi_UR2R_HUMAN_Biochemical.csv",
+  "n": 193
+ },
+ {
+  "column": "BindingDB___pKi_NMDE2_RAT_Biochemical.csv",
+  "n": 193
+ },
+ {
+  "column": "BindingDB___pKd_SOS1_HUMAN_Biochemical.csv",
+  "n": 193
+ },
+ {
+  "column": "BindingDB___pKi_R1AB_SARS_Biochemical.csv",
+  "n": 192
+ },
+ {
+  "column": "BindingDB___pKd_VGFR2_HUMAN_Biochemical.csv",
+  "n": 192
+ },
+ {
+  "column": "BindingDB___pKi_CYSP_TRYCR_Biochemical.csv",
+  "n": 191
+ },
+ {
+  "column": "BindingDB___pKi_OPRK_RAT_Biochemical.csv",
+  "n": 190
+ },
+ {
+  "column": "BindingDB___pIC50_SMO_MOUSE_Biochemical.csv",
+  "n": 190
+ },
+ {
+  "column": "BindingDB___pIC50_HMDH_HUMAN_Biochemical.csv",
+  "n": 190
+ },
+ {
+  "column": "BindingDB___pIC50_DGAT1_MOUSE_Biochemical.csv",
+  "n": 190
+ },
+ {
+  "column": "BindingDB___pIC50_S1PR5_HUMAN_Biochemical.csv",
+  "n": 189
+ },
+ {
+  "column": "BindingDB___pIC50_ENPP1_HUMAN_Biochemical.csv",
+  "n": 189
+ },
+ {
+  "column": "BindingDB___pKi_ACHA3_HUMAN_Biochemical.csv",
+  "n": 188
+ },
+ {
+  "column": "BindingDB___pIC50_WDR5_HUMAN_Biochemical.csv",
+  "n": 188
+ },
+ {
+  "column": "BindingDB___pKi_V1BR_HUMAN_Biochemical.csv",
+  "n": 187
+ },
+ {
+  "column": "BindingDB___pIC50_NMDE3_RAT_Biochemical.csv",
+  "n": 187
+ },
+ {
+  "column": "BindingDB___pIC50_GGPPS_HUMAN_Biochemical.csv",
+  "n": 187
+ },
+ {
+  "column": "BindingDB___pIC50_DUT_HUMAN_Biochemical.csv",
+  "n": 186
+ },
+ {
+  "column": "BindingDB___pIC50_ACHA3_RAT_Biochemical.csv",
+  "n": 186
+ },
+ {
+  "column": "BindingDB___pKi_PYRD_HUMAN_Biochemical.csv",
+  "n": 185
+ },
+ {
+  "column": "BindingDB___pKi_AOFB_BOVIN_Biochemical.csv",
+  "n": 185
+ },
+ {
+  "column": "BindingDB___pKd_LEG1_HUMAN_Biochemical.csv",
+  "n": 185
+ },
+ {
+  "column": "BindingDB___pKi_SCN9A_HUMAN_Biochemical.csv",
+  "n": 183
+ },
+ {
+  "column": "BindingDB___pKi_GRM2_HUMAN_Biochemical.csv",
+  "n": 183
+ },
+ {
+  "column": "BindingDB___pIC50_ICAM1_HUMAN_Biochemical.csv",
+  "n": 183
+ },
+ {
+  "column": "BindingDB___pIC50_KPCZ_HUMAN_Biochemical.csv",
+  "n": 182
+ },
+ {
+  "column": "BindingDB___pIC50_CLK2_HUMAN_Biochemical.csv",
+  "n": 182
+ },
+ {
+  "column": "BindingDB___pIC50_SPHK1_HUMAN_Biochemical.csv",
+  "n": 181
+ },
+ {
+  "column": "BindingDB___pIC50_LOXL2_HUMAN_Biochemical.csv",
+  "n": 180
+ },
+ {
+  "column": "BindingDB___pKi_EST1_HUMAN_Biochemical.csv",
+  "n": 179
+ },
+ {
+  "column": "BindingDB___pKi_AMPN_PIG_Biochemical.csv",
+  "n": 179
+ },
+ {
+  "column": "BindingDB___pIC50_CAC1C_RABIT_Biochemical.csv",
+  "n": 179
+ },
+ {
+  "column": "BindingDB___pIC50_CSK22_HUMAN_Biochemical.csv",
+  "n": 178
+ },
+ {
+  "column": "BindingDB___pIC50_ERR1_HUMAN_Biochemical.csv",
+  "n": 177
+ },
+ {
+  "column": "BindingDB___pIC50_CXL10_HUMAN_Biochemical.csv",
+  "n": 177
+ },
+ {
+  "column": "BindingDB___pIC50_KPCB_RAT_Biochemical.csv",
+  "n": 176
+ },
+ {
+  "column": "BindingDB___pKi_AOFA_RAT_Biochemical.csv",
+  "n": 175
+ },
+ {
+  "column": "BindingDB___pIC50_DPP4_RAT_Biochemical.csv",
+  "n": 175
+ },
+ {
+  "column": "BindingDB___pIC50_PLK3_HUMAN_Biochemical.csv",
+  "n": 174
+ },
+ {
+  "column": "BindingDB___pIC50_CYP17A_RAT_Biochemical.csv",
+  "n": 174
+ },
+ {
+  "column": "BindingDB___pIC50_ARGI1_HUMAN_Biochemical.csv",
+  "n": 174
+ },
+ {
+  "column": "BindingDB___pKd_RASK_HUMAN_Biochemical.csv",
+  "n": 173
+ },
+ {
+  "column": "BindingDB___pKd_MK14_HUMAN_Biochemical.csv",
+  "n": 173
+ },
+ {
+  "column": "BindingDB___pIC50_SCAF_HCMVA_Biochemical.csv",
+  "n": 173
+ },
+ {
+  "column": "BindingDB___pIC50_BLAT_ECOLX_Biochemical.csv",
+  "n": 173
+ },
+ {
+  "column": "BindingDB___pIC50_ANDR_MOUSE_Biochemical.csv",
+  "n": 173
+ },
+ {
+  "column": "PUBLIC___LogHydrationFreeEnergy_Public.csv",
+  "n": 172
+ },
+ {
+  "column": "BindingDB___pKi_PE2R4_MOUSE_Biochemical.csv",
+  "n": 172
+ },
+ {
+  "column": "BindingDB___pIC50_CHKA_HUMAN_Biochemical.csv",
+  "n": 172
+ },
+ {
+  "column": "BindingDB___pIC50_NK2R_HUMAN_Biochemical.csv",
+  "n": 171
+ },
+ {
+  "column": "BindingDB___pKi_SC6A1_RAT_Biochemical.csv",
+  "n": 170
+ },
+ {
+  "column": "BindingDB___pKi_FA10_BOVIN_Biochemical.csv",
+  "n": 170
+ },
+ {
+  "column": "BindingDB___pKi_NPY4R_HUMAN_Biochemical.csv",
+  "n": 169
+ },
+ {
+  "column": "BindingDB___pKi_DPEP1_PIG_Biochemical.csv",
+  "n": 169
+ },
+ {
+  "column": "BindingDB___pKi_AMPN_HUMAN_Biochemical.csv",
+  "n": 169
+ },
+ {
+  "column": "BindingDB___pIC50_CYP2B6_HUMAN_Biochemical.csv",
+  "n": 169
+ },
+ {
+  "column": "BindingDB___pKi_POL_HV1BR_Biochemical.csv",
+  "n": 168
+ },
+ {
+  "column": "BindingDB___pIC50_PAK1_HUMAN_Biochemical.csv",
+  "n": 168
+ },
+ {
+  "column": "BindingDB___pIC50_PA_I34A1_Biochemical.csv",
+  "n": 167
+ },
+ {
+  "column": "BindingDB___pIC50_GTR1_HUMAN_Biochemical.csv",
+  "n": 167
+ },
+ {
+  "column": "BindingDB___pIC50_EHMT1_HUMAN_Biochemical.csv",
+  "n": 166
+ },
+ {
+  "column": "BindingDB___pIC50_BKRB2_CAVPO_Biochemical.csv",
+  "n": 166
+ },
+ {
+  "column": "BindingDB___pKi_PAK4_HUMAN_Biochemical.csv",
+  "n": 165
+ },
+ {
+  "column": "BindingDB___pIC50_STAT3_MOUSE_Biochemical.csv",
+  "n": 165
+ },
+ {
+  "column": "BindingDB___pIC50_CSK2B_HUMAN_Biochemical.csv",
+  "n": 165
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1B_RAT_Biochemical.csv",
+  "n": 165
+ },
+ {
+  "column": "BindingDB___pKi_AOFA_BOVIN_Biochemical.csv",
+  "n": 164
+ },
+ {
+  "column": "BindingDB___pIC50_ITB8_HUMAN_Biochemical.csv",
+  "n": 164
+ },
+ {
+  "column": "BindingDB___pKi_ACM3_RAT_Biochemical.csv",
+  "n": 163
+ },
+ {
+  "column": "BindingDB___pIC50_ACHA3_HUMAN_Biochemical.csv",
+  "n": 163
+ },
+ {
+  "column": "BindingDB___pIC50_PLK2_HUMAN_Biochemical.csv",
+  "n": 162
+ },
+ {
+  "column": "BindingDB___pIC50_FAAH1_MOUSE_Biochemical.csv",
+  "n": 161
+ },
+ {
+  "column": "BindingDB___pKi_PD2R_HUMAN_Biochemical.csv",
+  "n": 159
+ },
+ {
+  "column": "BindingDB___pKi_DYR_LACCA_Biochemical.csv",
+  "n": 159
+ },
+ {
+  "column": "BindingDB___pIC50_S29A1_HUMAN_Biochemical.csv",
+  "n": 159
+ },
+ {
+  "column": "BindingDB___pKi_AGTR2_HUMAN_Biochemical.csv",
+  "n": 158
+ },
+ {
+  "column": "BindingDB___pIC50_F13A_HUMAN_Biochemical.csv",
+  "n": 158
+ },
+ {
+  "column": "BindingDB___pIC50_DGLA_HUMAN_Biochemical.csv",
+  "n": 158
+ },
+ {
+  "column": "BindingDB___pKi_TAU_HUMAN_Biochemical.csv",
+  "n": 157
+ },
+ {
+  "column": "BindingDB___pKi_PNMT_BOVIN_Biochemical.csv",
+  "n": 157
+ },
+ {
+  "column": "BindingDB___pIC50_CLTR1_CAVPO_Biochemical.csv",
+  "n": 157
+ },
+ {
+  "column": "BindingDB___pIC50_TRPC6_HUMAN_Biochemical.csv",
+  "n": 156
+ },
+ {
+  "column": "BindingDB___pIC50_PPBI_HUMAN_Biochemical.csv",
+  "n": 156
+ },
+ {
+  "column": "BindingDB___pIC50_EST1_HUMAN_Biochemical.csv",
+  "n": 156
+ },
+ {
+  "column": "BindingDB___pKi_BKRB2_HUMAN_Biochemical.csv",
+  "n": 155
+ },
+ {
+  "column": "BindingDB___pIC50_NF2L2_HUMAN_Biochemical.csv",
+  "n": 155
+ },
+ {
+  "column": "BindingDB___pIC50_BKRB2_HUMAN_Biochemical.csv",
+  "n": 155
+ },
+ {
+  "column": "BindingDB___pIC50_P2RY1_HUMAN_Biochemical.csv",
+  "n": 154
+ },
+ {
+  "column": "BindingDB___pKi_EDNRB_HUMAN_Biochemical.csv",
+  "n": 153
+ },
+ {
+  "column": "BindingDB___pKi_HRH1_RAT_Biochemical.csv",
+  "n": 152
+ },
+ {
+  "column": "BindingDB___pKi_GRIK1_HUMAN_Biochemical.csv",
+  "n": 151
+ },
+ {
+  "column": "BindingDB___pIC50_DHI2_HUMAN_Biochemical.csv",
+  "n": 151
+ },
+ {
+  "column": "BindingDB___pIC50_SOAT2_HUMAN_Biochemical.csv",
+  "n": 150
+ },
+ {
+  "column": "BindingDB___pIC50_MCHR1_RAT_Biochemical.csv",
+  "n": 150
+ },
+ {
+  "column": "BindingDB___pIC50_LIMK2_HUMAN_Biochemical.csv",
+  "n": 150
+ },
+ {
+  "column": "BindingDB___pIC50_KCNN4_HUMAN_Biochemical.csv",
+  "n": 150
+ },
+ {
+  "column": "BindingDB___pIC50_GRK5_HUMAN_Biochemical.csv",
+  "n": 150
+ },
+ {
+  "column": "BindingDB___pIC50_SOAT1_MOUSE_Biochemical.csv",
+  "n": 149
+ },
+ {
+  "column": "BindingDB___pIC50_ROS1_HUMAN_Biochemical.csv",
+  "n": 149
+ },
+ {
+  "column": "BindingDB___pIC50_MAP11_HUMAN_Biochemical.csv",
+  "n": 149
+ },
+ {
+  "column": "BindingDB___pIC50_KDM5C_HUMAN_Biochemical.csv",
+  "n": 148
+ },
+ {
+  "column": "BindingDB___pKi_ADA1A_BOVIN_Biochemical.csv",
+  "n": 147
+ },
+ {
+  "column": "BindingDB___pIC50_SCN2A_HUMAN_Biochemical.csv",
+  "n": 146
+ },
+ {
+  "column": "BindingDB___pIC50_PPIA_HUMAN_Biochemical.csv",
+  "n": 146
+ },
+ {
+  "column": "BindingDB___pIC50_EDNRB_RAT_Biochemical.csv",
+  "n": 146
+ },
+ {
+  "column": "BindingDB___pIC50_ACRO_HUMAN_Biochemical.csv",
+  "n": 146
+ },
+ {
+  "column": "BindingDB___pKd_FLT3_HUMAN_Biochemical.csv",
+  "n": 145
+ },
+ {
+  "column": "BindingDB___pIC50_GTR9_HUMAN_Biochemical.csv",
+  "n": 145
+ },
+ {
+  "column": "BindingDB___pKi_CCR1_HUMAN_Biochemical.csv",
+  "n": 144
+ },
+ {
+  "column": "BindingDB___pKi_MCR_HUMAN_Biochemical.csv",
+  "n": 143
+ },
+ {
+  "column": "BindingDB___pIC50_SPHK2_HUMAN_Biochemical.csv",
+  "n": 143
+ },
+ {
+  "column": "BindingDB___pIC50_PPCE_PIG_Biochemical.csv",
+  "n": 143
+ },
+ {
+  "column": "BindingDB___pKi_TAA7B_RAT_Biochemical.csv",
+  "n": 142
+ },
+ {
+  "column": "BindingDB___pIC50_APEX1_HUMAN_Biochemical.csv",
+  "n": 142
+ },
+ {
+  "column": "BindingDB___pKi_PGFRB_HUMAN_Biochemical.csv",
+  "n": 141
+ },
+ {
+  "column": "BindingDB___pIC50_ADCY1_HUMAN_Biochemical.csv",
+  "n": 141
+ },
+ {
+  "column": "BindingDB___pKi_NMDZ1_HUMAN_Biochemical.csv",
+  "n": 140
+ },
+ {
+  "column": "BindingDB___pKi_GASR_MOUSE_Biochemical.csv",
+  "n": 140
+ },
+ {
+  "column": "BindingDB___pIC50_AOC3_RAT_Biochemical.csv",
+  "n": 140
+ },
+ {
+  "column": "BindingDB___pKi_LEF_BACAN_Biochemical.csv",
+  "n": 139
+ },
+ {
+  "column": "BindingDB___pKi_AOFB_RAT_Biochemical.csv",
+  "n": 138
+ },
+ {
+  "column": "BindingDB___pIC50_PDE11_HUMAN_Biochemical.csv",
+  "n": 138
+ },
+ {
+  "column": "BindingDB___pKi_DPO3_BACSU_Biochemical.csv",
+  "n": 137
+ },
+ {
+  "column": "BindingDB___pKi_CAN2_HUMAN_Biochemical.csv",
+  "n": 137
+ },
+ {
+  "column": "BindingDB___pIC50_SH2B2_HUMAN_Biochemical.csv",
+  "n": 137
+ },
+ {
+  "column": "BindingDB___pKd_CAH1_HUMAN_Biochemical.csv",
+  "n": 136
+ },
+ {
+  "column": "BindingDB___pIC50_GRM2_RAT_Biochemical.csv",
+  "n": 136
+ },
+ {
+  "column": "BindingDB___pKi_I23O1_HUMAN_Biochemical.csv",
+  "n": 134
+ },
+ {
+  "column": "BindingDB___pIC50_CH60_HUMAN_Biochemical.csv",
+  "n": 134
+ },
+ {
+  "column": "BindingDB___pIC50_ARF6_HUMAN_Biochemical.csv",
+  "n": 134
+ },
+ {
+  "column": "BindingDB___pIC50_FFAR2_HUMAN_Biochemical.csv",
+  "n": 133
+ },
+ {
+  "column": "BindingDB___pIC50_EST2_HUMAN_Biochemical.csv",
+  "n": 133
+ },
+ {
+  "column": "BindingDB___pIC50_EGLN3_HUMAN_Biochemical.csv",
+  "n": 133
+ },
+ {
+  "column": "BindingDB___pIC50_CFTR_HUMAN_Biochemical.csv",
+  "n": 133
+ },
+ {
+  "column": "BindingDB___pIC50_8ODP_HUMAN_Biochemical.csv",
+  "n": 132
+ },
+ {
+  "column": "BindingDB___pKi_CYP3A4_HUMAN_Biochemical.csv",
+  "n": 130
+ },
+ {
+  "column": "BindingDB___pKi_CRFR1_RAT_Biochemical.csv",
+  "n": 130
+ },
+ {
+  "column": "BindingDB___pKi_VACHT_HUMAN_Biochemical.csv",
+  "n": 128
+ },
+ {
+  "column": "BindingDB___pIC50_NRAM_INBLE_Biochemical.csv",
+  "n": 128
+ },
+ {
+  "column": "BindingDB___pIC50_SRPK1_HUMAN_Biochemical.csv",
+  "n": 127
+ },
+ {
+  "column": "BindingDB___pIC50_PGH2_BOVIN_Biochemical.csv",
+  "n": 127
+ },
+ {
+  "column": "BindingDB___pIC50_ACACA_RAT_Biochemical.csv",
+  "n": 127
+ },
+ {
+  "column": "BindingDB___pKi_ITK_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pKi_CAH3_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pIC50_NFKB1_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pIC50_KCNJ3_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pIC50_KCC1D_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pIC50_EAA1_HUMAN_Biochemical.csv",
+  "n": 126
+ },
+ {
+  "column": "BindingDB___pKi_OXYR_RAT_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pKi_C1S_HUMAN_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pIC50_TYPH_HUMAN_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pIC50_PYRD_PLAF7_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pIC50_LYOX_HUMAN_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pIC50_ADA2A_HUMAN_Biochemical.csv",
+  "n": 125
+ },
+ {
+  "column": "BindingDB___pIC50_KMO_HUMAN_Biochemical.csv",
+  "n": 124
+ },
+ {
+  "column": "BindingDB___pKi_S5A1_HUMAN_Biochemical.csv",
+  "n": 123
+ },
+ {
+  "column": "BindingDB___pKi_A0A087WW23_HUMAN_Biochemical.csv",
+  "n": 123
+ },
+ {
+  "column": "BindingDB___pIC50_MGLL_RAT_Biochemical.csv",
+  "n": 123
+ },
+ {
+  "column": "BindingDB___pKd_PK3CD_HUMAN_Biochemical.csv",
+  "n": 122
+ },
+ {
+  "column": "BindingDB___pIC50_MTP_HUMAN_Biochemical.csv",
+  "n": 122
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A5_HUMAN_Biochemical.csv",
+  "n": 121
+ },
+ {
+  "column": "BindingDB___pIC50_AK1BA_HUMAN_Biochemical.csv",
+  "n": 121
+ },
+ {
+  "column": "BindingDB___pKi_VMAT2_RAT_Biochemical.csv",
+  "n": 120
+ },
+ {
+  "column": "BindingDB___pKi_CAN_CANAL_Biochemical.csv",
+  "n": 120
+ },
+ {
+  "column": "BindingDB___pKd_TA2R_HUMAN_Biochemical.csv",
+  "n": 120
+ },
+ {
+  "column": "BindingDB___pIC50_SUIS_RAT_Biochemical.csv",
+  "n": 120
+ },
+ {
+  "column": "BindingDB___pIC50_PDE4C_RAT_Biochemical.csv",
+  "n": 120
+ },
+ {
+  "column": "BindingDB___pIC50_EF2K_HUMAN_Biochemical.csv",
+  "n": 119
+ },
+ {
+  "column": "BindingDB___pIC50_BRS3_HUMAN_Biochemical.csv",
+  "n": 118
+ },
+ {
+  "column": "BindingDB___pIC50_ACHA4_RAT_Biochemical.csv",
+  "n": 118
+ },
+ {
+  "column": "BindingDB___pKd_FGF2_HUMAN_Biochemical.csv",
+  "n": 117
+ },
+ {
+  "column": "BindingDB___pIC50_SRC_CHICK_Biochemical.csv",
+  "n": 117
+ },
+ {
+  "column": "BindingDB___pIC50_CRTN_STAAE_Biochemical.csv",
+  "n": 117
+ },
+ {
+  "column": "BindingDB___pKi_ADA1B_MESAU_Biochemical.csv",
+  "n": 116
+ },
+ {
+  "column": "BindingDB___pIC50_POLG_HCVCO_Biochemical.csv",
+  "n": 116
+ },
+ {
+  "column": "BindingDB___pIC50_MRAY_ECOLI_Biochemical.csv",
+  "n": 116
+ },
+ {
+  "column": "BindingDB___pKi_P2RX7_RAT_Biochemical.csv",
+  "n": 115
+ },
+ {
+  "column": "BindingDB___pKi_MTCA1_MYCTU_Biochemical.csv",
+  "n": 115
+ },
+ {
+  "column": "BindingDB___pKi_HS90A_HUMAN_Biochemical.csv",
+  "n": 115
+ },
+ {
+  "column": "BindingDB___pIC50_PGH1_MOUSE_Biochemical.csv",
+  "n": 115
+ },
+ {
+  "column": "BindingDB___pKi_ADRB1_RAT_Biochemical.csv",
+  "n": 113
+ },
+ {
+  "column": "BindingDB___pKd_AA1R_HUMAN_Biochemical.csv",
+  "n": 113
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1D_PIG_Biochemical.csv",
+  "n": 113
+ },
+ {
+  "column": "BindingDB___pKi_ANDR_RAT_Biochemical.csv",
+  "n": 112
+ },
+ {
+  "column": "BindingDB___pIC50_TYPH_ECOLI_Biochemical.csv",
+  "n": 112
+ },
+ {
+  "column": "BindingDB___pIC50_RPGF3_HUMAN_Biochemical.csv",
+  "n": 112
+ },
+ {
+  "column": "BindingDB___pIC50_ANM6_HUMAN_Biochemical.csv",
+  "n": 112
+ },
+ {
+  "column": "BindingDB___pIC50_ALDR_PIG_Biochemical.csv",
+  "n": 112
+ },
+ {
+  "column": "BindingDB___pKi_AMPC_ECOLI_Biochemical.csv",
+  "n": 111
+ },
+ {
+  "column": "BindingDB___pIC50_SCN1A_RAT_Biochemical.csv",
+  "n": 111
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A9_RAT_Biochemical.csv",
+  "n": 111
+ },
+ {
+  "column": "BindingDB___pIC50_CRCM1_HUMAN_Biochemical.csv",
+  "n": 111
+ },
+ {
+  "column": "BindingDB___pIC50_VGFR2_MOUSE_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_NANH_CLOPF_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_KS6A1_HUMAN_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_CSK23_HUMAN_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_AOFB_BOVIN_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_AMPC_ENTCL_Biochemical.csv",
+  "n": 110
+ },
+ {
+  "column": "BindingDB___pIC50_LTC4S_HUMAN_Biochemical.csv",
+  "n": 109
+ },
+ {
+  "column": "BindingDB___pKi_CAH13_MOUSE_Biochemical.csv",
+  "n": 108
+ },
+ {
+  "column": "BindingDB___pKd_RORB_HUMAN_Biochemical.csv",
+  "n": 108
+ },
+ {
+  "column": "BindingDB___pIC50_TNR1A_HUMAN_Biochemical.csv",
+  "n": 108
+ },
+ {
+  "column": "BindingDB___pIC50_LUCI_PHOPY_Biochemical.csv",
+  "n": 108
+ },
+ {
+  "column": "BindingDB___pIC50_LGMN_HUMAN_Biochemical.csv",
+  "n": 108
+ },
+ {
+  "column": "BindingDB___pKi_TSPO_HUMAN_Biochemical.csv",
+  "n": 107
+ },
+ {
+  "column": "BindingDB___pKd_CAH7_HUMAN_Biochemical.csv",
+  "n": 107
+ },
+ {
+  "column": "BindingDB___pKd_FAK1_HUMAN_Biochemical.csv",
+  "n": 106
+ },
+ {
+  "column": "BindingDB___pIC50_PEX14_HUMAN_Biochemical.csv",
+  "n": 106
+ },
+ {
+  "column": "BindingDB___pIC50_MK07_HUMAN_Biochemical.csv",
+  "n": 106
+ },
+ {
+  "column": "BindingDB___pIC50_DRD2_MOUSE_Biochemical.csv",
+  "n": 106
+ },
+ {
+  "column": "BindingDB___pIC50_CETP_RABIT_Biochemical.csv",
+  "n": 106
+ },
+ {
+  "column": "BindingDB___pIC50_NOTC1_HUMAN_Biochemical.csv",
+  "n": 105
+ },
+ {
+  "column": "BindingDB___pIC50_ASM_HUMAN_Biochemical.csv",
+  "n": 105
+ },
+ {
+  "column": "BindingDB___pKi_HYES_HUMAN_Biochemical.csv",
+  "n": 104
+ },
+ {
+  "column": "BindingDB___pKi_GRIK1_RAT_Biochemical.csv",
+  "n": 104
+ },
+ {
+  "column": "BindingDB___pIC50_LST8_HUMAN_Biochemical.csv",
+  "n": 104
+ },
+ {
+  "column": "BindingDB___pIC50_GIPR_HUMAN_Biochemical.csv",
+  "n": 104
+ },
+ {
+  "column": "BindingDB___pIC50_AOFA_BOVIN_Biochemical.csv",
+  "n": 104
+ },
+ {
+  "column": "BindingDB___pKi_NOX1_HUMAN_Biochemical.csv",
+  "n": 103
+ },
+ {
+  "column": "BindingDB___pIC50_EAA2_HUMAN_Biochemical.csv",
+  "n": 103
+ },
+ {
+  "column": "BindingDB___pKd_P3C2B_HUMAN_Biochemical.csv",
+  "n": 102
+ },
+ {
+  "column": "BindingDB___pIC50_OPRM_MOUSE_Biochemical.csv",
+  "n": 101
+ },
+ {
+  "column": "BindingDB___pKi_PAPA1_CARPA_Biochemical.csv",
+  "n": 100
+ },
+ {
+  "column": "BindingDB___pKi_MBTA_MYCTU_Biochemical.csv",
+  "n": 100
+ },
+ {
+  "column": "BindingDB___pKi_HS90B_HUMAN_Biochemical.csv",
+  "n": 100
+ },
+ {
+  "column": "BindingDB___pIC50_PGK1_HUMAN_Biochemical.csv",
+  "n": 100
+ },
+ {
+  "column": "BindingDB___pKd_M3K12_HUMAN_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pIC50_STAT6_HUMAN_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pIC50_ST17B_HUMAN_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pIC50_ST17A_HUMAN_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pIC50_SORT_HUMAN_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pIC50_MYLK_CHICK_Biochemical.csv",
+  "n": 99
+ },
+ {
+  "column": "BindingDB___pKi_STAT3_HUMAN_Biochemical.csv",
+  "n": 98
+ },
+ {
+  "column": "BindingDB___pIC50_VCAM1_HUMAN_Biochemical.csv",
+  "n": 98
+ },
+ {
+  "column": "BindingDB___pIC50_GCN5_YEAST_Biochemical.csv",
+  "n": 98
+ },
+ {
+  "column": "BindingDB___pIC50_ACE2_HUMAN_Biochemical.csv",
+  "n": 98
+ },
+ {
+  "column": "BindingDB___pKi_HDAC1_HUMAN_Biochemical.csv",
+  "n": 97
+ },
+ {
+  "column": "BindingDB___pKd_PPIF_HUMAN_Biochemical.csv",
+  "n": 97
+ },
+ {
+  "column": "BindingDB___pIC50_SCN2A_RAT_Biochemical.csv",
+  "n": 97
+ },
+ {
+  "column": "BindingDB___pIC50_DDB1_HUMAN_Biochemical.csv",
+  "n": 97
+ },
+ {
+  "column": "BindingDB___pKi_V1AR_RAT_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pKi_PDE5A_HUMAN_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pKi_CAH13_HUMAN_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pIC50_RORB_HUMAN_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pIC50_GYRB_MYCTU_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pIC50_ACMSD_HUMAN_Biochemical.csv",
+  "n": 96
+ },
+ {
+  "column": "BindingDB___pKi_CXCR1_HUMAN_Biochemical.csv",
+  "n": 95
+ },
+ {
+  "column": "BindingDB___pIC50_PA2GX_HUMAN_Biochemical.csv",
+  "n": 95
+ },
+ {
+  "column": "BindingDB___pIC50_KDM4B_HUMAN_Biochemical.csv",
+  "n": 95
+ },
+ {
+  "column": "BindingDB___pIC50_KCNN2_RAT_Biochemical.csv",
+  "n": 95
+ },
+ {
+  "column": "BindingDB___pKi_LGUL_HUMAN_Biochemical.csv",
+  "n": 94
+ },
+ {
+  "column": "BindingDB___pKi_HEPS_HUMAN_Biochemical.csv",
+  "n": 94
+ },
+ {
+  "column": "BindingDB___pKi_GRIA2_HUMAN_Biochemical.csv",
+  "n": 94
+ },
+ {
+  "column": "BindingDB___pIC50_PDE9A_RAT_Biochemical.csv",
+  "n": 94
+ },
+ {
+  "column": "BindingDB___pIC50_F264_HUMAN_Biochemical.csv",
+  "n": 94
+ },
+ {
+  "column": "BindingDB___pKi_TRY2_BOVIN_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pKi_E2AK4_HUMAN_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pKi_CSK21_HUMAN_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CG_MOUSE_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pIC50_PDE10_MOUSE_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pIC50_FTO_HUMAN_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pIC50_AL1A3_HUMAN_Biochemical.csv",
+  "n": 93
+ },
+ {
+  "column": "BindingDB___pKi_TYSY_MOUSE_Biochemical.csv",
+  "n": 92
+ },
+ {
+  "column": "BindingDB___pKi_PSB5_HUMAN_Biochemical.csv",
+  "n": 92
+ },
+ {
+  "column": "BindingDB___pKi_NOX4_HUMAN_Biochemical.csv",
+  "n": 92
+ },
+ {
+  "column": "BindingDB___pKi_5NTD_RAT_Biochemical.csv",
+  "n": 92
+ },
+ {
+  "column": "BindingDB___pIC50_LT4R2_HUMAN_Biochemical.csv",
+  "n": 92
+ },
+ {
+  "column": "BindingDB___pKi_PPOX_HUMAN_Biochemical.csv",
+  "n": 91
+ },
+ {
+  "column": "BindingDB___pKi_KPCT_HUMAN_Biochemical.csv",
+  "n": 91
+ },
+ {
+  "column": "BindingDB___pIC50_KDM4D_HUMAN_Biochemical.csv",
+  "n": 91
+ },
+ {
+  "column": "BindingDB___pKi_RENI_HUMAN_Biochemical.csv",
+  "n": 90
+ },
+ {
+  "column": "BindingDB___pKi_GLP1R_HUMAN_Biochemical.csv",
+  "n": 90
+ },
+ {
+  "column": "BindingDB___pKd_ADRB2_HUMAN_Biochemical.csv",
+  "n": 90
+ },
+ {
+  "column": "BindingDB___pIC50_KITH_HHV1S_Biochemical.csv",
+  "n": 90
+ },
+ {
+  "column": "BindingDB___pIC50_FABH_MYCTU_Biochemical.csv",
+  "n": 90
+ },
+ {
+  "column": "BindingDB___pKi_TMPS6_HUMAN_Biochemical.csv",
+  "n": 89
+ },
+ {
+  "column": "BindingDB___pIC50_RENI_MACFA_Biochemical.csv",
+  "n": 89
+ },
+ {
+  "column": "BindingDB___pIC50_P3C2A_HUMAN_Biochemical.csv",
+  "n": 89
+ },
+ {
+  "column": "BindingDB___pIC50_NRP1_HUMAN_Biochemical.csv",
+  "n": 89
+ },
+ {
+  "column": "BindingDB___pIC50_LMBL1_HUMAN_Biochemical.csv",
+  "n": 89
+ },
+ {
+  "column": "BindingDB___pKi_EST1_RABIT_Biochemical.csv",
+  "n": 88
+ },
+ {
+  "column": "BindingDB___pIC50_KS6A5_HUMAN_Biochemical.csv",
+  "n": 88
+ },
+ {
+  "column": "BindingDB___pKd_MK10_HUMAN_Biochemical.csv",
+  "n": 87
+ },
+ {
+  "column": "BindingDB___pIC50_STK3_HUMAN_Biochemical.csv",
+  "n": 87
+ },
+ {
+  "column": "BindingDB___pKi_HDAC2_HUMAN_Biochemical.csv",
+  "n": 85
+ },
+ {
+  "column": "BindingDB___pKi_CTNB1_HUMAN_Biochemical.csv",
+  "n": 85
+ },
+ {
+  "column": "BindingDB___pKd_ACM3_HUMAN_Biochemical.csv",
+  "n": 85
+ },
+ {
+  "column": "BindingDB___pIC50_KPCZ_RAT_Biochemical.csv",
+  "n": 85
+ },
+ {
+  "column": "BindingDB___pIC50_DHI1_RAT_Biochemical.csv",
+  "n": 85
+ },
+ {
+  "column": "BindingDB___pKi_FABP4_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pKd_EGFR_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pKd_CSF1R_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_NQO1_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_LMBL3_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_KDM4E_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_KCNJ5_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_GRIA1_RAT_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pIC50_EAA3_HUMAN_Biochemical.csv",
+  "n": 84
+ },
+ {
+  "column": "BindingDB___pKd_SHBG_HUMAN_Biochemical.csv",
+  "n": 83
+ },
+ {
+  "column": "BindingDB___pIC50_SAHH_HUMAN_Biochemical.csv",
+  "n": 83
+ },
+ {
+  "column": "BindingDB___pKi_HDAC6_HUMAN_Biochemical.csv",
+  "n": 82
+ },
+ {
+  "column": "BindingDB___pKi_ACE_HUMAN_Biochemical.csv",
+  "n": 82
+ },
+ {
+  "column": "BindingDB___pIC50_P4HTM_HUMAN_Biochemical.csv",
+  "n": 82
+ },
+ {
+  "column": "BindingDB___pIC50_MK13_HUMAN_Biochemical.csv",
+  "n": 82
+ },
+ {
+  "column": "BindingDB___pIC50_GLYC_HUMAN_Biochemical.csv",
+  "n": 82
+ },
+ {
+  "column": "BindingDB___pIC50_PTPRF_HUMAN_Biochemical.csv",
+  "n": 81
+ },
+ {
+  "column": "BindingDB___pIC50_CTNB1_HUMAN_Biochemical.csv",
+  "n": 81
+ },
+ {
+  "column": "BindingDB___pIC50_CP2B1_RAT_Biochemical.csv",
+  "n": 81
+ },
+ {
+  "column": "BindingDB___pIC50_BGAL_BOVIN_Biochemical.csv",
+  "n": 81
+ },
+ {
+  "column": "BindingDB___pKi_SLK_HUMAN_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pKi_PTN5_HUMAN_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pKd_XIAP_HUMAN_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pKd_R1AB_SARS2_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pIC50_MK06_HUMAN_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pIC50_LPAR3_HUMAN_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pIC50_DYR_MOUSE_Biochemical.csv",
+  "n": 80
+ },
+ {
+  "column": "BindingDB___pKd_RXRA_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pKd_ACES_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_MAL12_YEAST_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_ECE1_RAT_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_E2AK2_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_DUS1_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_DOPO_BOVIN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_BAZ2A_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pIC50_ANM3_HUMAN_Biochemical.csv",
+  "n": 79
+ },
+ {
+  "column": "BindingDB___pKd_NTRK1_HUMAN_Biochemical.csv",
+  "n": 78
+ },
+ {
+  "column": "BindingDB___pKd_LEG9_HUMAN_Biochemical.csv",
+  "n": 78
+ },
+ {
+  "column": "BindingDB___pIC50_POL_HV1BR_Biochemical.csv",
+  "n": 78
+ },
+ {
+  "column": "BindingDB___pIC50_CAH12_HUMAN_Biochemical.csv",
+  "n": 78
+ },
+ {
+  "column": "BindingDB___pKi_SAHH_HUMAN_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pKi_NISCH_RAT_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pKi_KLK_PIG_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pKd_P3C2A_HUMAN_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pIC50_MEP1B_HUMAN_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pIC50_DEFM_HUMAN_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pIC50_ABL2_HUMAN_Biochemical.csv",
+  "n": 77
+ },
+ {
+  "column": "BindingDB___pIC50_TF_HUMAN_Biochemical.csv",
+  "n": 76
+ },
+ {
+  "column": "BindingDB___pIC50_FNTB_YEAST_Biochemical.csv",
+  "n": 76
+ },
+ {
+  "column": "BindingDB___pKi_SYUA_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pKi_KISSR_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pKi_GBA1_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pKd_KDM1A_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pKd_ABL1_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pIC50_TLR4_MOUSE_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pIC50_PGTB1_HUMAN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pIC50_AA1R_BOVIN_Biochemical.csv",
+  "n": 75
+ },
+ {
+  "column": "BindingDB___pKi_BLAT_ECOLX_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pIC50_PDK4_HUMAN_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pIC50_NRAM_I75A5_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pIC50_KTHY_MYCTU_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pIC50_KGP_PORG3_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pIC50_CLTR2_HUMAN_Biochemical.csv",
+  "n": 74
+ },
+ {
+  "column": "BindingDB___pKi_R1A_SARS2_Biochemical.csv",
+  "n": 73
+ },
+ {
+  "column": "BindingDB___pKi_OX2R_RAT_Biochemical.csv",
+  "n": 73
+ },
+ {
+  "column": "BindingDB___pIC50_HEPS_HUMAN_Biochemical.csv",
+  "n": 73
+ },
+ {
+  "column": "BindingDB___pIC50_GRK6_HUMAN_Biochemical.csv",
+  "n": 73
+ },
+ {
+  "column": "BindingDB___pIC50_DHSO_HUMAN_Biochemical.csv",
+  "n": 73
+ },
+ {
+  "column": "BindingDB___pKi_KLK5_HUMAN_Biochemical.csv",
+  "n": 72
+ },
+ {
+  "column": "BindingDB___pKd_ADRB1_HUMAN_Biochemical.csv",
+  "n": 72
+ },
+ {
+  "column": "BindingDB___pIC50_CP24A_HUMAN_Biochemical.csv",
+  "n": 71
+ },
+ {
+  "column": "BindingDB___pIC50_ARBK1_BOVIN_Biochemical.csv",
+  "n": 71
+ },
+ {
+  "column": "BindingDB___pKi_HDAC8_HUMAN_Biochemical.csv",
+  "n": 70
+ },
+ {
+  "column": "BindingDB___pIC50_MURA_ECOLI_Biochemical.csv",
+  "n": 70
+ },
+ {
+  "column": "BindingDB___pIC50_MPIP3_HUMAN_Biochemical.csv",
+  "n": 70
+ },
+ {
+  "column": "BindingDB___pIC50_MDR1B_MOUSE_Biochemical.csv",
+  "n": 70
+ },
+ {
+  "column": "BindingDB___pIC50_5NTD_RAT_Biochemical.csv",
+  "n": 70
+ },
+ {
+  "column": "BindingDB___pKi_MK10_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pKi_CATG_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pKd_SC6A3_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_PD2R_MOUSE_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_MURI_HELPJ_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_LCK_MOUSE_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_GLYM_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_GBRA1_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_CAH2_BOVIN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pIC50_ACH10_HUMAN_Biochemical.csv",
+  "n": 69
+ },
+ {
+  "column": "BindingDB___pKi_PNOC_HUMAN_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pKi_MTLR_HUMAN_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pKi_KEAP1_HUMAN_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pIC50_RICI_RICCO_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pIC50_GLR_MOUSE_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pIC50_DXR_MYCTU_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pIC50_DEF_STAAM_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pIC50_DDX3X_HUMAN_Biochemical.csv",
+  "n": 68
+ },
+ {
+  "column": "BindingDB___pKi_CAC1C_RAT_Biochemical.csv",
+  "n": 67
+ },
+ {
+  "column": "BindingDB___pIC50_PAPA1_CARPA_Biochemical.csv",
+  "n": 67
+ },
+ {
+  "column": "BindingDB___pIC50_MTR1B_HUMAN_Biochemical.csv",
+  "n": 67
+ },
+ {
+  "column": "BindingDB___pKi_UREA_CANEN_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pIC50_PMYT1_HUMAN_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pIC50_GCKR_HUMAN_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pIC50_GBA2_HUMAN_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pIC50_FABI_ECOLI_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pIC50_B2LA1_HUMAN_Biochemical.csv",
+  "n": 66
+ },
+ {
+  "column": "BindingDB___pKi_VDR_HUMAN_Biochemical.csv",
+  "n": 65
+ },
+ {
+  "column": "BindingDB___pIC50_NEUR4_HUMAN_Biochemical.csv",
+  "n": 65
+ },
+ {
+  "column": "BindingDB___pIC50_KISSR_HUMAN_Biochemical.csv",
+  "n": 65
+ },
+ {
+  "column": "BindingDB___pIC50_HPPD_HUMAN_Biochemical.csv",
+  "n": 65
+ },
+ {
+  "column": "BindingDB___pIC50_BCAT1_HUMAN_Biochemical.csv",
+  "n": 65
+ },
+ {
+  "column": "BindingDB___pKi_VACHT_RAT_Biochemical.csv",
+  "n": 64
+ },
+ {
+  "column": "BindingDB___pKi_UPAR_HUMAN_Biochemical.csv",
+  "n": 64
+ },
+ {
+  "column": "BindingDB___pIC50_SCN3A_HUMAN_Biochemical.csv",
+  "n": 64
+ },
+ {
+  "column": "BindingDB___pIC50_P2RY1_MELGA_Biochemical.csv",
+  "n": 64
+ },
+ {
+  "column": "BindingDB___pKi_PLK1_HUMAN_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pIC50_PSBA_SPIOL_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CA_MOUSE_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pIC50_NUAK1_HUMAN_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pIC50_ERG1_HUMAN_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pIC50_BLAB_BACFG_Biochemical.csv",
+  "n": 63
+ },
+ {
+  "column": "BindingDB___pKd_LEG7_HUMAN_Biochemical.csv",
+  "n": 62
+ },
+ {
+  "column": "BindingDB___pIC50_MAL32_YEAST_Biochemical.csv",
+  "n": 62
+ },
+ {
+  "column": "BindingDB___pIC50_DRTS_LEIMA_Biochemical.csv",
+  "n": 62
+ },
+ {
+  "column": "BindingDB___pKi_BMP1_HUMAN_Biochemical.csv",
+  "n": 61
+ },
+ {
+  "column": "BindingDB___pIC50_PB1_HUMAN_Biochemical.csv",
+  "n": 61
+ },
+ {
+  "column": "BindingDB___pIC50_KCNT1_HUMAN_Biochemical.csv",
+  "n": 61
+ },
+ {
+  "column": "BindingDB___pIC50_DRTS_PLAFK_Biochemical.csv",
+  "n": 61
+ },
+ {
+  "column": "BindingDB___pKi_PPIA_HUMAN_Biochemical.csv",
+  "n": 60
+ },
+ {
+  "column": "BindingDB___pKi_HGFA_HUMAN_Biochemical.csv",
+  "n": 60
+ },
+ {
+  "column": "BindingDB___pIC50_TRM3_HCMVA_Biochemical.csv",
+  "n": 60
+ },
+ {
+  "column": "BindingDB___pIC50_PA24A_BOVIN_Biochemical.csv",
+  "n": 60
+ },
+ {
+  "column": "BindingDB___pIC50_DNLJ_STAAU_Biochemical.csv",
+  "n": 60
+ },
+ {
+  "column": "BindingDB___pKi_NRAM_I34A1_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pKi_CBPA1_HUMAN_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pIC50_UPAR_HUMAN_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pIC50_SUMO1_HUMAN_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pIC50_SCN9A_MOUSE_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pIC50_GRIK1_HUMAN_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pIC50_CXCR3_MOUSE_Biochemical.csv",
+  "n": 59
+ },
+ {
+  "column": "BindingDB___pKd_S1PR2_HUMAN_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pKd_RARB_HUMAN_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pIC50_TRPC3_HUMAN_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pIC50_POLG_HCVJ4_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pIC50_NDUV1_BOVIN_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pIC50_MURC_ECOLI_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pIC50_CML1_HUMAN_Biochemical.csv",
+  "n": 58
+ },
+ {
+  "column": "BindingDB___pKi_GBRA4_HUMAN_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pKi_B2LA1_HUMAN_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pKd_RARG_HUMAN_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_PDK4_RAT_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_MYB_CHICK_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_HPPD_PIG_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_DRD3_RAT_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_ADA2C_HUMAN_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pIC50_5HT4R_CAVPO_Biochemical.csv",
+  "n": 57
+ },
+ {
+  "column": "BindingDB___pKd_GRB2_HUMAN_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pKd_CSK21_HUMAN_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pIC50_PDE4B_RAT_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pIC50_NPSR1_HUMAN_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pIC50_GSTM2_HUMAN_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pIC50_FGFR4_MOUSE_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pIC50_CGL_HUMAN_Biochemical.csv",
+  "n": 56
+ },
+ {
+  "column": "BindingDB___pKi_TERF2_HUMAN_Biochemical.csv",
+  "n": 55
+ },
+ {
+  "column": "BindingDB___pKi_CAN1_PIG_Biochemical.csv",
+  "n": 55
+ },
+ {
+  "column": "BindingDB___pIC50_BLM_HUMAN_Biochemical.csv",
+  "n": 55
+ },
+ {
+  "column": "BindingDB___pKi_VACHT_TETCF_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pKi_GPR35_HUMAN_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pKi_ACHA2_RAT_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pKd_MET_HUMAN_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pIC50_RPOB_ECOLI_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pIC50_PK3CB_RAT_Biochemical.csv",
+  "n": 54
+ },
+ {
+  "column": "BindingDB___pKd_ACM1_HUMAN_Biochemical.csv",
+  "n": 53
+ },
+ {
+  "column": "BindingDB___pIC50_UT2_RAT_Biochemical.csv",
+  "n": 53
+ },
+ {
+  "column": "BindingDB___pIC50_OXER1_HUMAN_Biochemical.csv",
+  "n": 53
+ },
+ {
+  "column": "BindingDB___pIC50_MBD2_HUMAN_Biochemical.csv",
+  "n": 53
+ },
+ {
+  "column": "BindingDB___pIC50_CCNE1_HUMAN_Biochemical.csv",
+  "n": 53
+ },
+ {
+  "column": "BindingDB___pKi_TGFR1_HUMAN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_PGH2_RAT_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_NR1I3_HUMAN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_IL8_HUMAN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_FUCO_BOVIN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_DNLI1_HUMAN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_CFAB_HUMAN_Biochemical.csv",
+  "n": 52
+ },
+ {
+  "column": "BindingDB___pIC50_LOX5_MOUSE_Biochemical.csv",
+  "n": 51
+ },
+ {
+  "column": "BindingDB___pIC50_AURKA_MOUSE_Biochemical.csv",
+  "n": 51
+ },
+ {
+  "column": "BindingDB___pKi_PYGM_HUMAN_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pKi_PTPA_MYCTU_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pKi_P4K2A_HUMAN_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A1_HUMAN_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pIC50_NRAM_I77AB_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pIC50_FABH_ENTFA_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pIC50_DOPO_RAT_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pIC50_ADRB3_HUMAN_Biochemical.csv",
+  "n": 50
+ },
+ {
+  "column": "BindingDB___pKi_GRIK2_RAT_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pKi_DRTS_LEIMA_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pKd_PK3CB_HUMAN_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pIC50_TYRO_MOUSE_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pIC50_PGH1_BOVIN_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pIC50_MK11_MOUSE_Biochemical.csv",
+  "n": 49
+ },
+ {
+  "column": "BindingDB___pKi_PK3CA_MOUSE_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pKi_NF2L2_HUMAN_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pKi_FABP5_HUMAN_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pKi_BRD2_HUMAN_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_UPP1_MOUSE_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_RIR1_HHV11_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_PTPB_MYCTU_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_FAS_RAT_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_CCR2_MOUSE_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pIC50_CATE_HUMAN_Biochemical.csv",
+  "n": 48
+ },
+ {
+  "column": "BindingDB___pKi_BXA1_CLOBH_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pKd_TBK1_HUMAN_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pKd_M4K4_HUMAN_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pIC50_TRPV6_HUMAN_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pIC50_PANK3_HUMAN_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pIC50_MCL1_MOUSE_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pIC50_EPHB2_HUMAN_Biochemical.csv",
+  "n": 47
+ },
+ {
+  "column": "BindingDB___pKi_PKNB_MYCTU_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKi_LSHR_RAT_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKi_CALCA_HUMAN_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKi_CA2D1_MOUSE_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKd_CATS_HUMAN_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKd_BKRB2_HUMAN_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pIC50_UD2B7_HUMAN_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pIC50_PFKA_TRYBB_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pIC50_IF4A3_HUMAN_Biochemical.csv",
+  "n": 46
+ },
+ {
+  "column": "BindingDB___pKi_PNPH_BOVIN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pKi_CATK_RABIT_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pKi_AAK1_MOUSE_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pKd_KC1D_HUMAN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_SC6A1_MOUSE_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_PI51C_HUMAN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_PDE1A_BOVIN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_NTCP_HUMAN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_I23O2_HUMAN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_FOLH1_RAT_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pIC50_ADCYA_HUMAN_Biochemical.csv",
+  "n": 45
+ },
+ {
+  "column": "BindingDB___pKi_MTNN_ECOLI_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_CELA1_PIG_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_CCR5_MOUSE_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_BGAL_BOVIN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_AMPD3_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_ACES_TETCF_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKd_PTN1_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKd_GLP1R_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_ST14_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_RASH_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_PNMT_BOVIN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_JAK2_MOUSE_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_FADS1_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_EPHB3_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pIC50_BAD_HUMAN_Biochemical.csv",
+  "n": 44
+ },
+ {
+  "column": "BindingDB___pKi_MTR1B_CHICK_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pKd_CAH6_HUMAN_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pIC50_S22A6_HUMAN_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pIC50_KMT5A_HUMAN_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pIC50_KAT6B_HUMAN_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pIC50_CD22_HUMAN_Biochemical.csv",
+  "n": 43
+ },
+ {
+  "column": "BindingDB___pKi_FABI_STAAR_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pKi_C5AR1_HUMAN_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pKi_ACHB2_HUMAN_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pKd_RIOK2_HUMAN_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pIC50_SMS1_HUMAN_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pIC50_P3C2G_HUMAN_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pIC50_MOT1_RAT_Biochemical.csv",
+  "n": 42
+ },
+ {
+  "column": "BindingDB___pKi_V1BR_RAT_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pKi_GRIA1_RAT_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pKi_ALDR_HUMAN_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pIC50_SRC_MOUSE_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pIC50_KITM_HUMAN_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pIC50_I23O2_MOUSE_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pIC50_CYP51A_HUMAN_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pIC50_CDYL2_HUMAN_Biochemical.csv",
+  "n": 41
+ },
+ {
+  "column": "BindingDB___pKi_TTK_HUMAN_Biochemical.csv",
+  "n": 40
+ },
+ {
+  "column": "BindingDB___pKd_ATAD2_HUMAN_Biochemical.csv",
+  "n": 40
+ },
+ {
+  "column": "BindingDB___pIC50_PARC_ECOLI_Biochemical.csv",
+  "n": 40
+ },
+ {
+  "column": "BindingDB___pIC50_MMEL1_HUMAN_Biochemical.csv",
+  "n": 40
+ },
+ {
+  "column": "BindingDB___pKi_Q498M6_RAT_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKi_ILVB_ARATH_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKi_EPHA2_HUMAN_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKi_DYR1_ECOLX_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKi_BLA1_STEMA_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKd_DSBA_ECOLI_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pIC50_RGS8_HUMAN_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pIC50_F16P1_MOUSE_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pIC50_ABL_MLVAB_Biochemical.csv",
+  "n": 39
+ },
+ {
+  "column": "BindingDB___pKi_SEPR_HUMAN_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pKi_KPCG_HUMAN_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pKi_AMPL_PIG_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pKi_ACE_RAT_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pKd_TEC_HUMAN_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pIC50_CYP26B_HUMAN_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pIC50_ALKB3_HUMAN_Biochemical.csv",
+  "n": 38
+ },
+ {
+  "column": "BindingDB___pKi_THRB_RAT_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_PF2R_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_PCSK9_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_NQO2_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_LCK_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_HDAC4_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_AF9_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKd_HDAC8_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_S28A2_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_PTN9_HUMAN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_PGFRB_RAT_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_PFKA_TRYCC_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_MC4R_MOUSE_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_AROC_STRPN_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pIC50_ACM1_MOUSE_Biochemical.csv",
+  "n": 37
+ },
+ {
+  "column": "BindingDB___pKi_V2R_PIG_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pKd_STAT3_MOUSE_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pKd_JAK1_HUMAN_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pKd_BRD3_HUMAN_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pIC50_SQHC_ALIAD_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pIC50_MTP_BOVIN_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pIC50_GLP1R_RAT_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pIC50_BLA2_BACCE_Biochemical.csv",
+  "n": 36
+ },
+ {
+  "column": "BindingDB___pKi_GRM1_HUMAN_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pKi_ENL_HUMAN_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pKi_DLG4_HUMAN_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pIC50_MDHM_PIG_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pIC50_LOX15_RAT_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pIC50_CTRL_HUMAN_Biochemical.csv",
+  "n": 35
+ },
+ {
+  "column": "BindingDB___pKi_RAB2A_CANLF_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKi_FYN_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKi_CRFR2_MOUSE_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKd_PI4KB_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKd_FABP4_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKd_CHKA_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_SHC1_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_S10A9_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_PDE6D_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_FGF2_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_DAPK1_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_CRFR2_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pIC50_ACHE_HUMAN_Biochemical.csv",
+  "n": 34
+ },
+ {
+  "column": "BindingDB___pKi_NTR2_RAT_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKi_NADK_HUMAN_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKi_KAD2_RAT_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKi_CAH2_BOVIN_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKd_LPXC_PSEAE_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKd_IL2_HUMAN_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_TRYP_PIG_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_R1AB_CVHOC_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_MBTD1_HUMAN_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_IGF1R_MOUSE_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_DPO1_THEAQ_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pIC50_DEF_STAAU_Biochemical.csv",
+  "n": 33
+ },
+ {
+  "column": "BindingDB___pKi_XDH_BOVIN_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pKi_ACE_RABIT_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pKd_FYV1_HUMAN_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pIC50_VACHT_TETCF_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pIC50_SSR1_RAT_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pIC50_RARA_HUMAN_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pIC50_ESR2_RAT_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pIC50_5HT1A_MOUSE_Biochemical.csv",
+  "n": 32
+ },
+ {
+  "column": "BindingDB___pKi_KCNN2_RAT_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pKi_IMDH_ECOLI_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pKi_ATM_HUMAN_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_TRPM2_HUMAN_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_S6A12_RAT_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_NK2R_MESAU_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_MYC_HUMAN_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_MSHR_MOUSE_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pIC50_ELOV1_HUMAN_Biochemical.csv",
+  "n": 31
+ },
+ {
+  "column": "BindingDB___pKi_PA_I34A1_Biochemical.csv",
+  "n": 30
+ },
+ {
+  "column": "BindingDB___pIC50_XCT_HUMAN_Biochemical.csv",
+  "n": 30
+ },
+ {
+  "column": "BindingDB___pIC50_SPIKE_SARS2_Biochemical.csv",
+  "n": 30
+ },
+ {
+  "column": "BindingDB___pIC50_MSHC_MYCTU_Biochemical.csv",
+  "n": 30
+ },
+ {
+  "column": "BindingDB___pIC50_HSP82_YEAST_Biochemical.csv",
+  "n": 30
+ }
+]

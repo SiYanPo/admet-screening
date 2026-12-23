@@ -1,0 +1,53 @@
+{
+  "results": {
+    "tdc_pgp_substrate": {
+      "n": 115,
+      "status": "ok",
+      "spearman": 0.086,
+      "topk_jaccard": 0.098,
+      "overlap": 5,
+      "k_top": 28,
+      "variance_nonzero": 114,
+      "median_variance": 0.24,
+      "distance_spread": 0.2609,
+      "distance_verdict": "no_common_mode"
+    },
+    "tdc_caco2_permeability": {
+      "n": 49,
+      "status": "ok",
+      "spearman": -0.0737,
+      "topk_jaccard": 0.1429,
+      "overlap": 3,
+      "k_top": 12,
+      "variance_nonzero": 48,
+      "median_variance": 0.21,
+      "distance_spread": 0.4667,
+      "distance_verdict": "common_mode_detected"
+    },
+    "tdc_bioavailability": {
+      "n": 70,
+      "status": "ok",
+      "spearman": 0.2668,
+      "topk_jaccard": 0.0303,
+      "overlap": 1,
+      "k_top": 17,
+      "variance_nonzero": 0,
+      "median_variance": 0.0,
+      "distance_spread": 0.0,
+      "distance_verdict": "no_common_mode"
+    },
+    "hERG": {
+      "n": 959,
+      "status": "ok",
+      "spearman": 0.2778,
+      "topk_jaccard": 0.2163,
+      "overlap": 85,
+      "k_top": 239,
+      "variance_nonzero": 830,
+      "median_variance": 0.21,
+      "distance_spread": 0.2656,
+      "distance_verdict": "no_common_mode"
+    }
+  },
+  "note": "k=10 leave-one-out on TDC endpoints (names→SMILES via PubChem) and hERG holdout with real y labels. Spearman/Jaccard now measured across 4 endpoints to test whether decoupling is endpoint-specific."
+}
