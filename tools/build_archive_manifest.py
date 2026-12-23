@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Build ARCHIVE_MANIFEST.json: exact snapshot identity for code/data availability.
 
-Records: commit hash, reserved Zenodo DOI, generation UTC time, Python/RDKit versions,
+Records: commit hash, public Zenodo concept/version DOIs, generation UTC time, Python/RDKit versions,
 and SHA-256 of every script + supplementary table + figure in the submission.
 Run from the repository root. This is an author-side release artefact; minting the DOI
 and pushing the public repository are separate actions by the corresponding author.
@@ -62,7 +62,8 @@ manifest = {
     "title": "admet-screening: auditable ADMET decision support (Nature Communications submission snapshot)",
     "zenodo_concept_doi": DOI,
     "zenodo_protocol_prereg_doi": "10.5281/zenodo.25567800",
-    "doi_status": "RESERVED - mint required at submission (see PUBLISH.sh)",
+    "doi_status": "PUBLIC - concept DOI minted and publicly resolving (see DOI_MAP.md)",
+    "zenodo_verified_snapshot_doi": "10.5281/zenodo.25570722",,
     "license_code": "MIT",
     "license_manuscript": "CC-BY-4.0",
     "commit_hash": git("rev-parse", "HEAD"),

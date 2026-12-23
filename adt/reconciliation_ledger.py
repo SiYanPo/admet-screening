@@ -76,7 +76,7 @@ def cstar_by_endpoint(per_run):
 
 
 
-DOCX_DEFAULT = "D:/WorkBuddy/\u672c\u5730\u6587\u4ef6/2026-11-22-01-17-12/ADMET_NC_\u5168\u7a3f_v37_2026-12-19.docx"
+DOCX_DEFAULT = 'D:/WorkBuddy/本地文件/2026-11-22-01-17-12\ADMET_NC_全稿_v38_2026-12-24.docx'
 TABLE1_DEFAULT = "D:/WorkBuddy/\u672c\u5730\u6587\u4ef6/2026-11-22-01-17-12/NC\u6295\u7a3f\u5305_2026-12-12/03_\u8865\u5145\u6750\u6599/SourceData/Table1_source_data.csv"
 
 def docx_text(path=DOCX_DEFAULT):

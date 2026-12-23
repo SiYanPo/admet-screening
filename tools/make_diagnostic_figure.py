@@ -39,8 +39,9 @@ for r in het:
     ax1.plot(xs, ys, "-o", ms=2.4, lw=0.9, color=COLS[nm], label=NICE[nm])
 
 ax1.set_xticks(range(len(het[0]["settings"])))
-ax1.set_xticklabels([s["label"] for s in het[0]["settings"]], rotation=45, ha="right",
-                    fontsize=7)
+short_labels = [s["label"].replace("mol+", "").replace("/unc+", "/") for s in het[0]["settings"]]
+ax1.set_xticklabels(short_labels, rotation=0, ha="center", fontsize=7)
+ax1.set_xlabel("Cost weights (molecular / uncertainty)", fontsize=7.5)
 ax1.set_ylabel("R² of Δu(c) on the active interval")
 ax1.set_ylim(0.90, 1.005)
 ax1.axhline(0.99, color=OI["grey"], lw=0.5, ls=":")

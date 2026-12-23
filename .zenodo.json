@@ -1,6 +1,6 @@
 {
   "title": "admet-screening: Pricing evidence admission in multi-view ADMET ensembles",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -12,12 +12,13 @@
       "affiliation": "Henan University of Traditional Chinese Medicine"
     }
   ],
-  "description": "<p>Lean packaging release (v1.0.1, same code and results as v1.0.0 with non-essential repository binary caches removed so reviewers download a compact archive). Complete reproduction archive for the Nature Communications submission <em>Pricing evidence admission in multi-view ADMET ensembles</em> (Yanpo Si, ORCID 0009-0004-6564-4760). Includes the manuscript, supplementary tables and notes, SourceData, figures, Reporting Summary, review and reference audits, Python analysis code, and sealed C1 preregistration artefacts. Concept DOI 10.5281/zenodo.24550753; pre-execution C1 protocol archive DOI 10.5281/zenodo.25567800.</p>",
+  "description": "<p>Complete reproduction package for <em>Pricing evidence admission in multi-view ADMET ensembles</em> (Yanpo Si, ORCID 0009-0004-6564-4760). Includes manuscript, SourceData, 52 supplementary tables, 6 notes, Supplementary Fig. S2 per-compound cost decision map, and the pre-registered C1 confirmatory protocol and results (S7a Outcome D, S7b Outcome B; protocol DOI 10.5281/zenodo.25567800). Public concept DOI: 10.5281/zenodo.24550753.</p>",
   "keywords": [
     "ADMET",
     "selective prediction",
     "critical deferral price",
-    "preregistration",
-    "multi-view ensemble"
-  ]
+    "source admission",
+    "preregistration"
+  ],
+  "notes": "Creators list is set to the contributor group at deposit time; replace with individual names and ORCIDs on the Zenodo record before publishing the DOI, then mirror the change in CITATION.cff."
 }

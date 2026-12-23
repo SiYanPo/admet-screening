@@ -69,7 +69,7 @@ def main():
     n_tab = len(set(re.findall(r"Table\s*(\d)", dt.split("Table legends")[0])))
 
     # 占位符扫描
-    placeholder_pat = re.compile(r"\[[^\]]{2,40}\]|TODO|TBD|XXX|recomputed|占位")
+    placeholder_pat = re.compile(r"\[[^\]]{2,40}\]|TODO|TBD|XXX|TO_BE_SUPPLIED|PENDING_PLACEHOLDER|recomputed|占位")
     raw = sorted(set(placeholder_pat.findall(dt)))
     hits = [h for h in raw
             if not re.fullmatch(r"\[\s*[−\-]?\d+(\.\d+)?([,\s]+[−\-]?\d+(\.\d+)?)*\s*\]", h)]

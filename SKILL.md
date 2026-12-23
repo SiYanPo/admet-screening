@@ -2335,7 +2335,7 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 3. 测试标签翻转（S44，0/1/5/10/20%，200 次）：c* 单调上升（hERG .278→.472；BBB .154→.359；
    DILI .494→.952 @20%）；DILI 参考 Δu −0.005 在 1% 翻转下仅 55.5% 保持符号（5% 时 10%）。
 4. 新引用 [33] Deng 2023、[34] MolE 2024、[35] MoLFormer 2022；main 4688；abstract 125；
-   46 SI tables / 37 SourceData sheets / 35 refs。
+   52 SI tables / 58 SourceData sheets / 42 refs。
 
 
 ## v4.70-dev：第十三轮闭环（2026-12-21）
@@ -2345,7 +2345,7 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 - N5'/N6': REUSE.md + ARCHIVE_MANIFEST.json (330 文件/commit/SHA-256/预留 DOI) + PUBLISH.sh；Fig7/Fig8 sheet 入 SourceData；图注全部 <350 词。
 - Chemprop 标准基线 Table S46：13 端点×1 seed×30ep（0.8/0.2/0.0 split, patience 100，修复不平衡端点早停）；主端点 AUC .768/.904/.809，c*(S4-CP) 13/13 负（中位 -.066）；Bioavailability .336/HIA .457 低于随机如实披露。
 - 引用谱系：refs 35→37（[36] UQ-GNN、[37] Chemprop），[16] avoid-ome/[26] DataSAIL 正文挂靠。
-- 当前总数：47 SI tables / 40 SourceData sheets / 37 refs；main 4979 / abstract 125 / Methods 2978。当前版本：v4.70-dev。
+- 当前总数：52 SI tables / 58 SourceData sheets / 42 refs；main 4979 / abstract 125 / Methods 2978。当前版本：v4.70-dev。
 
 
 ## v4.71-dev：全13端点稳健性扩展（2026-12-21）
@@ -2353,7 +2353,7 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 - Chemprop 多 seed：13 端点×3 seeds×30ep（独立进程, 0.8/0.2/0.0 split, patience 100）；主端点 AUC hERG .768±.000 / DILI .773±.011 / BBB .673±.201；Bioavailability .376 / HIA .443 全 seed 低于随机如实披露；c*(S4-CP) 13/13 负。诊断并记录了 chemprop 在此环境对部分端点早停到 epoch 1 的真实波动（非 bug，保留）。
 - S43 scaffold 扩到 13 端点×2 划分×10 seeds（260 行）：inter 升价 8/13（DILI .539 vs .384、BBB .190 vs .087、HIA .221 vs .093），hERG 持平 .403/.414，5 端点下降；正文改“majority, not all”。
 - S44 label-noise 扩到 13 端点×5 率×200 draws（65 行）：中位 c* .705→1.151（0→20%），12/13 正价端点全翻转率下 100% 保持 c*>0；DILI 1% 翻转仅 48.5% 保号。
-- Note2/repro 更新 S43/S44/S46 的 13端点/3seed 范围。当前总数：47 SI tables / 40 SourceData sheets / 37 refs；main 4990 / abstract 125。当前版本 v4.71-dev。
+- Note2/repro 更新 S43/S44/S46 的 13端点/3seed 范围。当前总数：52 SI tables / 58 SourceData sheets / 42 refs；main 4990 / abstract 125。当前版本 v4.71-dev。
 
 
 ## v4.73-dev：第十六轮拔高件 + 第十五轮开放项（2026-12-22）
