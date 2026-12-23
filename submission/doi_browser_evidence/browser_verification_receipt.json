@@ -1,0 +1,44 @@
+{
+ "verified_at_utc": "2026-12-23T17:20:49.161147+00:00",
+ "method": "Real Chromium/Edge browser via Playwright channel=msedge; system proxy bypassed; zenodo.org host-resolver-rules -> 188.185.51.60 (direct CERN IP, no DNS/proxy failure); https://doi.org URLs navigated directly (doi.org resolved via normal network).",
+ "note_http_1": "doi_handle_response_code == 1 in Handle System API means responseCode=1 (Success: handle found and resolvable), NOT HTTP status 1.",
+ "results": [
+  {
+   "target_url": "https://doi.org/10.5281/zenodo.25570722",
+   "tag": "final_version_25570722",
+   "final_url": "https://zenodo.org/records/25570722",
+   "http_status": 200,
+   "title": "admet-screening: Pricing evidence admission in multi-view ADMET ensembles | Zenodo",
+   "body_snippet": "Skip to main Communities My dashboard Log in Sign up Info: Zenodo’s user support line is staffed on regular business days between Dec 23 and Jan 5. Response times may be slightly longer than normal. Published December 23, 2026 | Version 1.0.1 Software Open admet-screening: Pricing evidence admission in multi-view ADMET ensembles Authors/Creators Si, Yanpo1 Show affiliations Description Lean packaging release (v1.0.1, same code and results as v1.0.0 with non-essential repository binary caches removed so reviewers download a compact archive). Complete reproduction archive for the Nature Communic",
+   "page_timestamp_local": "2026-12-24T01:20:09.581860+08:00",
+   "page_timestamp_utc": "2026-12-23T17:20:09.581860+00:00",
+   "screenshot_stamped": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\final_version_25570722_stamped.png",
+   "screenshot_raw": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\final_version_25570722_raw.png"
+  },
+  {
+   "target_url": "https://doi.org/10.5281/zenodo.24550753",
+   "tag": "concept_24550753",
+   "final_url": "https://zenodo.org/records/25570722",
+   "http_status": 200,
+   "title": "admet-screening: Pricing evidence admission in multi-view ADMET ensembles | Zenodo",
+   "body_snippet": "Skip to main Communities My dashboard Log in Sign up Info: Zenodo’s user support line is staffed on regular business days between Dec 23 and Jan 5. Response times may be slightly longer than normal. Published December 23, 2026 | Version 1.0.1 Software Open admet-screening: Pricing evidence admission in multi-view ADMET ensembles Authors/Creators Si, Yanpo1 Show affiliations Description Lean packaging release (v1.0.1, same code and results as v1.0.0 with non-essential repository binary caches removed so reviewers download a compact archive). Complete reproduction archive for the Nature Communic",
+   "page_timestamp_local": "2026-12-24T01:20:46.881531+08:00",
+   "page_timestamp_utc": "2026-12-23T17:20:46.881531+00:00",
+   "screenshot_stamped": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\concept_24550753_stamped.png",
+   "screenshot_raw": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\concept_24550753_raw.png"
+  },
+  {
+   "target_url": "https://doi.org/10.5281/zenodo.25567800",
+   "tag": "protocol_25567800",
+   "initial_status": 403,
+   "http_status": 200,
+   "final_url": "https://zenodo.org/records/25567800",
+   "title": "admet-screening: Pricing evidence admission in multi-view ADMET ensembles | Zenodo",
+   "body_snippet": "Skip to main Communities My dashboard Log in Sign up Info: Zenodo’s user support line is staffed on regular business days between Dec 23 and Jan 5. Response times may be slightly longer than normal. There is a newer version of the record available. Published December 23, 2026 | Version 1.0.0-rc1 Software Open admet-screening: Pricing evidence admission in multi-view ADMET ensembles Authors/Creators Si, Yanpo1 Show affiliations Description Code, sealed protocols and reproducibility artefacts accompanying the manuscript Pricing evidence admission in multi-view ADMET ensembles (Nature Communicati",
+   "page_timestamp_utc": "2026-12-23T17:22:13.184838+00:00",
+   "screenshot_stamped": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\protocol_25567800_stamped.png",
+   "screenshot_raw": "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC_SUBMISSION_READY/doi_browser_evidence\\protocol_25567800_raw_v2.png"
+  }
+ ],
+ "reverified_at_utc": "2026-12-23T17:22:15.413529+00:00"
+}
