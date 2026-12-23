@@ -1,9 +1,0 @@
-{
- "n_pretrain": 8000,
- "targets": 256,
- "auc_pretrained": 0.6694,
- "auc_raw_radius1": 0.756,
- "delta": -0.0866,
- "scope": "proof-of-concept, NOT 842M scale; 7.7GB RAM / no GPU",
- "pretrain_seconds": 18.8
-}

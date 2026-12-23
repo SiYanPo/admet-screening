@@ -52,16 +52,5 @@
     "该镜像是本地构建，未推送到公共注册表，因此没有 registry RepoDigest；上面记录的 image_id 是内容寻址的本地 digest。",
     "第三方核对方式：用本文件的 Dockerfile + base digest + requirements.lock 重建，`docker image inspect` 比较 config digest 与层哈希（pip wheel 来自同一镜像源时逐层一致）。",
     "镜像只覆盖运行期 python/rdkit/pandas 栈，不含 Java/BioTransformer 与外部 REST 服务，后者不可容器化的部分仍由 SKILL.md 的降级声明覆盖。"
-  ],
-  "current": {
-    "tag": "admet-screening:2026.12.01",
-    "repo_digest": "admet-screening@sha256:6f3248100c1d7a3a9ae629c6a00bec8e22d0d173a2fd1d67d6b551f01ad259c4",
-    "built_at": "2026-12-01T12:39:34.159595",
-    "note": "rebuilt 2026-12-01; contains all five new commands (import-external, met-risk, joint-action, md-axes, input-reliability). Old 'build' block below is historical (2026-11-23).",
-    "blind_audit": "PARTIAL: S1/S2/S2b/S2c PASS; reproduce.sh and tests are host-side by design"
-  },
-  "not_synced": [
-    "reproduce.sh (host-side command, not copied by Dockerfile.repro)",
-    "tests/ (host-side test suite, not copied by Dockerfile.repro)"
   ]
 }

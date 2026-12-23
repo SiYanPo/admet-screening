@@ -1,9 +1,0 @@
-cff-version: 1.2.0
-title: Source-level evidence admission in multi-source ADMET prediction
-version: v1.0.0-rc1
-date-released: 2026-12-12
-license: MIT
-type: software
-authors:
-  - family-names: "[Author 1]"
-  - family-names: "[Author 2]"

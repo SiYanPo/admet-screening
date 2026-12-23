@@ -1,1 +1,0 @@
-{"endpoint": "hERG", "seed": 2, "epoch": 19, "n_test": 132, "auc": 0.7686, "acc": 0.803, "c_star_S4_vs_CP": -0.0185, "c_star_S4_vs_S1": 0.2778}

@@ -1,7 +1,0 @@
-{
-  "n_eval": 959,
-  "spearman": -0.1098,
-  "topk_overlap": "8/96",
-  "jaccard": 0.0435,
-  "note": "proxy_only: reference set labels all zero"
-}

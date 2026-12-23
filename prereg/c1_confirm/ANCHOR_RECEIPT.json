@@ -1,0 +1,22 @@
+{
+ "protocol_id": "C1-CONF-TOX14-20261223-v1",
+ "protocol_sha256": "5eeb1e54696bb2dba406ba29222de89453a816c90da03a0f5cc892b0fc897365",
+ "script_sha256": "52e8a9011c559539838e1e6ec14dd8718e5185b3c083ed50f8e2c07dbd0a4b54",
+ "public_raw_bytes_verified": true,
+ "zenodo_protocol_doi": "10.5281/zenodo.25567800",
+ "zenodo_protocol_doi_verified": true,
+ "zenodo_record_id": 25567800,
+ "zenodo_record_url": "https://zenodo.org/records/25567800",
+ "zenodo_record_created_utc": "2026-12-23T13:17:36.252974+00:00",
+ "zenodo_api_verified_state": "done/submitted/open; html curl bot-WAF status 403 informational only",
+ "doi_handle_response_code": 1,
+ "rfc3161_token_file": "C:/Users/huawei/.workbuddy/skills/admet-screening/prereg/c1_confirm/tsa/c1_protocol.tsr",
+ "rfc3161_serial": "0x0B12A148",
+ "rfc3161_time_utc": "2026-12-23T12:24:03.641Z",
+ "rfc3161_openssl_verify": "Verification: OK",
+ "github_commit": "eb685e9a9cb700445d08465c1722cbcfd1ebe32d",
+ "github_tag": "v1.0.0-rc1",
+ "github_release_url": "https://github.com/SiYanPo/admet-screening/releases/tag/v1.0.0-rc1",
+ "preregistered_before_any_confirmatory_run": true,
+ "restart_log": []
+}

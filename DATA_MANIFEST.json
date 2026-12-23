@@ -191,39 +191,5 @@
       "core": "yes"
     }
   ],
-  "note": "1.2 GB OneADMET SI 的许可/下载需人工过 Cloudflare 验证；本 manifest 校验本地文件 SHA256，不承诺公开镜像可获得性。 | license_constraints added 2026-11-30 for reproducibility boundary declaration",
-  "license_constraints": [
-    {
-      "source": "XenoSite SOR (AMD-derived)",
-      "constraint": "AMD licence forbids redistribution of molecule structures",
-      "public": "registry numbers + binary GSH-reactivity labels only; no SMILES",
-      "unexecutable_validation": "structural-alert recall/precision audit",
-      "consequence": "related conclusions limited to internal consistency",
-      "reference": "PMC5871349 / PMC4999971"
-    },
-    {
-      "source": "SwissADME",
-      "constraint": "no public API; web terms permit CSV export only",
-      "public": "user-exported CSV",
-      "unexecutable_validation": "automated crawling",
-      "consequence": "import-external entry only",
-      "reference": "https://www.swissadme.ch/faq.php"
-    },
-    {
-      "source": "pkCSM",
-      "constraint": "no public API; export-only workflow",
-      "public": "web-exported CSV",
-      "unexecutable_validation": "automated crawling",
-      "consequence": "import-external entry only; source-health probes reachability",
-      "reference": "https://biosig.lab.uq.edu.au/pkcsm/"
-    },
-    {
-      "source": "ChEMBL",
-      "constraint": "public with attribution; API rate limits",
-      "public": "yes",
-      "unexecutable_validation": "none",
-      "consequence": "adapter available; respect min_interval",
-      "reference": "https://www.ebi.ac.uk/chembl/"
-    }
-  ]
+  "note": "1.2 GB OneADMET SI 的许可/下载需人工过 Cloudflare 验证；本 manifest 校验本地文件 SHA256，不承诺公开镜像可获得性。"
 }

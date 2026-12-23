@@ -1,1 +1,0 @@
-{"endpoint": "Bioavailability_MA", "seed": 2, "epoch": 1, "n_test": 128, "auc": 0.3824, "acc": 0.7578, "c_star_S4_vs_CP": -0.6452, "c_star_S4_vs_S1": -0.1129}

@@ -1,1 +1,0 @@
-{"endpoint": "CYP2C9_Veith", "seed": 1, "epoch": 1, "n_test": 2419, "auc": 0.7589, "acc": 0.68, "c_star_S4_vs_CP": -0.0365, "c_star_S4_vs_S1": 0.9564}

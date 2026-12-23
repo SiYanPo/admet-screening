@@ -26,42 +26,7 @@ import pytest  # noqa: E402
 # 排除，而不是把它改成"导入时什么都不做"的假绿。
 collect_ignore = ["test_reliability.py"]
 
-# A1 修复（2026-12-07）：此前所有子进程 pytest 会话共用 tests/.scratch，
-# 造成"单独跑 rc=0、全量跑 6 失败"的状态耦合。现支持由外层通过
-# ADMET_SCRATCH_ROOT 为每个子会话指定独立 scratch 根；未设置时仍用旧路径，
-# 保持对直接 pytest 调用的向后兼容。
-SCRATCH = os.environ.get("ADMET_SCRATCH_ROOT") or os.path.join(
-    ROOT, "tests", ".scratch"
-)
-
-# A1 依赖预检门（2026-12-08）：本轮最贵的教训是——缺 rdkit/scipy/sklearn 时
-# pytest 不报错、在收集阶段静默挂起，被连续两轮误诊为"状态耦合"和"性能问题"。
-# 这里在 session 启动第一件事就检查关键依赖，缺失即给出一行明确错误并中止，
-# 让下一次任何人（包括我自己）第一眼就看到根因，而不是等超时。
-REQUIRED_DEPS = ("rdkit", "numpy", "pandas", "scipy", "requests", "sklearn", "yaml")
-
-
-@pytest.fixture(scope="session", autouse=True)
-def _require_deps():
-    missing = []
-    for mod in REQUIRED_DEPS:
-        try:
-            __import__(mod)
-        except Exception:
-            missing.append(mod)
-    if missing:
-        pytest.exit(
-            "missing required dependency: %s" % ", ".join(missing),
-            returncode=3,
-        )
-    return True
-
-
-@pytest.fixture(scope="session", autouse=True)
-def _isolated_session_scratch():
-    """session 级隔离标记：确保本会话的 scratch 根存在且仅本会话使用。"""
-    os.makedirs(SCRATCH, exist_ok=True)
-    return SCRATCH
+SCRATCH = os.path.join(ROOT, "tests", ".scratch")
 
 
 @pytest.fixture

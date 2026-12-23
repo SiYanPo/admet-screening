@@ -1,6 +1,0 @@
-﻿strategy,coverage,n_decided,risk_decided,n_errors
-S1_naive_majority,1.0,60,0.4167,25
-S2_ad_guard,0.4,24,0.4167,10
-S3_calibrated_conformal,0.6333,38,0.2632,10
-S4_full_admission,0.1333,8,0.0,0
-S5_uncalibrated_conf,0.55,33,0.2727,9

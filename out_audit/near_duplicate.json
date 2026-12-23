@@ -1,6 +1,0 @@
-{
-  "n_near_duplicates": 22,
-  "top10_overlap": "8/10",
-  "jaccard": 0.6667,
-  "note": "synthetic top-k proxy using SMILES length"
-}
