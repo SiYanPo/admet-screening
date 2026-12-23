@@ -1,16 +1,16 @@
 {
  "updated": "2026-12-23",
  "manuscript_file": "ADMET_NC_全稿_v37_2026-12-19.docx",
- "main_text_words": 4975,
- "abstract_words": 149,
+ "main_text_words": 4988,
+ "abstract_words": 148,
  "display_items": 10,
  "main_figures": 8,
  "main_tables": 2,
  "suppl_figures": 1,
- "si_tables": 51,
+ "si_tables": 52,
  "si_notes": 6,
- "sourcedata_sheets": 53,
+ "sourcedata_sheets": 55,
  "refs": 42,
- "status_line": "ADMET_NC v37 (audit 2026-12-23): main text 4975 (Intro+Results+Discussion) / <=5000, abstract 149 / <=150, display 10 (8 fig + 2 tab), Supplementary Fig S1, 51 SI tables, 6 notes, 53 SourceData sheets, 42 refs.",
- "manuscript_sha256": "b8e61a5fe2324352f4d1f62744817cdec922a576a64d2013124eff0bfa878604"
+ "status_line": "ADMET_NC v37 (audit 2026-12-23): main text 4988 (Intro+Results+Discussion) / <=5000, abstract 148 / <=150, display 10 (8 fig + 2 tab), Supplementary Fig S1, 52 SI tables, 6 notes, 55 SourceData sheets, 42 refs.",
+ "manuscript_sha256": "1ac538747d039c75be98b871604a35af13d478366729bdc223f7a5416fba86ad"
 }

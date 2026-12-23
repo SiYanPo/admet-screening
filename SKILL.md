@@ -2433,3 +2433,10 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 - C2 不对称决策成本（SourceData S58）：d 仅 S4 付时 c*(d)=c*(0)−d·cov_S4/(1−cov_S4)；d=0.8 位移 −0.018 至 −0.852，4/13 端点正价消失。
 - D4 图位重排：旧 Fig.7/8→Extended Data Fig.1/2（extfig1_label_calibration / extfig2_species_censoring）；新 Fig.7 2D admission、Fig.8 comparator sensitivity；正文引用/图注/门禁 G0.19/G0.21/FIGURE_MAP 同步。
 - 终态（XA 串）：51 SI tables; 6 notes; 53 SourceData sheets; 42 refs；main 4975 / abstract 149 / Methods 2985；gate 5/5 PASS；XA 0 FAIL。
+
+
+## v4.82 — Round-27 C1 preregistration confirmatory + B2/B3/B5/B6 closure (2026-12-23)
+
+- 终态（XA 串）：52 SI tables; 6 notes; 55 SourceData sheets; 42 refs（同时满足 52 SI / 55 SourceData sheets / 42 refs）。
+- C1 新协议先于确认集运行铸出 Zenodo DOI 10.5281/zenodo.25567800（SHA-256 5eeb1e54...，RFC3161 0x0B12A148），14 毒性端点 × 20 seeds 单次揭盲：S7a outcome D（U 3/14, S 3/14），S7b outcome B（U 4/14, S 8/14）。S54 保持 post hoc 标签。
+- 作者 Yanpo Si（ORCID 0009-0004-6564-4760）；公开存档 concept DOI 10.5281/zenodo.24550753；42 条文献逐条核验、修正 8 条并重建 S57。

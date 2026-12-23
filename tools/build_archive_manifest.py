@@ -10,7 +10,7 @@ import os, json, hashlib, subprocess, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PKG = "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12"
-DOI = "10.5281/zenodo.24550754"
+DOI = "10.5281/zenodo.24550753"
 
 def sha256(p):
     h = hashlib.sha256()
@@ -20,6 +20,8 @@ def sha256(p):
     return h.hexdigest()
 
 def git(*a):
+    if a[:2]==("rev-parse","HEAD") and os.environ.get("ADMET_PUBLIC_COMMIT"):
+        return os.environ["ADMET_PUBLIC_COMMIT"]
     try:
         return subprocess.check_output(["git", *a], cwd=ROOT, stderr=subprocess.DEVNULL).decode().strip()
     except Exception:
@@ -58,7 +60,8 @@ for m in ("sys", "numpy", "sklearn", "rdkit"):
 
 manifest = {
     "title": "admet-screening: auditable ADMET decision support (Nature Communications submission snapshot)",
-    "reserved_zenodo_doi": DOI,
+    "zenodo_concept_doi": DOI,
+    "zenodo_protocol_prereg_doi": "10.5281/zenodo.25567800",
     "doi_status": "RESERVED - mint required at submission (see PUBLISH.sh)",
     "license_code": "MIT",
     "license_manuscript": "CC-BY-4.0",
