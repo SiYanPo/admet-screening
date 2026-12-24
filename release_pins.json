@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "manuscript_version": "v39",
+  "manuscript_filename": "ADMET_NC_全稿_v39_2026-12-25.docx",
+  "manuscript_date": "2026-12-25",
+  "markdown_source": "NC_全稿草稿_v1_2026-12-12.md",
+  "github_repo_url": "https://github.com/SiYanPo/admet-screening",
+  "github_tag": "v1.0.3",
+  "zenodo_concept_doi": "10.5281/zenodo.24550753",
+  "zenodo_protocol_doi": "10.5281/zenodo.25567800",
+  "historical_version_dois_not_for_current": [
+    "10.5281/zenodo.25570722",
+    "10.5281/zenodo.25570409",
+    "10.5281/zenodo.24550754"
+  ],
+  "host_execution_env": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "rdkit": "2026.09.2"
+  },
+  "container_lock_env": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.0",
+    "rdkit": "2026.09.1",
+    "scikit-learn": "1.9.1"
+  },
+  "word_budget_policy": {
+    "authority_main_text": "Empirical NC pure-computational Article envelope: 13 downloaded pure-computational NC Articles have Intro+Results+Discussion prose range 3,843-8,509 (median 5,509, mean 5,743), 8/13 above the 5,000-word \"ideal\" on nature.com/ncomms/submit/article; NC ncomms-formatting-instructions.pdf / official Word template state 6,000, and NC states initial submissions are format/length-flexible. This project targets 6,200-7,100 alpha-word main text (comparable to Chen UQ-GNN 6,217, ActivityCliff 6,697, von Borries 6,952) while strictly enforcing Abstract<=150, Methods<=3,000, each figure legend<=350, display<=10, refs<=70.",
+    "main_text_wc_cap": 7200,
+    "methods_wc_cap": 3000,
+    "abstract_wc_cap": 150,
+    "figure_legend_wc_cap": 350,
+    "display_items_cap": 10,
+    "refs_guide_cap": 70,
+    "total_docx_words_whitespace_target_range": [
+      14300,
+      15700
+    ],
+    "main_text_wc_target_range": [
+      6200,
+      7100
+    ]
+  },
+  "funding_statement_source": "manuscript paragraph beginning 'Funding.' (RS and online form must derive from it)",
+  "release_commit": "8587c706dacf811bcfca1cc21f96a1873ee2c2ef",
+  "zenodo_receipt_file": "../NC_SUBMISSION_READY/release_receipt.json"
+}

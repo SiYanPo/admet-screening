@@ -2440,3 +2440,12 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 - 终态（XA 串）：52 SI tables; 6 notes; 55 SourceData sheets; 42 refs（同时满足 52 SI / 55 SourceData sheets / 42 refs）。
 - C1 新协议先于确认集运行铸出 Zenodo DOI 10.5281/zenodo.25567800（SHA-256 5eeb1e54...，RFC3161 0x0B12A148），14 毒性端点 × 20 seeds 单次揭盲：S7a outcome D（U 3/14, S 3/14），S7b outcome B（U 4/14, S 8/14）。S54 保持 post hoc 标签。
 - 作者 Yanpo Si（ORCID 0009-0004-6564-4760）；公开存档 concept DOI 10.5281/zenodo.24550753；42 条文献逐条核验、修正 8 条并重建 S57。
+
+## CURRENT SUBMISSION SSOT (machine-checked block — authoritative over historical log entries above)
+
+<!-- CURRENT_SSOT_BEGIN -->
+- manuscript: `ADMET_NC_全稿_v39_2026-12-25.docx` (SHA-256 `37f3cee4dcc6201708417d6202741f87399ad1cfa2eb9324c3967e39f77b5eda`)
+- main 6691; abstract 143; Methods <=3000 policy; display 10; 52 SI tables; 6 notes; 58 SourceData sheets; SourceData 58 sheets; refs 60; 60 refs
+- GitHub tag `v1.0.3`; code commit `8587c706dacf811bcfca1cc21f96a1873ee2c2ef`; concept DOI `10.5281/zenodo.24550753`
+- status: PUBLIC archives minted and browser-verified; automated clean-room replication (9/9) passed; funding declaration matches manuscript verbatim.
+<!-- CURRENT_SSOT_END -->

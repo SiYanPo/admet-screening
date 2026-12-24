@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-23",
- "manuscript_file": "ADMET_NC_全稿_v37_2026-12-19.docx",
- "main_text_words": 4988,
- "abstract_words": 148,
+ "updated": "2026-12-25",
+ "manuscript_file": "ADMET_NC_全稿_v39_2026-12-25.docx",
+ "main_text_words": 6691,
+ "abstract_words": 143,
  "display_items": 10,
  "main_figures": 8,
  "main_tables": 2,
- "suppl_figures": 1,
+ "suppl_figures": 2,
  "si_tables": 52,
  "si_notes": 6,
- "sourcedata_sheets": 55,
- "refs": 42,
- "status_line": "ADMET_NC v37 (audit 2026-12-23): main text 4988 (Intro+Results+Discussion) / <=5000, abstract 148 / <=150, display 10 (8 fig + 2 tab), Supplementary Fig S1, 52 SI tables, 6 notes, 55 SourceData sheets, 42 refs.",
- "manuscript_sha256": "1ac538747d039c75be98b871604a35af13d478366729bdc223f7a5416fba86ad"
+ "sourcedata_sheets": 58,
+ "refs": 60,
+ "total_words_whitespace": 14398,
+ "status_line": "ADMET_NC v39 (audit 2026-12-25): main text 6691 (Intro+Results+Discussion, empirical NC pure-comp envelope, policy cap 7200), abstract 143 / <=150, display 10 (8 fig + 2 tab), Supplementary Fig S1 and Supplementary Fig. S2, 52 SI tables, 6 notes, 58 SourceData sheets, 60 refs, total whitespace words 14398.",
+ "manuscript_sha256": "37f3cee4dcc6201708417d6202741f87399ad1cfa2eb9324c3967e39f77b5eda"
 }
