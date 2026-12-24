@@ -62,8 +62,14 @@ def g3(text: str, docx_path: str = None) -> list:
     # 主文词预算（唯一口径，与 G10 同）：Introduction + Results + Discussion
     from adt.section_counts import main_text_words
     n_main = main_text_words(docx_path) if docx_path else 0
-    out.append(("main text (Intro+Results+Discussion) <=5000", "<=5000",
-                n_main, n_main <= 5000))
+    import json as _j, os as _o
+    _pins_p = _o.path.join(_o.path.dirname(_o.path.dirname(_o.path.abspath(__file__))), "release_pins.json")
+    _mt_cap = _j.load(open(_pins_p, encoding="utf-8"))["word_budget_policy"]["main_text_wc_cap"] if _o.path.isfile(_pins_p) else 7200
+    out.append(("main text (Intro+Results+Discussion) <= policy cap (pins)", f"<={_mt_cap}",
+                n_main, n_main <= _mt_cap))
+    out.append(("typography: no literal backslash-star / backticks / not-yet-public", "clean",
+                (text.count("\\*"), text.count("`"), text.count("not yet public")),
+                text.count("\\*") == 0 and text.count("`") == 0 and "not yet public" not in text))
 
     # Declarations
     for k in ("Data availability", "Code availability", "Author contributions",

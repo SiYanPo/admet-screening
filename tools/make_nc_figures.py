@@ -174,12 +174,19 @@ def fig_response(by, eps, path):
         yerr = [np.array(med) - np.array(lo), np.array(hi) - np.array(med)]
         ax.errorbar(xs, med, yerr=yerr, fmt="o", ms=3, color=col, ecolor=col,
                     elinewidth=0.7, capsize=1.6, lw=0, label=ep)
-    for _c, _col in ((0.26, OI["blue"]), (0.21, OI["sky"]), (0.52, OI["orange"])):
-        ax.axvline(_c, color=_col, lw=0.6, ls="--", alpha=0.75)
+    _med_c = {e: float(np.median(cstar_per_seed(by).get(e, [np.nan]))) for e in eps}
+    ax.set_ylim(-0.88, 0.50)
+    _ys = {"BBB_Martins": -0.66, "hERG": -0.79, "DILI": -0.74}
+    for ep, col in zip(eps, colors):
+        v = _med_c[ep]
+        ax.axvline(v, color=col, lw=0.7, ls="--", alpha=0.85)
+        ax.text(v, _ys.get(ep, -0.75), f"c*={v:.3f}", color=col, fontsize=6.2,
+                ha="center", va="center",
+                bbox=dict(boxstyle="square,pad=0.1", fc="white", ec="none", alpha=0.9))
     ax.axhline(0, color=OI["black"], lw=0.5, ls=":")
     ax.set_xlabel("Abstention cost  c", fontsize=7.5)
     ax.set_ylabel("Δutility  (S4 − S1)", fontsize=7.5)
-    ax.legend(frameon=False, loc="best", fontsize=7)
+    ax.legend(frameon=False, loc="upper right", fontsize=7)
     ax.set_title("Utility response to abstention cost", loc="left",
                  fontsize=8.5, fontweight="bold")
     fig.tight_layout(pad=0.6)
@@ -188,55 +195,55 @@ def fig_response(by, eps, path):
 
 
 def fig_concept(path):
-    fig, ax = plt.subplots(figsize=(W2 * 0.82, 62 * MM))
-    ax.set_xlim(0, 10); ax.set_ylim(-1.6, 5); ax.axis("off")
+    fig, ax = plt.subplots(figsize=(W2 * 0.88, 64 * MM))
+    ax.set_xlim(0, 12.6); ax.set_ylim(-2.05, 5); ax.axis("off")
 
     # 两个决策单元
-    ax.add_patch(Rectangle((0.2, 3.2), 3.0, 1.35, fc="#EAF2F8", ec=OI["blue"], lw=0.7))
-    ax.text(1.7, 4.08, "compound-level abstention", ha="center", va="center", fontsize=7.5)
-    ax.text(1.7, 3.55, "keep or drop a molecule", ha="center", va="center",
-            fontsize=7, color=OI["grey"])
+    ax.add_patch(Rectangle((0.15, 3.2), 3.7, 1.35, fc="#EAF2F8", ec=OI["blue"], lw=0.7))
+    ax.text(2.0, 4.08, "compound-level abstention", ha="center", va="center", fontsize=7.2)
+    ax.text(2.0, 3.55, "keep or drop a molecule", ha="center", va="center",
+            fontsize=6.6, color=OI["grey"])
 
-    ax.add_patch(Rectangle((0.2, 0.55), 3.0, 1.35, fc="#FDF2E9", ec=OI["orange"], lw=0.7))
-    ax.text(1.7, 1.43, "source-level admission", ha="center", va="center", fontsize=7.5)
-    ax.text(1.7, 0.90, "keep or drop an evidence source", ha="center", va="center",
-            fontsize=7, color=OI["grey"])
+    ax.add_patch(Rectangle((0.15, 0.55), 3.7, 1.35, fc="#FDF2E9", ec=OI["orange"], lw=0.7))
+    ax.text(2.0, 1.43, "source-level admission", ha="center", va="center", fontsize=7.2)
+    ax.text(2.0, 0.90, "keep or drop an evidence source", ha="center", va="center",
+            fontsize=6.4, color=OI["grey"])
 
     # 价格轴
     ax.annotate("", xy=(9.6, 1.9), xytext=(4.4, 1.9),
                 arrowprops=dict(arrowstyle="-|>", lw=0.8, color=OI["black"]))
-    ax.text(7.0, 1.42, "cost of deferral  c", ha="center", fontsize=7)
+    ax.text(9.85, 1.90, "cost of deferral  c", ha="left", va="center", fontsize=7)
 
     # 两个临界点
     ax.plot([5.6, 5.6], [1.78, 2.02], color=OI["blue"], lw=1.2)
-    ax.text(5.6, 2.12, "c* (compound)", ha="center", fontsize=7, color=OI["blue"])
+    ax.text(5.6, 2.22, "c* (compound)", ha="center", fontsize=7, color=OI["blue"])
     ax.plot([7.9, 7.9], [1.78, 2.02], color=OI["orange"], lw=1.2)
-    ax.text(7.9, 2.12, "c* (source)", ha="center", fontsize=7, color=OI["orange"])
+    ax.text(7.9, 2.22, "c* (source)", ha="center", fontsize=7, color=OI["orange"])
 
     # 连线
-    ax.add_patch(FancyArrowPatch((3.25, 4.0), (5.4, 2.15), arrowstyle="-|>",
+    ax.add_patch(FancyArrowPatch((3.90, 4.0), (5.4, 2.15), arrowstyle="-|>",
                                  mutation_scale=7, lw=0.7, color=OI["blue"],
                                  connectionstyle="arc3,rad=-0.15"))
-    ax.add_patch(FancyArrowPatch((3.25, 1.2), (7.7, 2.15), arrowstyle="-|>",
+    ax.add_patch(FancyArrowPatch((3.90, 1.2), (7.7, 2.15), arrowstyle="-|>",
                                  mutation_scale=7, lw=0.7, color=OI["orange"],
                                  connectionstyle="arc3,rad=0.15"))
 
     ax.text(0.2, 4.78, "Two decision units, each with its own critical price",
             fontsize=8.5, fontweight="bold")
     # pipeline schematic (bottom strip): sources -> pool -> admission -> abstention -> verdict
-    boxes = [(0.15, "3 learners\n(RF-Morgan, RF-MACCS,\nRidge-descriptors)", 2.45),
-             (2.75, "pool\n(mean score)", 1.45),
-             (4.42, "source\nadmission", 1.65),
-             (6.28, "compound\nabstention", 1.9),
-             (8.42, "verdict", 1.15)]
-    for xb, lab, wbox in boxes:
+    boxes = [(0.15, "3 learners\nRF-Morgan / RF-MACCS\nRidge descriptors", 3.05, 6.2),
+             (3.50, "pool\n(mean score)", 1.65, 6.8),
+             (5.45, "source\nadmission", 1.75, 6.8),
+             (7.50, "compound\nabstention", 1.90, 6.8),
+             (9.70, "verdict", 1.35, 6.8)]
+    for xb, lab, wbox, fsz in boxes:
         ax.add_patch(Rectangle((xb, -1.30), wbox, 0.86, fc="white", ec=OI["grey"], lw=0.7))
-        ax.text(xb + wbox / 2, -0.87, lab, ha="center", va="center", fontsize=7)
-    for xa, xb in [(2.57, 2.75), (4.18, 4.42), (6.05, 6.28), (8.16, 8.42)]:
+        ax.text(xb + wbox / 2, -0.87, lab, ha="center", va="center", fontsize=fsz)
+    for xa, xb in [(3.22, 3.48), (5.17, 5.43), (7.22, 7.48), (9.42, 9.68)]:
         ax.annotate("", xy=(xb, -0.87), xytext=(xa, -0.87),
                     arrowprops=dict(arrowstyle="-|>", lw=0.7, color=OI["black"]))
-    ax.text(0.15, -1.50, "Pipeline: every source is polled, pooled, then admitted or dropped before the compound-level abstention decision.",
-            fontsize=7, color=OI["grey"])
+    ax.text(0.15, -1.78, "Pipeline: every source is polled, pooled, then admitted or dropped before the compound-level abstention decision.",
+            fontsize=7, color=OI["grey"], va="center")
     fig.tight_layout(pad=0.3)
     fig.savefig(path + ".pdf", bbox_inches="tight"); fig.savefig(path + ".png", dpi=300, bbox_inches="tight")
     plt.close(fig)

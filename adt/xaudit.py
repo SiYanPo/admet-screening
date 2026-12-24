@@ -93,6 +93,12 @@ def main():
         n_sheets = -1
     sfigs = [f for f in os.listdir(a.figdir) if f.lower().startswith("figs") and f.endswith(".pdf")]
 
+    import hashlib as _hl
+    _dsha = _hl.sha256(open(a.docx, "rb").read()).hexdigest()
+    ok(bad, "xstatus manuscript_file matches docx basename", sk.get("manuscript_file") == os.path.basename(a.docx),
+       "%s vs %s" % (sk.get("manuscript_file"), os.path.basename(a.docx)))
+    ok(bad, "xstatus manuscript_sha256 matches actual docx", sk.get("manuscript_sha256") == _dsha,
+       str(_dsha)[:16])
     for k, got in [("main_text_words", mainw), ("abstract_words", abw), ("display_items", n_fig + n_tab),
                    ("main_figures", n_fig), ("main_tables", n_tab), ("suppl_figures", len(sfigs)),
                    ("si_tables", len(si_files)), ("si_notes", len(notes)),

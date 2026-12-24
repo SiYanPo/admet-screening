@@ -76,7 +76,7 @@ def cstar_by_endpoint(per_run):
 
 
 
-DOCX_DEFAULT = 'D:/WorkBuddy/本地文件/2026-11-22-01-17-12\ADMET_NC_全稿_v38_2026-12-24.docx'
+DOCX_DEFAULT = 'D:/WorkBuddy/本地文件/2026-11-22-01-17-12\ADMET_NC_全稿_v39_2026-12-25.docx'
 TABLE1_DEFAULT = "D:/WorkBuddy/\u672c\u5730\u6587\u4ef6/2026-11-22-01-17-12/NC\u6295\u7a3f\u5305_2026-12-12/03_\u8865\u5145\u6750\u6599/SourceData/Table1_source_data.csv"
 
 def docx_text(path=DOCX_DEFAULT):
@@ -97,8 +97,18 @@ def table1_coverage_removal(path=TABLE1_DEFAULT):
     return min(out), max(out)
 
 def main():
-    outdir = sys.argv[1] if len(sys.argv) > 1 else "out_audit/reconciliation"
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("outdir_pos", nargs="?", default=None)
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--package", default=None)
+    ap.add_argument("--docx", default=None)
+    a = ap.parse_args()
+    pkg_out = os.path.join(a.package, "06_门禁输出") if a.package else None
+    outdir = a.out or a.outdir_pos or pkg_out or "out_audit/reconciliation"
     os.makedirs(outdir, exist_ok=True)
+    if pkg_out:
+        os.makedirs(pkg_out, exist_ok=True)
     d, pr = load_runs()
     rows = []
 
@@ -144,9 +154,11 @@ def main():
         n_both == 184, "a1_mechanism per-compound")
 
     # 7 -- genuinely derived from current manuscript: per-endpoint ratios and overall envelope
-    txt = docx_text() if os.path.isfile(DOCX_DEFAULT) else ""
-    m7 = re.search(r"ratios\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+hERG,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+DILI,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+BBB_Martins", txt)
-    m7b = re.search(r"([\d.]+)\s+to\s+([\d.]+)\s+times\s+the\s+S3\s+error\s+rate", txt)
+    txt = docx_text(a.docx or DOCX_DEFAULT) if os.path.isfile(DOCX_DEFAULT) else ""
+    m7 = re.search(r"hERG\s+([\d.]+)[\u2013-]([\d.]+)[,\s]+DILI\s+([\d.]+)[\u2013-]([\d.]+)[,\s]+BBB(?:_Martins)?\s+([\d.]+)[\u2013-]([\d.]+)", txt)
+    if not m7: m7 = re.search(r"ratios\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+hERG,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+DILI,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+BBB_Martins", txt)
+    if not m7: m7 = re.search(r"ratios\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+hERG,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+DILI,\s+([\d.]+)[\u2013-]([\d.]+)\s+on\s+BBB_Martins", txt)
+    m7b = re.search(r"([\d.]+)\s+to\s+([\d.]+)\s+times\s+(?:the\s+S3\s+error\s+rate|S3['\u2019]s\s+error\s+rate)", txt)
     if m7 and m7b:
         lo = min(float(m7.group(1)), float(m7.group(3)), float(m7.group(5)))
         hi = max(float(m7.group(2)), float(m7.group(4)), float(m7.group(6)))
@@ -162,10 +174,10 @@ def main():
     m8 = re.search(r"removes\s+between\s+([\d.]+)\s+and\s+([\d.]+)\s+of\s+the\s+decided\s+set", txt)
     if m8 and os.path.isfile(TABLE1_DEFAULT):
         lo8, hi8 = table1_coverage_removal()
-        claimed = "%.1f to %.1f" % (float(m8.group(1)), float(m8.group(2)))
+        claimed = "%.2f to %.2f" % (float(m8.group(1)), float(m8.group(2)))
         rec(8, "admission removes fraction of S3 decided set", claimed,
-            "%.3f to %.3f" % (lo8, hi8),
-            lo8 >= float(m8.group(1)) - 0.02 and hi8 <= float(m8.group(2)) + 0.02,
+            "%.2f to %.2f" % (lo8, hi8),
+            abs(lo8 - float(m8.group(1))) < 0.005 and abs(hi8 - float(m8.group(2))) < 0.005,
             "Table1_source_data.csv coverage + manuscript")
     else:
         rec(8, "admission removes fraction of S3 decided set", "NOT FOUND", "NOT FOUND", False, "Table 1")
@@ -200,11 +212,15 @@ def main():
         "24/13/147 为 seed=0；中位口径 24/12/143；已在 Methods 声明审计种子规则", True,
         "a1_mechanism + Table 1")
 
-    path = os.path.join(outdir, "reconciliation_ledger.csv")
-    with open(path, "w", encoding="utf-8-sig", newline="\n") as f:
-        w = csv.DictWriter(f, fieldnames=list(rows[0]))
-        w.writeheader()
-        w.writerows(rows)
+    out_paths = [os.path.join(outdir, "reconciliation_ledger.csv")]
+    if pkg_out and os.path.abspath(pkg_out) != os.path.abspath(outdir):
+        out_paths.append(os.path.join(pkg_out, "reconciliation_ledger.csv"))
+    for path in out_paths:
+        with open(path, "w", encoding="utf-8-sig", newline="\n") as f:
+            w = csv.DictWriter(f, fieldnames=list(rows[0]))
+            w.writeheader()
+            w.writerows(rows)
+    path = out_paths[0]
 
     bad = [r for r in rows if r["verdict"] != "OK"]
     for r in rows:

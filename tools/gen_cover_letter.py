@@ -58,13 +58,13 @@ def main():
 **To:** The Editors, *Nature Communications*
 **Article type:** Article
 **Title:** {title}
-**Date:** 24 December 2026
+**Date:** 25 December 2026
 
 ---
 
 Dear Editors,
 
-Selective prediction lacks a reportable price for acting on a prediction, so selectivity and early abstention are not distinguishable. We define that quantity — a critical deferral price indexed by endpoint, learner, comparator, decision rule, cost convention and source-set definition — derive its closed form and a one-page reporting card, and report its range across thirteen TDC endpoints and external cohorts: eight endpoints pay at compound level (nine at seed level), four do not and one is harmed; c*/c_false_PASS spans −0.038 to 0.271 (raw −0.113 to 1.356). A verdict without its price and convention is incomplete.
+We submit a decision-theoretic study combining three properties rarely seen together in computational ADMET: a pre-execution public pre-registration protocol with binding withdrawal rules, publication of its negative outcomes verbatim, and an automated clean-room verification of the released archive (9 of 9 checks passed, 108 repository tests passed). Selective prediction lacks a reportable price for acting on a prediction, so selectivity and early abstention are not distinguishable. We define that quantity — a critical deferral price indexed by endpoint, learner, comparator, decision rule, cost convention and source-set definition — derive its closed form and a one-page reporting card, and report its range across thirteen TDC endpoints and external cohorts: eight endpoints pay at compound level (nine at seed level), four do not and one is harmed; c*/c_false_PASS spans −0.038 to 0.271 (raw −0.113 to 1.356). A verdict without its price and convention is incomplete.
 
 In the primary pipeline the admission layer does not select harder compounds: its decided set is a strict subset of calibrated abstention and the newly abstained compounds carry {ratio} times the S3 error rate. Post hoc variants break nesting on development endpoints (SourceData S54), but on the pre-registered 14-endpoint toxicity test (protocol DOI 10.5281/zenodo.25567800) S7b gave outcome B (fixed-threshold non-nesting confirmed, majority utility superiority not confirmed) and S7a gave outcome D (neither confirmed; the 'admission prices discrimination' upgrade withdrawn). Because the subset is strict, c* equals the mean weighted error cost of the newly abstained set — an identity we report explicitly rather than as a discovery; the empirical content lies in its stability across seeds, splits, comparators and cost conventions.
 
@@ -75,6 +75,8 @@ Oracle falsification shows the estimator separates known answers: c* = 1.00-5.00
 Our hERG result (20-seed median Δu = {herg}; audit-seed Δu −0.1818; exact sign-flip p = {hergp}) speaks to the 2026 gap-atlas and leaderboard-audit debate: given trustworthy evidence, at which price is it worth admitting. Code, environment and audit apparatus are public under the MIT licence at https://doi.org/10.5281/zenodo.24550753, and the out-of-family confirmatory protocol was frozen before execution under DOI 10.5281/zenodo.25567800.
 
 The manuscript is not under consideration elsewhere, the author approved the submission, and declares no competing interests.
+
+Supplementary files accompanying this submission: Supplementary Data 1 is an indexed Excel workbook bundling all 52 Supplementary Table CSV files (S1-S50 including S3a/S3b, and S59) so large tables can be reviewed in extractable form; Supplementary Software 1 is the public MIT-licensed analysis and audit code archived at https://doi.org/10.5281/zenodo.24550753 and mirrored on GitHub. The single combined Supplementary Information PDF and the Source Data workbook accompany the main manuscript.
 
 Yours sincerely,
 

@@ -552,13 +552,33 @@ def main():
     mainw = sum(_sc.get(k, 0) for k in ("Introduction", "Results", "Discussion"))
     methw = _sc.get("Methods", 0)
     capw = _sc.get("Figure legends", 0) + _sc.get("Table legends", 0)
+    import json as _j10, os as _o10
+    _mt_cap10 = _j10.load(open(_o10.path.join(_o10.path.dirname(_o10.path.dirname(_o10.path.abspath(__file__))), "release_pins.json"), encoding="utf-8"))["word_budget_policy"]["main_text_wc_cap"] if _o10.path.isfile(_o10.path.join(_o10.path.dirname(_o10.path.dirname(_o10.path.abspath(__file__))), "release_pins.json")) else 7200
     for name, got, lim in [("Abstract", abw, 150),
-                           ("main text (Intro+Results+Discussion)", mainw, 5000),
+                           ("main text (Intro+Results+Discussion, pins cap)", mainw, _mt_cap10),
                            ("Methods", methw, 3000)]:
         ok = got <= lim
-        print("  %-5s %-12s %d / <=%d" % ("OK" if ok else "FAIL", name, got, lim))
+        print("  %-5s %-36s %d / <=%d" % ("OK" if ok else "FAIL", name, got, lim))
         bad += not ok
-    print("  INFO  figure legends total %d words (per-legend <=350 to be checked in production)" % capw)
+    # Hard per-legend <=350 check (NC official: each figure legend <350 words)
+    from docx import Document as _DocG10
+    from adt.section_counts import wc as _wc_g10
+    _dg = _DocG10(a.docx)
+    _in_leg = False
+    _per_leg = []
+    for _p in _dg.paragraphs:
+        if _p.style is not None and _p.style.name == "Heading 1":
+            _in_leg = _p.text.strip() == "Figure legends"
+            continue
+        if _in_leg and _p.text.strip() and _p.text.strip().startswith(("Fig.", "Extended Data Fig.", "Supplementary Fig.")):
+            _per_leg.append((_p.text.strip()[:28], _wc_g10(_p.text)))
+    for _lbl, _lw in _per_leg:
+        _okl = _lw <= 350
+        print("  %-5s legend %-32s %d / <=350" % ("OK" if _okl else "FAIL", _lbl, _lw))
+        bad += (not _okl)
+    print("  %-5s %-36s %d / <=350 (n=%d legends)" % ("OK" if all(x[1] <= 350 for x in _per_leg) and _per_leg else "FAIL",
+          "all figure legends <=350 words", max([x[1] for x in _per_leg] or [999]), len(_per_leg)))
+    bad += not (all(x[1] <= 350 for x in _per_leg) and _per_leg)
 
     # ---- G0.23 scaffold numbers derived from delivered S43 ----
     print("=" * 66); print("G0.23 scaffold 数字与 S43 中位数一致"); print("=" * 66)

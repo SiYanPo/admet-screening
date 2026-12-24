@@ -7,6 +7,7 @@ Run from the repository root. This is an author-side release artefact; minting t
 and pushing the public repository are separate actions by the corresponding author.
 """
 import os, json, hashlib, subprocess, datetime, sys
+PINS = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "release_pins.json"), encoding="utf-8"))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PKG = "D:/WorkBuddy/本地文件/2026-11-22-01-17-12/NC投稿包_2026-12-12"
@@ -60,10 +61,12 @@ for m in ("sys", "numpy", "sklearn", "rdkit"):
 
 manifest = {
     "title": "admet-screening: auditable ADMET decision support (Nature Communications submission snapshot)",
-    "zenodo_concept_doi": DOI,
+    "zenodo_concept_doi": PINS["zenodo_concept_doi"],
     "zenodo_protocol_prereg_doi": "10.5281/zenodo.25567800",
     "doi_status": "PUBLIC - concept DOI minted and publicly resolving (see DOI_MAP.md)",
-    "zenodo_verified_snapshot_doi": "10.5281/zenodo.25570722",,
+    "zenodo_verified_snapshot_doi": (json.load(open(os.path.join(os.path.dirname(PKG), "NC_SUBMISSION_READY", "release_receipt.json"), encoding="utf-8"))["final_version_doi"]
+                                     if os.path.isfile(os.path.join(os.path.dirname(PKG), "NC_SUBMISSION_READY", "release_receipt.json")) else PINS["zenodo_concept_doi"]),
+    "github_release_tag": PINS["github_tag"],
     "license_code": "MIT",
     "license_manuscript": "CC-BY-4.0",
     "commit_hash": git("rev-parse", "HEAD"),

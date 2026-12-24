@@ -40,12 +40,10 @@ for r in d:
 
 ax1.plot([], [], "o", ms=6, mfc="none", mec=OI["black"], mew=1.1, label="c* (Δu = 0 crossing)")
 ax1.axhline(0, color=OI["black"], lw=0.5, ls=":")
-ax1.axvline(1.0, color=OI["grey"], lw=0.5, ls="--")
-ax1.text(1.02, ax1.get_ylim()[0] * 0.92, "all-abstain\nthreshold", fontsize=7,
-         color=OI["grey"], va="bottom")
+ax1.axvline(0.5, color=OI["vermillion"], lw=0.7, ls="--", label="reference price (c = 0.5)")
 ax1.set_xlabel("Abstention cost  c")
 ax1.set_ylabel("Δutility  (adaptive S4 − S1)")
-ax1.legend(frameon=False, loc="lower left", fontsize=7)
+ax1.legend(frameon=False, loc="lower left", fontsize=6.8)
 ax1.set_title("a  Utility response under an adaptive decision rule", loc="left",
               fontsize=8.5, fontweight="bold")
 

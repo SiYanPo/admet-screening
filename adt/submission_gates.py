@@ -166,7 +166,8 @@ def main():
     print("=" * 64); print("G0 数字对账"); print("=" * 64)
     for name, exp, claim, ok in g0(text, a.results):
         if claim is None:
-            print("  SKIP  %-24s (phrase not found)" % name)
+            print("  FAIL  %-24s (phrase not found -- SKIP is not allowed)" % name)
+            bad += 1
         else:
             print("  %-5s %-24s expected %.3g  claimed %.3g"
                   % ("OK" if ok else "FAIL", name, exp, claim))

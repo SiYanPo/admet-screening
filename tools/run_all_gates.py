@@ -29,6 +29,7 @@ GATES = [
     ("G0.3–G10 第五轮新门禁", ["adt.round5_gates"]),
     ("15项数字对账账本", ["adt.reconciliation_ledger"]),
     ("XA 全量跨文档审计", ["adt.xaudit"]),
+    ("G-REL 跨产物版本/状态/身份防漂移", ["adt.release_integrity_gate"]),
 ]
 
 
@@ -68,9 +69,17 @@ def main():
             c += ["--letter", a.letter]
         if cmd[0] == "adt.round5_gates":
             c += ["--figdir", a.figdir]
-        if cmd[0] == "adt.xaudit":
+        if cmd[0] in ("adt.xaudit", "adt.release_integrity_gate"):
             c += ["--package", a.package, "--figdir", a.figdir]
+        if cmd[0] == "adt.reconciliation_ledger":
+            c += ["--package", a.package]
+        if cmd[0] == "adt.release_integrity_gate":
+            c += ["--letter", a.letter]
         code, out = run(c, kw)
+        import re as _re
+        if code == 0 and _re.search(r"^\s*SKIP\b", out, flags=_re.M):
+            code = 1
+            out += "\n[run_all_gates] FAIL: SKIP verdict line detected (silent non-execution is forbidden)."
         verdict = "PASS" if code == 0 else "FAIL"
         failures += code != 0
         lines += [
