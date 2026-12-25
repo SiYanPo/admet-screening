@@ -2446,6 +2446,6 @@ tests/test_v44_gates.py      G10/G11/G12 的门禁自检（含"构造坏数据�
 <!-- CURRENT_SSOT_BEGIN -->
 - manuscript: `ADMET_NC_全稿_v39_2026-12-25.docx` (SHA-256 `37f3cee4dcc6201708417d6202741f87399ad1cfa2eb9324c3967e39f77b5eda`)
 - main 6691; abstract 143; Methods <=3000 policy; display 10; 52 SI tables; 6 notes; 58 SourceData sheets; SourceData 58 sheets; refs 60; 60 refs
-- GitHub tag `v1.0.3`; code commit `8587c706dacf811bcfca1cc21f96a1873ee2c2ef`; concept DOI `10.5281/zenodo.24550753`
+- GitHub tag `v1.0.3`; code commit `8587c706dacf811bcfca1cc21f96a1873ee2c2ef`; concept DOI `10.5281/zenodo.24550753`; current Zenodo version DOI `10.5281/zenodo.25617226` (record 25617226)
 - status: PUBLIC archives minted and browser-verified; automated clean-room replication (9/9) passed; funding declaration matches manuscript verbatim.
 <!-- CURRENT_SSOT_END -->
